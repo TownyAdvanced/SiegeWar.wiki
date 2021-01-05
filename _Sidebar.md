@@ -1,4 +1,4 @@
-## [SiegeWar Hub](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-Hub)
+## [SiegeWar](https://github.com/TownyAdvanced/SiegeWar/wiki)
 - [**FAQ**](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ)
 - [**Installation**](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-Installation)
 - [**User Guide**](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide)
