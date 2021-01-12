@@ -15,35 +15,35 @@ If you want to test out the SiegeWar.jar beta, visit the <a href="https://github
 
 #### Required townyperms.yml edits:
 
-> To the mayor and town assistant rank add: `- towny.town.siege.*`
+> To the mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
-> It is recommended you add the `towny.town.siege.points` node to the sheriff while also creating a guard rank:
+> It is recommended you add the `siegewar.town.siege.points` node to the sheriff while also creating a guard rank:
 > ```
 >         sheriff:
 >             - towny.command.town.toggle.jail
 >             - towny.outlaw.jailer
->             - towny.town.siege.points
+>             - siegewar.town.siege.points
 >         guard:
->             - towny.town.siege.points
+>             - siegewar.town.siege.points
 > ```
 > 
-> To the king and nation assistant rank add: `- towny.nation.siege.*`
+> To the king and nation assistant rank add: `- siegewar.nation.siege.*`
 > 
 > and then create the following nation ranks:
 > ```
 >         soldier:
->             - towny.nation.siege.points
+>             - siegewar.nation.siege.points
 >         captain:
->             - towny.nation.siege.points
->             - towny.nation.siege.leadership
+>             - siegewar.nation.siege.points
+>             - siegewar.nation.siege.leadership
 >         general:
->             - towny.nation.siege.*
+>             - siegewar.nation.siege.*
 > ```
 > 
 > For your server staff add:
 > ```
-> towny.siege.war.immune.to.war.nausea 
-> towny.siege.war.immune.to.battle.fatigue 
+> siege.war.immune.to.war.nausea 
+> siege.war.immune.to.battle.fatigue 
 > ```
 
 #### That's it, configure the config.yml to your liking while reading the very informative comments.
