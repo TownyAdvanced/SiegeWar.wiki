@@ -87,27 +87,27 @@ Siege War is a non-destructive war-on-demand system focused on geo-politics
 
 NATION PERM NODES
 ```
-towny.nation.siege.*    (for generals)
-towny.nation.siege.points  (for soldiers and captains)
-towny.nation.siege.leadership  (for captains)
-towny.nation.siege.attack  (not usually specified directly)
-towny.nation.siege.abandon (not usually specified directly)
-towny.nation.siege.invade (not usually specified directly)
-towny.nation.siege.plunder (not usually specified directly)
+siegewar.nation.siege.*    (for generals)
+siegewar.nation.siege.points  (for soldiers and captains)
+siegewar.nation.siege.leadership  (for captains)
+siegewar.nation.siege.attack  (not usually specified directly)
+siegewar.nation.siege.abandon (not usually specified directly)
+siegewar.nation.siege.invade (not usually specified directly)
+siegewar.nation.siege.plunder (not usually specified directly)
 ```
 
 TOWN PERM NODES
 ```
-towny.town.siege.* (for mayors)
-towny.town.siege.points (for guards and sheriffs)
-towny.town.siege.surrender (not usually specified directly)
-towny.command.town.toggle.peaceful (for mayors)
+siegewar.town.siege.* (for mayors)
+siegewar.town.siege.points (for guards and sheriffs)
+siegewar.town.siege.surrender (not usually specified directly)
+siegewar.command.town.toggle.peaceful (for mayors)
 ```
 
 OTHER NODES
 ```
-towny.siege.war.immune.to.war.nausea (for server staff)
-towny.siege.war.immune.to.battle.fatigue (for server staff)
+siege.war.immune.to.war.nausea (for server staff)
+siege.war.immune.to.battle.fatigue (for server staff)
 ```
 
 ### The below installation guide is for older versions of SiegeWar which were included inside of special Towny.jar's.
