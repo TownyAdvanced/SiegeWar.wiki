@@ -101,7 +101,6 @@ TOWN PERM NODES
 siegewar.town.siege.* (for mayors)
 siegewar.town.siege.points (for guards and sheriffs)
 siegewar.town.siege.surrender (not usually specified directly)
-siegewar.command.town.toggle.peaceful (for mayors)
 ```
 
 OTHER NODES
