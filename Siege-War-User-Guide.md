@@ -105,8 +105,8 @@ siegewar.town.siege.surrender (not usually specified directly)
 
 OTHER NODES
 ```
-siege.war.immune.to.war.nausea (for server staff)
-siege.war.immune.to.battle.fatigue (for server staff)
+siegewar.immune.to.war.nausea (for server staff)
+siegewar.immune.to.battle.fatigue (for server staff)
 ```
 
 ### The below installation guide is for older versions of SiegeWar which were included inside of special Towny.jar's.
