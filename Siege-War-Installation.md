@@ -42,8 +42,8 @@ If you want to test out the SiegeWar.jar beta, visit the <a href="https://github
 > 
 > For your server staff add:
 > ```
-> siege.war.immune.to.war.nausea 
-> siege.war.immune.to.battle.fatigue 
+> siegewar.immune.to.war.nausea 
+> siegewar.immune.to.battle.fatigue 
 > ```
 
 #### That's it, configure the config.yml to your liking while reading the very informative comments.
