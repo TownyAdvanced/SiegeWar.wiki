@@ -34,7 +34,7 @@
 
 1. For ages, the nation of the Stone Dwarves has eyed with greed the fertile lands of the Elven Woodland realm, across the river.
 2. A new king, Skullsplitter101, has recently ascended to the Granite throne, and now in the great hall he steels his troops for war.
-3. With banners ready, and diamond weapons sharp, 10 dwarves emerge from their capital and march across the river, stopping at the cut stone walls of the town of Woodlandia.
+3. With banners ready, and diamond swords sharp, 10 dwarves emerge from their capital and march across the river, stopping at the cut stone walls of the town of Woodlandia.
 4. With one swift action, Skullsplitter 101 takes out a banner, and plants the banner outside the walls. A global message goes out - A siege has begun!.
 5. T+5 minutes: BATTLE!!! The citizens of woodlandia  rush to action. 3 players in the town immediately rush to attack the dwarves. They fight bravely but are cut down.
 6. The elves fall back and regroup
