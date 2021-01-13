@@ -11,10 +11,10 @@
 
 - Another key aspect of Siege War is its appeal to "casual" and "cross-timezone" player bases.  Each siege is typically of a moderate duration (e.g. 3 days), which may seem an unusual feature at first glance, but has the advantage of allowing both 'dedicated' and  'casual/cross-timezone' players to become involved and contribute meaningfully to most wars. 
 
-- Siege War also provides a 'Peacefulness' mechanic, allowing towns to become immune to all material war costs (e.g. pvp, plunder and taxes). These towns can still be captured, but the occupation is in-name-only.
+- Siege War also provides a 'Peacefulness' mechanic, allowing towns to become immune to all material war costs (e.g. pvp, plunder and taxes), in return for giving up some control over their national destiny.
 
-- It is envisaged that this new option will be particularly appealing to:
-1. Servers who would like their players to "Build an empire", and/or "conquer the world".
+- This war system may appeal to:
+1. Servers who would like their players to "Build an empire", and/or "Conquer the World".
 2. Servers who like the idea of a war system, but are reluctant to enable anything that would damage existing settlements or structures.
 3. Servers who have many casual players who drop in for a few hours a week, who would enjoy getting involved in a war, but don't have capacity to arrange involvement in an organised event.
 4. Servers which are international, with many cross-timezone players.
@@ -24,11 +24,11 @@
 - The mechanics of SiegeWar are quite straightforward. Here are the basics:
 
 1. Start a Siege:   Place a coloured banner next to an enemy town.
-2. Score Siege Points - Banner Control:   As an attacker or defender, score siege points by  occupying the wilderness area close to the siege-banner for 10 mins, thus 'capturing' the banner, and getting automatic point increases after that.
+2. Score Siege Points - Banner Control:   As an attacker or defender, score siege points by  occupying the wilderness area close to the siege-banner for 10 mins, thus gaining 'banner control', and getting automatic point increases after that.
 3. Score Siege Points - Kill:  As an attacker or defender, score siege points by killing enemy players in a wide radius around the the siege banner.
 4. Win Siege:   When the siege-victory-timer hits 0, the side with the best siege-points total wins.
 5. Plunder Town:   If the attacker has won, they may place a chest outside the the town. This will 'plunder' the town of X gold, and transfer the loot to the victorious nation. Towns which run out of money will go 'bankrupt', where perms are still protected, but the town is in debt.
-6. Capture Town:   If the attacker has won, they may place a second coloured banner outside  the town. This will capture the town, and forcibly add it to the victorious nation.
+6. Capture Town:   If the attacker has won, they may place a second coloured banner outside  the town. This will capture the town, and forcibly add it to the victorious nation. (which it cannot leave for a few days)
 
 **EXAMPLE OF A SIEGE**
 
