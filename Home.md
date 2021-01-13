@@ -15,9 +15,9 @@
 
 - This war system may appeal to:
   - Servers who would like their players to "Build an empire", and/or "Conquer the World".
-2. Servers who like the idea of a war system, but are reluctant to enable anything that would damage existing settlements or structures.
-3. Servers who have many casual players who drop in for a few hours a week, who would enjoy getting involved in a war, but don't have capacity to arrange involvement in an organised event.
-4. Servers which are international, with many cross-timezone players.
+  - Servers who like the idea of a war system, but are reluctant to enable anything that would damage existing settlements or structures.
+  - Servers who have many casual players who drop in for a few hours a week, who would enjoy getting involved in a war, but don't have capacity to arrange involvement in an organised event.
+  - Servers which are international, with many cross-timezone players.
 
 **MECHANICS**
 
