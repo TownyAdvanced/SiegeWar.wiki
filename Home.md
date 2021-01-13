@@ -29,7 +29,7 @@
   - Capture Town:   If the attacker has won, they may place a second coloured banner outside  the town. This will capture the town, and forcibly add it to the victorious nation. (which it cannot leave for a few days)
 
 **EXAMPLE OF A SIEGE**
->   For ages, the nation of the Stone Dwarves has eyed with greed the fertile lands of the Elven Woodland realm, across the river.
+>   ...* For ages, the nation of the Stone Dwarves has eyed with greed the fertile lands of the Elven Woodland realm, across the river.
 >   A new king, Skullsplitter101, has recently ascended to the Granite throne, and now in the great hall he steels his troops for war.
 >   With banners ready, and diamond swords sharp, 10 dwarves emerge from their capital and march across the river, stopping at the cut stone walls of the town of Woodlandia.
 >   With one swift action, Skullsplitter 101 takes out a banner, and plants the banner outside the walls. A global message goes out - A siege has begun!.
