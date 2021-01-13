@@ -7,7 +7,7 @@
 
 - Siege War is a non-destructive, war-on-demand system, focusing on geo-politics.
 
-- In comparison to the 'Event War' system, which delivers a visceral and destructive "Battle Royale" occasion, and 'Flag War' which also tends to be more short-term and destructive, Siege War is a more strategic & political option. The system is completely non-destructive to buildings, because town build perms are completely unaffected. Towns can only be captured in their entirety, leaving the mayor in place, and casting the victorious nation as an 'occupying power'. 
+- In comparison to the 'Event War' system, which delivers a visceral and destructive 'Battle Royale' occasion, and 'Flag War' which also tends to be more short-term and destructive, Siege War is a more strategic & political option. The system is completely non-destructive to buildings, because town build perms are completely unaffected. Towns can only be captured in their entirety, leaving the mayor in place, and casting the victorious nation as an 'occupying power'. 
 
 - Siege War also supports 'casual' and 'cross-timezone' player bases.  Each siege is typically of a moderate duration (e.g. 3 days), which has the advantage of allowing both 'dedicated' and  'casual/cross-timezone' players to become involved and contribute meaningfully to most wars. 
 
