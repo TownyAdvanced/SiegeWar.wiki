@@ -43,15 +43,11 @@
 
 ### Installation Steps for Migrating Users
 1. Use these steps only when migrating from the Legacy bundled version to the Plugin version.
-2. Note the following
-<table align=center>
-<tr><td>
-<br>The SiegeWar.jar version uses metadata instead of the old sieges.txt and sieges folder in the towny database.
-<br><br> By switching to the new SiegeWar any existing sieges will vanish.
-<br><br> If you wish to preserve existing config settings, then before migrating, make a backup copy of your towny config.yml file, which you can use later to migrate your setting over to the config.yml in the new Siegewar plugin folder.
-<br><br> Also, if you wish to migrate town peacefulness statuses, then before migrating, use a batch-text-editor to edit the townname.txt files in the towny\data\towns\ folder, changing the `peaceful=` setting to `neutral=`.
-</td></tr>
-</table>
+2. Note the following:
+   - The SiegeWar.jar version uses metadata instead of the old sieges.txt and sieges folder in the towny database.
+   - By switching to the new SiegeWar any existing sieges will vanish.
+   - If you wish to preserve existing config settings, then before migrating, make a backup copy of your towny config.yml file, which you can use later to migrate your setting over to the config.yml in the new Siegewar plugin folder.
+   - Also, if you wish to preserve town peacefulness statuses, then before migrating, use a batch-text-editor to edit the townname.txt files in the towny\data\towns\ folder, changing the `peaceful=` setting to `neutral=`.
 3. Now follow the normal install steps.
 
 
