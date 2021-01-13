@@ -1,6 +1,5 @@
 * [Siege War User Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide)
 * [Siege War FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ)
-* [Siege War Project including Downloads](https://github.com/TownyAdvanced/Towny/projects/10)
 * [Siege War Install Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-Installation)
 
 **INTRODUCTION**
