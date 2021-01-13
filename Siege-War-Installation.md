@@ -1,20 +1,14 @@
-### This guide is for the new SiegeWar.jar versions of SiegeWar. 
-
-<p align=center>
-If you want to test out the SiegeWar.jar beta, visit the <a href="https://github.com/TownyAdvanced/SiegeWar/releases">Releases</a> page.</p>
-
-<table align=center>
-<th> If you are upgrading from an older copy of SiegeWar that was bundled with Towny.jar, a note:</th>
-<tr><td>
-<br>The SiegeWar.jar version uses metadata instead of the old sieges.txt and sieges folder in the towny database.<br><br> By switching to the new SiegeWar any existing sieges and old siege war settings in Towns will vanish.<br><br> It is recommended to use a batch-text-editor to edit the townname.txt files in the towny\data\towns\ folder, changing the `peaceful=` setting to `neutral=`.</td></tr>
-</table>
-
-----
-
-#### Required: Towny 0.96.5.12 or newer.
-
-#### Required townyperms.yml edits:
-
+### Normal Install
+STEPS:
+1 - Read the user guide to ensure you know the basics of what the system does
+2 - Pay careful attention to the short 'rollout' section in that document
+3 - Ensure your server is running Towny 0.96.5.12 or newer
+4 - Download the siegewar plugin jar from [here](https://github.com/TownyAdvanced/SiegeWar/releases)
+5 - Stop your server
+6 - Drop the siegewar jar into your server plugins folder
+7 - Start your server
+8 - Open the siegewar config.yml file, read the comments on the different settings, and make any changes you would like.
+9 - Make the following changes to your townyperms.yml file
 > To the mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
 > It is recommended you add the `siegewar.town.siege.points` node to the sheriff while also creating a guard rank:
@@ -45,6 +39,15 @@ If you want to test out the SiegeWar.jar beta, visit the <a href="https://github
 > siegewar.immune.to.war.nausea 
 > siegewar.immune.to.battle.fatigue 
 > ```
+10 - Reload your configs or restart your server
+11 - And that's it. Note that SiegeWar has no added database, everything is stored in Towny's town metadata.
 
-#### That's it, configure the config.yml to your liking while reading the very informative comments.
-#### SiegeWar has no added database, everything is stored in Towny's town metadata.
+### Migration Install (when migrating from the Legacy bundled version)
+1 - First note the following
+<table align=center>
+<tr><td>
+<br>The SiegeWar.jar version uses metadata instead of the old sieges.txt and sieges folder in the towny database.<br><br> By switching to the new SiegeWar any existing sieges and old siege war settings in Towns will vanish.<br><br> It is recommended to use a batch-text-editor to edit the townname.txt files in the towny\data\towns\ folder, changing the `peaceful=` setting to `neutral=`.</td></tr>
+</table>
+2 - Now follow the normal install steps
+
+
