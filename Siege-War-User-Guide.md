@@ -42,39 +42,28 @@
 
 ## ADMIN GUIDE
 1. Configure Carefully
-
- - 1.1. Read the configs in the war-siege and war-common sections, and set them up to suit your server.
-
- - 1.2. Setup some town & claim refunds to avoid bankruptcy exploits.
-
- - 1.3. Configure nation tax to a sensible maximum, because recently captured towns have no choice but to pay this.
+   - Read the configs in the war-siege and war-common sections, and set them up to suit your server.
+   - Setup some town & claim refunds to avoid bankruptcy exploits.
+   - Configure nation tax to a sensible maximum, because recently captured towns have no choice but to pay this.
 
 2. Manage Rollout 
-
- - 2.1. Give players a few days to prepare before enabling the system fully.
-
- - 2.2. This could be done by dropping in the plugin, then using the admin command to set the siege-immunity-times of all towns to a few days, allowing players to setup military ranks or toggle peaceful etc.
+ - Give players a few days to prepare before enabling the system fully.
+ - This could be done by dropping in the plugin, then using the admin command to set the siege-immunity-times of all towns to a few days, allowing players to setup military ranks or toggle peaceful etc.
 
 ## MODERATION GUIDE 
 1. Prevent/Rollback Siege-Zone-Grief
-
- - 1.1. With siegewar, a small wilderness area next to each besieged town will become an intense battleground.
-
- - 1.2. Be prepared for this, and have rules in place before the system is enabled.
-
- - 1.3. Example: "Only small functional military constructions are allowed in the siegezone (forts, ramps, traps etc.).". No pointless griefing etc.
+   - With siegewar, a small wilderness area next to each besieged town will become an intense battleground.
+   - Be prepared for this, and have rules in place before the system is enabled.
+   - Example: "Only small functional military constructions are allowed in the siegezone (forts, ramps, traps etc.).". No pointless griefing etc.
 
 2. Prevent Town-Claim-Surrounding
-
- - 2.1. With siegewar, a town has complete immunity if it gets completely surrounded by the claims of another town.
-
- - 2.2. Have rules in place to prevent this before the system is enabled
-
- - 2.3. Example: "If you wish to surround a town with another town, the inner one must be peaceful."
+   - With siegewar, a town has complete immunity if it gets completely surrounded by the claims of another town.
+   - Have rules in place to prevent this before the system is enabled
+   - Example: "If you wish to surround a town with another town, the inner one must be peaceful."
 
 ## SUPPORTING PLUGINS 
-1. Respawn protection - If possible, add respawn protection (e.g. temporary damage immunity after respawn), so that players are not 'spawn killed' during battles.
-2. Knockback Nerfing - To prevent extensive trap-warfare, if possible add nerfing of knockback effects, so players cannot be easily knocked into traps
+- Respawn protection - If possible, add respawn protection (e.g. temporary damage immunity after respawn), so that players are not 'spawn killed' during battles.
+- Knockback Nerfing - To prevent extensive trap-warfare, if possible add nerfing of knockback effects, so players cannot be easily knocked into traps
 
 ### NOTE ON THE NUMBERS SHOWN ABOVE
-1. The numbers in this user-guide are just defaults - Almost all values can be modified to suit individual servers.
+- The numbers in this user-guide are just defaults - Almost all values can be modified to suit individual servers.
