@@ -14,7 +14,7 @@
 - Siege War also provides a 'Peacefulness' mechanic for towns which want to live in peace. This feature allows a town to become immune to sieges and taxes, in return for giving up some control over its national destiny, and causing its residents to experience 'war allergy' if they approach a siege zone.
 
 - This war system may appeal to:
-*#. Servers who would like their players to "Build an empire", and/or "Conquer the World".
+  - Servers who would like their players to "Build an empire", and/or "Conquer the World".
 2. Servers who like the idea of a war system, but are reluctant to enable anything that would damage existing settlements or structures.
 3. Servers who have many casual players who drop in for a few hours a week, who would enjoy getting involved in a war, but don't have capacity to arrange involvement in an organised event.
 4. Servers which are international, with many cross-timezone players.
