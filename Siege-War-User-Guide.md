@@ -55,9 +55,9 @@ Siege War is a non-destructive war-on-demand system focused on geo-politics
 
 2. Manage Rollout 
 
- - 2.1. Give players a few days to prepare before enabling the system.
+ - 2.1. Give players a few days to prepare before enabling the system fully.
 
- - 2.2. This could be done by deploying the system then setting all town immunities to a few days, allowing players to setup military ranks or toggle peaceful etc.
+ - 2.2. This could be done by dropping in the plugin, then using the admin command to set the siege-immunity-times of all towns to a few days, allowing players to setup military ranks or toggle peaceful etc.
 
 ## MODERATION GUIDE 
 1. Prevent/Rollback Siege-Zone-Grief
