@@ -1,4 +1,4 @@
-### Normal Install
+### Normal Installation Steps
 1. Read the [user guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide) to ensure you know the basics of the war system.
 2. Pay careful attention to the short 'Admin' section of that document.
 3. Ensure your server is running Towny 0.96.5.12 or newer.
@@ -41,12 +41,13 @@
 10. Reload your towny configs & perms, by running '/ta reload all', or restart your server.
 11. And that's it. Note that SiegeWar has no added database, everything is stored in Towny's town metadata.
 
-### Migration Install (when migrating from the Legacy bundled version)
-1. First note the following
+### Migration Installation Steps 
+1. Use these only when migrating from the Legacy bundled version.
+2. Note the following
 <table align=center>
 <tr><td>
 <br>The SiegeWar.jar version uses metadata instead of the old sieges.txt and sieges folder in the towny database.<br><br> By switching to the new SiegeWar any existing sieges and old siege war settings in Towns will vanish.<br><br> It is recommended to use a batch-text-editor to edit the townname.txt files in the towny\data\towns\ folder, changing the `peaceful=` setting to `neutral=`.</td></tr>
 </table>
-2. Now follow the normal install steps.
+3. Now follow the normal install steps.
 
 
