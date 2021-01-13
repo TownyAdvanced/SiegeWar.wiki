@@ -31,7 +31,7 @@
 **EXAMPLE OF A SIEGE**
 > <br> Background | For ages, the nation of the Stone Dwarves has eyed with greed the fertile lands of the Elven Woodland realm, across the river.
 > <br> Background | A new king, Skullsplitter101, has recently ascended to the Granite throne, and now in the great hall he steels his troops for war.
-> <br>  With banners ready, and diamond swords sharp, 10 dwarves emerge from their capital and march across the river, stopping at the cut stone walls of the town of Woodlandia.
+> <br> Background | With banners ready, and diamond swords sharp, 10 dwarves emerge from their capital and march across the river, stopping at the cut stone walls of the town of Woodlandia.
 > <br> Background | With one swift action, Skullsplitter 101 takes out a banner, and plants the banner outside the walls. A global message goes out - A siege has begun!.
 > <br> 00:00:05 (Days:Hours:Minutes) | BATTLE!!! The citizens of woodlandia  rush to action. 3 players in the town immediately rush to attack the dwarves. They fight bravely but are cut down.
 > <br> The elves fall back and regroup.
