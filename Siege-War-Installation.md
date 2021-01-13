@@ -1,7 +1,7 @@
 ### Normal Install
 STEPS:
-1. Read the user guide to ensure you know the basics of what the system does
-2. Pay careful attention to the short 'rollout' section in that document
+1. Read the [user guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide) to ensure you know the basics of what the system does
+2. Pay careful attention to the short 'Admin' section of that document
 3. Ensure your server is running Towny 0.96.5.12 or newer
 4. Download the siegewar plugin jar from [here](https://github.com/TownyAdvanced/SiegeWar/releases)
 5. Stop your server
