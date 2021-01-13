@@ -38,8 +38,9 @@
 > siegewar.immune.to.war.nausea 
 > siegewar.immune.to.battle.fatigue 
 > ```
-10. Reload your towny configs & perms, by running '/ta reload all', or restart your server.
-11. And that's it. Note that SiegeWar has no added database, everything is stored in Towny's town metadata.
+10. Stop your server
+11. Start your server
+12. And that's it. Note that SiegeWar has no added database, everything is stored in Towny's town metadata.
 
 ### Installation Steps for Migrating Users
 1. Use these steps only when migrating from the Legacy bundled version to the Plugin version.
