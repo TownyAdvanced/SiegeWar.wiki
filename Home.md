@@ -29,10 +29,10 @@
   - Capture Town:   If the attacker has won, they may place a second coloured banner outside  the town. This will capture the town, and forcibly add it to the victorious nation. (which it cannot leave for a few days)
 
 **EXAMPLE OF A SIEGE**
-> <br> Background | For ages, the nation of the Stone Dwarves has eyed with greed the fertile lands of the Elven Woodland realm, across the river.
-> <br> Background | A new king, Skullsplitter101, has recently ascended to the Granite throne, and now in the great hall he steels his troops for war.
-> <br> Background | With banners ready, and diamond swords sharp, 10 dwarves emerge from their capital and march across the river, stopping at the cut stone walls of the town of Woodlandia.
-> <br> Background | With one swift action, Skullsplitter 101 takes out a banner, and plants the banner outside the walls. A global message goes out - A siege has begun!.
+> <br> | For ages, the nation of the Stone Dwarves has eyed with greed the fertile lands of the Elven Woodland realm, across the river.
+> <br> | A new king, Skullsplitter101, has recently ascended to the Granite throne, and now in the great hall he steels his troops for war.
+> <br> | With banners ready, and diamond swords sharp, 10 dwarves emerge from their capital and march across the river, stopping at the cut stone walls of the town of Woodlandia.
+> <br> | With one swift action, Skullsplitter 101 takes out a banner, and plants the banner outside the walls. A global message goes out - A siege has begun!.
 > <br> 00:00:05 (Days:Hours:Minutes) | BATTLE!!! The citizens of woodlandia  rush to action. 3 players in the town immediately rush to attack the dwarves. They fight bravely but are cut down.
 > <br> The elves fall back and regroup.
 > <br> 00:00:30 | The dwarves, having gained banner control and with many soldiers now on the banner control list, feel that this will be a walkover. They appoint one player as a sentry, who occasionally checks the siege zone for danger, while the other dwarves go back to mining, building, and trading.
