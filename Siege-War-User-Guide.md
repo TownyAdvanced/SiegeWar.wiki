@@ -47,8 +47,8 @@
    - Configure nation tax to a sensible maximum, because recently captured towns have no choice but to pay this.
 
 2. Manage Rollout 
- - Give players a few days to prepare before enabling the system fully.
- - This could be done by dropping in the plugin, then using the admin command to set the siege-immunity-times of all towns to a few days, allowing players to setup military ranks or toggle peaceful etc.
+   - Give players a few days to prepare before enabling the system fully.
+   - This could be done by dropping in the plugin, then using the admin command to set the siege-immunity-times of all towns to a few days, allowing players to setup military ranks or toggle peaceful etc.
 
 ## MODERATION GUIDE 
 1. Prevent/Rollback Siege-Zone-Grief
