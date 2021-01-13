@@ -1,5 +1,4 @@
 ### Normal Install
-STEPS:
 1. Read the [user guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide) to ensure you know the basics of the war system.
 2. Pay careful attention to the short 'Admin' section of that document.
 3. Ensure your server is running Towny 0.96.5.12 or newer.
