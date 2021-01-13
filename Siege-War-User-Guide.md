@@ -1,7 +1,3 @@
-[]()Siege War
--------------
-Siege War is a non-destructive war-on-demand system focused on geo-politics
-
 ## FEATURES 
 * Sieges are between nations - who attack, and towns - who defend
 * A nation can start a siege against a town at any time (except when a town is new, recently besieged, or peaceful)
