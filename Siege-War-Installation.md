@@ -1,4 +1,4 @@
-### Installation Steps for First-Time SiegeWar Users
+### Installation Steps for First-Time Users
 1. Read the [user guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide) to ensure you know the basics of the war system.
 2. Pay careful attention to the short 'Admin' section of that document.
 3. Ensure your server is running Towny 0.96.5.12 or newer.
@@ -41,7 +41,7 @@
 10. Reload your towny configs & perms, by running '/ta reload all', or restart your server.
 11. And that's it. Note that SiegeWar has no added database, everything is stored in Towny's town metadata.
 
-### Installation Steps for Migrating Siege-War Users
+### Installation Steps for Migrating Users
 1. Use these steps only when migrating from the Legacy bundled version to the Plugin version.
 2. Note the following
 <table align=center>
