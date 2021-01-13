@@ -42,7 +42,7 @@
 11. And that's it. Note that SiegeWar has no added database, everything is stored in Towny's town metadata.
 
 ### Migration Installation Steps 
-1. Use these only when migrating from the Legacy bundled version.
+1. Use these steps only when migrating from the Legacy bundled version.
 2. Note the following
 <table align=center>
 <tr><td>
