@@ -11,7 +11,7 @@
 
 - Siege War also supports 'casual' and 'cross-timezone' player bases.  Each siege is typically of a moderate duration (e.g. 3 days), which has the advantage of allowing both 'dedicated' and  'casual/cross-timezone' players to become involved and contribute meaningfully to most wars. 
 
-- Siege War also provides a 'Peacefulness' mechanic for towns which want to live in peace. This feature allows a town to become immune to sieges and taxes, in return for giving up some control over its national destiny, and causing its residents to experience 'war nausea' if they approach a siege zone.
+- Siege War also provides a 'Peacefulness' mechanic for towns which want to live in peace. This feature allows a town to become immune to sieges and taxes, in return for giving up some control over its national destiny, and causing its residents to experience 'war allergy' if they approach a siege zone.
 
 - This war system may appeal to:
 1. Servers who would like their players to "Build an empire", and/or "Conquer the World".
