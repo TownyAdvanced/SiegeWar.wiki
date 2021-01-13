@@ -6,7 +6,7 @@
 5. Stop your server.
 6. Drop the siegewar jar into your server plugins folder.
 7. Start your server.
-8. Open the siegewar config.yml file, read the comments on the different settings, and make any changes you would like.
+8. Open the siegewar config.yml file, read about what each config setting does, and make any changes you would like.
 9. Make the following changes to your townyperms.yml file:
 > To the mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
