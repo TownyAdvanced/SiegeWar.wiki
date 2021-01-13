@@ -38,10 +38,10 @@
 4. With one swift action, Skullsplitter 101 takes out a banner, and plants the banner outside the walls. A global message goes out - A siege has begun!.
 5. T+5 minutes: BATTLE!!! The citizens of woodlandia  rush to action. 3 players in the town immediately rush to attack the dwarves. They fight bravely but are cut down.
 6. The elves fall back and regroup
-7. T+10 minutes: the dwarves, having established a good points difference, feel that this will be a walkover. They appoint one player as a 'loose sentry', who will occasionally check on the siege zone, while the other dwarves go back to building and trading.
+7. T+30 minutes: the dwarves, having gained banner control and with many soldiers now on the banner control list, feel that this will be a walkover. They appoint one player as a 'sentry', who occasionally checks the siege zone for danger, while the other dwarves go back to building and trading.
 8. T+2 hours:  the elves have finally organized a group of 5 players to repel the dwarves, and march to the siege zone. They find it unoccupied and secure the area.
 9. T+3 hours: The sentry returns, surveys the area and raises the alarm. 6 dwarves march to the siege zone.
-10. T+3 hours: CLOSE BATTLE!!!. A furious battle results in many casualties, and the elves are driven off. Both sides retired for the day
+10. T+4 hours: CLOSE BATTLE!!!. A furious battle results in many casualties, and the elves are driven off. Both sides retired for the day
 11. T+5-11 hours: Some casual players come and go, with many minor battles at the siegezone. Generally the dwarves hold
 12. T+1 day:  This is a day for diplomacy, with Elvish envoys sent far and wide for reinforcements.
 Eventually the Kingdom of Necromancers answer the call and agrees to come.
