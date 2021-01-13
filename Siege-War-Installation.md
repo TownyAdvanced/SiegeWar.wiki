@@ -46,7 +46,7 @@
 2. Note the following
 <table align=center>
 <tr><td>
-<br>The SiegeWar.jar version uses metadata instead of the old sieges.txt and sieges folder in the towny database.<br><br> By switching to the new SiegeWar any existing sieges and old siege war settings in Towns will vanish.<br><br> It is recommended to use a batch-text-editor to edit the townname.txt files in the towny\data\towns\ folder, changing the `peaceful=` setting to `neutral=`.</td></tr>
+<br>The SiegeWar.jar version uses metadata instead of the old sieges.txt and sieges folder in the towny database.<br><br> By switching to the new SiegeWar any existing sieges and old siege war settings in Towns will vanish.<br><br> If you wish to migrate town peacefulness statuses, use a batch-text-editor to edit the townname.txt files in the towny\data\towns\ folder, changing the `peaceful=` setting to `neutral=`.</td></tr>
 </table>
 3. Now follow the normal install steps.
 
