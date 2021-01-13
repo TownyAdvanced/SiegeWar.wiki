@@ -3,22 +3,7 @@
 * [Siege War Project including Downloads](https://github.com/TownyAdvanced/Towny/projects/10)
 * [Siege War Install Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-Installation)
 
-Goosius' Original Pre-amble follows:
-
-----
-Hello!
-
 **INTRODUCTION**
-
-As promised a few weeks ago, the following is a PR for a new optional war system,
-called 'Siege War'.
-
-Briefly who I am: A professional programmer, huge Towny fan, and huge far of virtual waaaaar! :-)
-
-**FEATURE SUMMARY**
-
-So on to the feature.  
-How does it work ? 
 
 - Siege War is a non-destructive, war-on-demand system, focusing on geo-politics.
 
@@ -33,11 +18,6 @@ How does it work ?
 2. Servers who like the idea of a war system, but are reluctant to enable anything that would damage existing settlements or structures.
 3. Servers who have many casual players who drop in for a few hours a week, who would enjoy getting involved in a war, but don't have capacity to arrange involvement in an organised event.
 4. Servers which are international, with many cross-timezone players.
-
-**CASE STUDIES OF SERVERS**
-
-1. https://earthmc.net/   --- A "geopolitical sandbox server", which encourages players to "Form your own town, join a nation and conquer earth!". Currently not using any war system. Siege War is ideally suited to strategic geopolitics, and facilitating imperial conquest.
-2. https://minesuperior.com/ --- A popular TownyServer which I have played much, which is filled with great towns and landmarks. Many nations exist, but these are often treated as just an easy way to get extra town blocks. Siegewar could be suitable to deploy, as it would restore the importance of Nations and perhaps facilitate more community engagement (which is applicable to many servers).
 
 **MECHANICS**
 
