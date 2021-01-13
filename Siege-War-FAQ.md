@@ -55,8 +55,6 @@ A.
          Thus smaller nations will avoid pvp.
 5. Is the 'counterattack_booster_enabled' setting turned off ?
          This is off by default, but if enabled will encourage the weaker side to counter-attack and regain banner control.
-6. Is the 'pillaging_enabled' setting turned off ?
-         This is off by default, but if enabled will encourage the sides to more-violently compete for banner-control.
 
 **Step 2**
 * Enable features / adjust values.
@@ -105,7 +103,6 @@ A.
 1. Reduce the costs of war, to shift the system towards being more 'chess-like', in which players can compete against each other without any big losses or bad feelings.
 1.1. Enable the keep_inventory_on_siege_death config. (so that a battle death does not mean a god kit gone)
 1.2. Keep plunder to 15% or less of the town bank. 
-1.3. Enable the player health limiter config. (This is a less important tweak)
 
 2. Enable tactical invisibility, increasing the respect players may have for their opponents' armies, more so that if each side knew all details of the enemy army positions.
 
@@ -138,10 +135,10 @@ A.
 
 Q. I am preparing for a siegewar trial and I am concerned the plunder money steal would create toxicity. Will it create a more relaxed server experience if I disable it?.
 
-A. No. If you disable it, it will more likely creare a LESS relaxed server experience.
+A. No. If you disable it, it will more likely create a LESS relaxed server experience.
 * The true value of plunder is not simply an adjustment of bank balances.
 * Rather, the feature works as a 'glue' which allows empires to grow and hold together.
-* A famous example of this in R.L. was the Mongols. Many towns in their path would quickly throw their doors open and surrender without a fight, simply to avoid the threat of plunder. The mongols would then generally peacefully occupy such towns.
+* A famous example of this in R.L. was the Mongols. Many towns in their path would quickly throw their doors open and surrender without a fight, simply to avoid the threat of plunder. The Mongols would then generally peacefully occupy such towns.
 * Without plunder, aggression levels would be predicted to be higher. Because there would be less material cost in losing, then there would be less need for negotiation. Thus towns would be predicted to fight to the bitter end of most sieges (rather than negotiate or surrender early), and revolts would happen more frequently for the same reasons, stifling nation growth and stability.
 
 ***
