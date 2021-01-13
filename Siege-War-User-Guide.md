@@ -9,7 +9,7 @@
 * Soldier inventory item durability is degraded by 10% if killed during a siege (similar to the system used in top online RPG games e.g. WOW, LOTRO)
 * Soldiers can disappear from the dynmap at any time (unlocking the development and use of both basic & advanced military tactics)
 * Player battle fatigue is moderated  (because fighting is organised into  hour 'battle sessions' for each player. After each session, the player gets a 10 min. enforced break from combat)
-* Peaceful towns can opt out of war (by toggling 'peaceful', a town opts out of war, receiving immunity from siege attacks & taxes. In return, its nation choice is more restricted. See below for full details)
+* Peaceful towns can opt out of war (by toggling 'peaceful', a town opts out of war, receiving immunity from siege attacks & taxes. In return, its nation choice is more restricted, and its residents suffer from 'war nausea' if they approach a siege zone. See below for full details)
 
 ## ACTIONS 
 * Go Tactically Invisible - As a player, equip a specific combination of items in your hands to disappear from the dynmap. Combos:
