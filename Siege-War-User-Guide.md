@@ -27,8 +27,8 @@
 ## COMMANDS
 
 (Player)
-* View Town Siege Information - `/t [town name]` - View town information, including any siege affecting the town.
-* View Nation Siege Information - `/n [nation name]` - View nation information, including any sieges the nation is involved in.
+* View Town Siege Information - `/t [town name]` - View town screen, including information on any siege affecting the town.
+* View Nation Siege Information - `/n [nation name]` - View nation screen, including information on any sieges the nation is involved in.
 * Toggle Town Siege Information HUD - `/sw hud [town name]` - Toggle a convenient HUD on/off, to constantly view the status of a particular siege.
 * Assign Town Military Ranks - `/t rank add [player name] [rank]` - As a mayor, assign ranks: guard, sheriff. Both can gain banner control in defence.
 * Assign Nation Military Ranks - `/n rank add [player name] [rank]` - As a king, assign ranks: soldier, captain, general. All can gain banner control in attack. Captains/generals have a leadership aura which affects nearby kill points, and generals can execute siege attack/abandon/invade/plunder.
