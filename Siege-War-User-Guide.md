@@ -1,15 +1,15 @@
 ## FEATURES 
-* Sieges are between nations - who attack, and towns - who defend
-* A nation can start a siege against a town at any time (except when a town is new, recently besieged, or peaceful)
-* Towns cannot fall due to war costs (they can only go 'bankrupt', preserving the town completely but blocking expansion)
-* Town structures & stored items remain safe (because town perm protections are unaffected)
-* Towns can be plundered (transferring wealth from the defeated town to the victorious nation)
-* Towns can be captured (temporarily adding the defeated town to the victorious nation)
-* Casual & cross-timezone players can contribute to most wars (because the siege duration is 3 days)
-* Soldier inventory item durability is degraded by 10% if killed during a siege (similar to the system used in top online RPG games e.g. WOW, LOTRO)
-* Soldiers can disappear from the dynmap at any time (unlocking the development and use of both basic & advanced military tactics)
-* Player battle fatigue is moderated  (because fighting is organised into  hour 'battle sessions' for each player. After each session, the player gets a 10 min. enforced break from combat)
-* Peaceful towns can opt out of war (by toggling 'peaceful', a town opts out of war, receiving immunity from siege attacks & taxes. In return, its nation choice is more restricted, and its residents suffer from 'war allergy' if they approach a siege zone. See the commands section below for full details)
+* Sieges are between nations - who attack, and towns - who defend.
+* A nation can start a siege against a town at any time (except when a town is new, recently besieged, or peaceful).
+* Towns cannot fall due to war costs (they can only go 'bankrupt', preserving the town completely but blocking expansion).
+* Town structures & stored items remain safe (because town perm protections are unaffected).
+* Towns can be plundered (transferring wealth from the defeated town to the victorious nation).
+* Towns can be captured (temporarily adding the defeated town to the victorious nation).
+* Casual & cross-timezone players can contribute to most wars (because the siege duration is 3 days).
+* Soldier inventory item durability is degraded by 10% if killed during a siege (similar to the system used in top online RPG games e.g. WOW, LOTRO).
+* Soldiers can disappear from the dynmap at any time (unlocking the development and use of both basic & advanced military tactics).
+* Player battle fatigue is moderated  (because fighting is organised into  hour 'battle sessions' for each player. After each session, the player gets a 10 min. enforced break from combat).
+* Peaceful towns can opt out of war (by toggling 'peaceful', a town opts out of war, receiving immunity from siege attacks & taxes. In return, its nation choice is more restricted, and its residents suffer from 'war allergy' if they approach a siege zone. See the commands section below for full details).
 
 ## ACTIONS 
 * Go Tactically Invisible - As a player, equip a specific combination of items in your hands to disappear from the dynmap. Combos:
@@ -30,21 +30,21 @@
 * Assign Town Military Ranks - `/t rank add [player name] [rank]` - As a mayor, assign ranks: guard, sheriff. Both can gain banner control in defence.
 * Assign Nation Military Ranks - `/n rank add [player name] [rank]` - As a king, assign ranks: soldier, captain, general. All can gain banner control in attack. Captains/generals have a leadership aura which affects nearby kill points, and generals can execute siege attack/abandon/invade/plunder.
 * Toggle HUD - `/sw hud [town name]` - Toggle a convenient HUD on/off, to constantly see the status of a particular siege. 
-* View Town Siege Information - `/t [town name]` - View detailed information on a siege affecting any town
-* View Nation Siege Information - `/n [nation name]` - View a list of sieges any nation is involved in
+* View Town Siege Information - `/t [town name]` - View detailed information on a siege affecting any town.
+* View Nation Siege Information - `/n [nation name]` - View a list of sieges any nation is involved in.
 * Toggle Town Peacefulness - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. The status will be confirmed in 5 days (2 days if the town is new). Once confirmed, the town becomes immune to sieges, taxes, & nationality-spawn-restrictions. It gets a public /t spawn (if it didn't have one already). Nation choice is more restricted, the town can only choose a nation which has a 'guardian town' with 75 chunks. A town qualifies as a guardian town if it has 30 plots or more, not-peaceful, not sieged, not recently-sieged, and the nation is open. Peaceful Town residents cannot receive nation-military ranks, and are afflicted by 'war allergy' if they enter a siege zone.
 * Revolt - `/n leave` - As a mayor, immediately leave your current nation. This action is considered a 'revolt' (regardless of whether you are occupied or not), and requires that your town does not have an active 'revolt cooldown'. This action will send a global message to let the server know you have revolted against the nation!. If you wish to leave quietly, you must convince the king to remove your town using the relevant nation command.
-* Ruin Town - `/t delete` - As a mayor, deny your town to an invader. Your town will enter a ruined state for 3 days, after which full deletion occurs. In this state, all perm protections are disabled. (This is a Towny command)
-* Reclaim Town - `/t reclaim` - As a resident, if your town falls into ruin, then after 24 hrs. have passed, reclaim it and become mayor (This is a towny command.)
+* Ruin Town - `/t delete` - As a mayor, deny your town to an invader. Your town will enter a ruined state for 3 days, after which full deletion occurs. In this state, all perm protections are disabled.
+* Reclaim Town - `/t reclaim` - As a resident, if your town falls into ruin, then after 24 hrs. have passed, reclaim it and become mayor.
 * Receive Nation Refund - `/sw nation refund` (if using SiegeWar.jar) or `/n refund` (if using Towny-with-SiegeWar.jar) - As a king, if your nation gets deleted for any reason, including capture of your last town, you will be refunded(80%) of the initial setup cost. This command claims that refund.
 
 (Admin)
-* Set siege immunities - `/swa immuity ...` (if using SiegeWar.jar) or `/ta set siegeimmunities ...` (if using Towny-with-SiegeWar.jar) - Set siege immunities for 1 town, all towns in a nation, or all towns
-* End a siege - `/swa siege [town name] end`
-* Set siege points - `/swa siege [town name] setpoints [points]`
-* Set the siege captured flag - `/swa town [town name] setcaptured [true/false]`
-* Set the siege plundered flag - `/swa town [town name] setplundered [true/false]`
-* Reload the SiegeWar config & language files - `/swa reload`
+* Set siege immunities - `/swa immuity ...` (if using SiegeWar.jar) or `/ta set siegeimmunities ...` (if using Towny-with-SiegeWar.jar) - Set siege immunities for 1 town, all towns in a nation, or all towns.
+* End a siege - `/swa siege [town name] end`.
+* Set siege points - `/swa siege [town name] setpoints [points]`.
+* Set the siege captured flag - `/swa town [town name] setcaptured [true/false]`.
+* Set the siege plundered flag - `/swa town [town name] setplundered [true/false]`.
+* Reload the SiegeWar config & language files - `/swa reload`.
 
 ## ADMIN GUIDE
 1. Configure Carefully
@@ -68,8 +68,9 @@
    - Example: "If you wish to surround a town with another town, the inner one must be peaceful."
 
 ## SUPPORTING PLUGINS 
-- Respawn protection - If possible, add respawn protection (e.g. temporary damage immunity after respawn), so that players are not 'spawn killed' during battles.
-- Knockback Nerfing - To prevent extensive trap-warfare, if possible add nerfing of knockback effects, so players cannot be easily knocked into traps
+- Respawn protection - To prevent players being 'spawn killed' during sieges, add some respawn protection (e.g. temporary damage immunity after respawn).
+- Knockback Nerfing - To prevent extensive trap-warfare, add nerfing of knockback effects, so players cannot be easily knocked into traps.
+- TNT Minecart Nerfing - TNT minecarts can unbalance sieges by allowing defenders to construct them in the town and roll them out onto the siegezone, dropping them onto attackers from a great height. Add a serverwide restriction on creating these carts.
 
-### NOTE ON THE NUMBERS SHOWN ABOVE
-- The numbers in this user-guide are just defaults - Almost all values can be modified to suit individual servers.
+### NOTE ON SPECIFIC VALUES SHOWN ON THIS PAGE
+- The specific values (e.g. 30%, 2, 500) shown on this page are just defaults - Almost all values can be modified in the config.yml file, to suit individual servers.
