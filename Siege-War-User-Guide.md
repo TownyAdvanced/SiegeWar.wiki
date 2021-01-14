@@ -31,20 +31,20 @@
 * Assign Nation Military Ranks - `<Use normal ranks system>` - As a king, assign: soldier, captain, general. All can gain banner control in attack. Captains/generals have a leadership aura which affects nearby kill points, and generals can execute siege attack/abandon/invade/plunder.
 * Toggle HUD - `/sw hud [town name]` - Toggle a nice HUD on/off, to constantly see the status of a particular siege. 
 * View Town Siege Information - `/t <town name>` - View detailed information on a siege affecting any town
-* View Nation Siege Information - `\n <nation name>` - View a list of sieges any nation is involved in
+* View Nation Siege Information - `/n <nation name>` - View a list of sieges any nation is involved in
 * Toggle Town Peacefulness - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. The status will be confirmed in 5 days (2 days if the town is new). Once confirmed, the town becomes immune to sieges, taxes, & nationality-spawn-restrictions. It gets a public /t spawn (if it didn't have one already). Nation choice is more restricted, the town can only choose a nation which has a 'guardian town' with 75 chunks. A town qualifies as a guardian town if it has 30 plots or more, not-peaceful, not sieged, not recently-sieged, and the nation is open. Peaceful Town residents cannot receive nation-military ranks, and are afflicted by 'war allergy' if they enter a siege zone.
-* Revolt - `\n leave` - As a mayor, immediately leave your current nation. This action is considered a 'revolt' (regardless of whether you are occupied or not), and requires that your town does not have an active 'revolt cooldown'. This action will send a global message to let the server know you have revolted against the nation!. If you wish to leave quietly, you must convince the king to remove your town using the relevant nation command.
+* Revolt - `/n leave` - As a mayor, immediately leave your current nation. This action is considered a 'revolt' (regardless of whether you are occupied or not), and requires that your town does not have an active 'revolt cooldown'. This action will send a global message to let the server know you have revolted against the nation!. If you wish to leave quietly, you must convince the king to remove your town using the relevant nation command.
 * Ruin Town - `/t delete` - As a mayor, deny your town to an invader. Your town will enter a ruined state for 3 days, after which full deletion occurs. In this state, all perm protections are disabled. (This is a Towny command)
 * Reclaim Town - `/t reclaim` - As a resident, if your town falls into ruin, then after 24 hrs. have passed, reclaim it and become mayor (This is a towny command.)
-* Receive Nation Refund - `/sw nation refund` (if using `SiegeWar.jar`) or `/n refund` (if using `Towny-with-SiegeWar.jar`) - As a king, if your nation gets deleted for any reason, including capture of your last town, you will be refunded(80%) of the initial setup cost. This command claims that refund.
+* Receive Nation Refund - `/sw nation refund` (if using SiegeWar.jar) or `/n refund` (if using Towny-with-SiegeWar.jar) - As a king, if your nation gets deleted for any reason, including capture of your last town, you will be refunded(80%) of the initial setup cost. This command claims that refund.
 
 (Admin)
-* Set siege immunities - `/swa immuity [alltowns/nation/town] [hours]` (if using `SiegeWar.jar`) or `/ta set siegeimmunities ...` (if using `Towny-with-SiegeWar.jar`) - Set siege immunities for 1 town, all towns in a nation, or all towns
-* End a siege - /swa siege [town_name] end
-* Set siege points - /swa siege [town_name] setpoints [points]
-* Set the siege captured flag - /swa town [town_name] setcaptured [true/false]
-* Set the siege plundered flag - /swa town [town_name] setplundered [true/false]
-* Reload the SiegeWar config & language files - /swa reload
+* Set siege immunities - `/swa immuity [alltowns/nation/town] [hours]` (if using SiegeWar.jar) or `/ta set siegeimmunities ...` (if using Towny-with-SiegeWar.jar) - Set siege immunities for 1 town, all towns in a nation, or all towns
+* End a siege - `/swa siege [town_name] end`
+* Set siege points - `/swa siege [town name] setpoints [points]`
+* Set the siege captured flag - `/swa town [town name] setcaptured [true/false]`
+* Set the siege plundered flag - `/swa town [town name] setplundered [true/false]`
+* Reload the SiegeWar config & language files - `/swa reload`
 
 ## ADMIN GUIDE
 1. Configure Carefully
