@@ -73,4 +73,4 @@
 - TNT Minecart Nerfing - TNT minecarts can unbalance sieges by allowing defenders to construct them in the town and roll them out onto the siegezone, dropping them onto attackers from a great height. Add a serverwide restriction on creating these carts.
 
 ### NOTE ON SPECIFIC VALUES SHOWN ON THIS PAGE
-- The specific values (e.g. 30%, 2, 500) shown on this page are just defaults - Almost all values can be modified in the config.yml file, to suit individual servers.
+- Any specific values shown on this page (e.g. 30%, 2, 500)  are just defaults - All (or almost all) values can be modified in the config.yml file, to suit individual servers.
