@@ -38,8 +38,8 @@
 > siegewar.immune.to.war.nausea 
 > siegewar.immune.to.battle.fatigue 
 > ```
-10. Stop your server
-11. Start your server
+10. Run "sw reload" to reload the modified siegewar config file
+11. Run "ta reload townyperms" to reload the modified townyperms file
 12. And that's it. Note that SiegeWar has no added database, everything is stored in Towny's town metadata.
 
 ### Installation Steps for Migrating Users
