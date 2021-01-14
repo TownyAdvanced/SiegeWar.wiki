@@ -27,11 +27,11 @@
 ## COMMANDS
 
 (Player)
-* Assign Town Military Ranks - `/t rank add [player name] [rank]` - As a mayor, assign ranks: guard, sheriff. Both can gain banner control in defence.
-* Assign Nation Military Ranks - `/n rank add [player name] [rank]` - As a king, assign ranks: soldier, captain, general. All can gain banner control in attack. Captains/generals have a leadership aura which affects nearby kill points, and generals can execute siege attack/abandon/invade/plunder.
 * Toggle HUD - `/sw hud [town name]` - Toggle a convenient HUD on/off, to constantly see the status of a particular siege. 
 * View Town Siege Information - `/t [town name]` - View detailed information on a siege affecting any town.
 * View Nation Siege Information - `/n [nation name]` - View a list of sieges any nation is involved in.
+* Assign Town Military Ranks - `/t rank add [player name] [rank]` - As a mayor, assign ranks: guard, sheriff. Both can gain banner control in defence.
+* Assign Nation Military Ranks - `/n rank add [player name] [rank]` - As a king, assign ranks: soldier, captain, general. All can gain banner control in attack. Captains/generals have a leadership aura which affects nearby kill points, and generals can execute siege attack/abandon/invade/plunder.
 * Toggle Town Peacefulness - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. The status will be confirmed in 5 days (2 days if the town is new). Once confirmed, the town becomes immune to sieges, taxes, & nationality-spawn-restrictions. It gets a public /t spawn (if it didn't have one already). Nation choice is more restricted, the town can only choose a nation which has a 'guardian town' with 75 chunks. A town qualifies as a guardian town if it has 30 plots or more, not-peaceful, not sieged, not recently-sieged, and the nation is open. Peaceful Town residents cannot receive nation-military ranks, and are afflicted by 'war allergy' if they enter a siege zone.
 * Revolt - `/n leave` - As a mayor, immediately leave your current nation. This action is considered a 'revolt' (regardless of whether you are occupied or not), and requires that your town does not have an active 'revolt cooldown'. This action will send a global message to let the server know you have revolted against the nation!. If you wish to leave quietly, you must convince the king to remove your town using the relevant nation command.
 * Ruin Town - `/t delete` - As a mayor, deny your town to an invader. Your town will enter a ruined state for 3 days, after which full deletion occurs. In this state, all perm protections are disabled.
