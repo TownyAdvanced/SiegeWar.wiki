@@ -27,7 +27,7 @@
 ## COMMANDS
 
 (Player)
-* View Town Siege Information - `/t [town name]` - See if the town is under siege, and view full information about the siege (if any).
+* View Town Siege Information - `/t [town name]` - See if the given town is under siege, and view full information about the siege (if any).
 * View Nation Siege Information - `/n [nation name]` - View a list of all sieges the nation is involved in (if any).
 * Toggle Town Siege Information HUD - `/sw hud [town name]` - Toggle a convenient HUD on/off, to constantly view information about a particular siege.
 * Assign Town Military Ranks - `/t rank add [player name] [rank]` - As a mayor, assign ranks: guard, sheriff. Both can gain banner control in defence.
