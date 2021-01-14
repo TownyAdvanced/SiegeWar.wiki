@@ -2,11 +2,11 @@
 1. Read the [user guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide) to ensure you know the basics of the war system.
 2. Pay careful attention to the short 'Admin' section of that document.
 3. Ensure your server is running Towny 0.96.5.12 or newer.
-4. Download the siegewar plugin jar from [here](https://github.com/TownyAdvanced/SiegeWar/releases).
+4. Download the SiegeWar plugin jar from [here](https://github.com/TownyAdvanced/SiegeWar/releases).
 5. Stop your server.
-6. Drop the siegewar jar into your server plugins folder.
+6. Drop the SiegeWar jar into your server plugins folder.
 7. Start your server.
-8. Open the siegewar config.yml file, read about what each config setting does, and make any changes you would like.
+8. Open the SiegeWar config.yml file, read about what each config setting does, and make any changes you would like.
 9. Make the following changes to your townyperms.yml file:
 > To the mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
@@ -38,8 +38,8 @@
 > siegewar.immune.to.war.nausea 
 > siegewar.immune.to.battle.fatigue 
 > ```
-10. Run "sw reload" to reload the modified siegewar config file
-11. Run "ta reload townyperms" to reload the modified townyperms file
+10. Run `sw reload` to reload the modified siegewar config file
+11. Run `ta reload townyperms` to reload the modified townyperms file
 12. And that's it. Note that SiegeWar has no added database, everything is stored in Towny's town metadata.
 
 ### Installation Steps for Migrating Users
@@ -47,8 +47,8 @@
 2. Note the following:
    - The SiegeWar.jar version uses metadata instead of the old sieges.txt and sieges folder in the towny database.
    - By switching to the new SiegeWar any existing sieges will vanish.
-   - If you wish to preserve existing config settings, then before migrating, make a backup copy of your towny config.yml file, which you can use later to migrate your setting over to the config.yml in the new Siegewar plugin folder.
+   - If you wish to preserve existing config settings, then before migrating, make a backup copy of your Towny config.yml file, which you can later use to migrates your settings over to the config.yml within the new Siegewar plugin folder.
    - Also, if you wish to preserve town peacefulness statuses, then before migrating, use a batch-text-editor to edit the townname.txt files in the towny\data\towns\ folder, changing the `peaceful=` setting to `neutral=`.
-3. Now follow the normal install steps.
+3. Now follow the install steps listed in the previous section (Installation Steps for First-Time Users).
 
 
