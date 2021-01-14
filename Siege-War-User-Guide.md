@@ -29,7 +29,7 @@
 (Player)
 * View Town Siege Information - `/t [town name]` - See if the given town is under siege, and view full information about the siege (if any).
 * View Nation Siege Information - `/n [nation name]` - View a list of all sieges the nation is involved in (if any).
-* Toggle Town Siege Information HUD - `/sw hud [town name]` - Toggle a convenient HUD on/off, to constantly view information about a particular siege.
+* Toggle Town Siege Information HUD - `/sw hud [town name]` - Toggle a convenient HUD on/off, to constantly monitor the progress of a particular siege.
 * Assign Town Military Ranks - `/t rank add [player name] [rank]` - As a mayor, assign ranks: guard, sheriff. Both can gain banner control in defence.
 * Assign Nation Military Ranks - `/n rank add [player name] [rank]` - As a king, assign ranks: soldier, captain, general. All can gain banner control in attack. Captains/generals have a leadership aura which affects nearby kill points, and generals can execute siege attack/abandon/invade/plunder.
 * Toggle Town Peacefulness - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. The status will be confirmed in 5 days (2 days if the town is new). Once confirmed, the town becomes immune to sieges, taxes, & nationality-spawn-restrictions. It gets a public /t spawn (if it didn't have one already). Nation choice is more restricted, the town can only choose a nation which has a 'guardian town' with 75 chunks. A town qualifies as a guardian town if it has 30 plots or more, not-peaceful, not sieged, not recently-sieged, and the nation is open. Peaceful Town residents cannot receive nation-military ranks, and are afflicted by 'war allergy' if they enter a siege zone.
