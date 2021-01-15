@@ -1,3 +1,8 @@
+Index:
+- [Installation Steps for First-Time Users](#installation-steps-for-first-time-users)
+- [Installation Steps for Migrating Users](#installation-steps-for-migrating-users) (Towny-with-SiegeWar-built-in)
+
+----
 ### Installation Steps for First-Time Users
 1. Read the [user guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide) to ensure you know the basics of the war system.
 2. Pay careful attention to the short 'Admin' section of that document.
