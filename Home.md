@@ -4,19 +4,14 @@
 
 **INTRODUCTION**
 
-- Siege War is a non-destructive, war-on-demand system, focusing on geo-politics.
-
-- In comparison to the 'Event War' system, which delivers a visceral and destructive 'Battle Royale' occasion, and 'Flag War' which also tends to be more short-term and destructive, Siege War is a more strategic & political option. The system is completely non-destructive to buildings, because town build perms are completely unaffected. Towns can only be captured in their entirety, leaving the mayor in place, and casting the victorious nation as an 'occupying power'. 
-
-- Siege War also supports 'casual' and 'cross-timezone' player bases.  Each siege is typically of a moderate duration (e.g. 3 days), which has the advantage of allowing both 'dedicated' and  'casual/cross-timezone' players to become involved and contribute meaningfully to most wars. 
-
+- Siege War is a minimally destructive, war-on-demand system, focusing on geo-politics.
+- Siege War allows sieges to be started on demand by player kings, with no scheduling or admin intervention required.
+- Siege War is (by default) completely non-destructive to towns. 
+  - If a town is captured, it is captured in its entirety, leaving the mayor in place, and with no changes to plot perms. The victorious nation is cast as an 'occupying power'. 
+  - If a town is plundered after being defeated in a siege, it will lose some money, but even if it runs out of money it will not be destroyed, but rather set to a 'bankrupt' state, where the town cannot recruit, expand, or build until the debt is repaid.
+  - Optionally, SiegeWar can be configured to be more destructive by disabling the bankruptcy feature, thus causing bankrupted towns to fall into a ruined state where their town structures can be destroyed and items stolen from chests.
 - Siege War also provides a 'Peacefulness' mechanic for towns which want to live in peace. This feature allows a town to become immune to sieges and taxes, in return for giving up some control over its national destiny, and causing its residents to experience 'war allergy' if they approach a siege zone.
-
-- This war system may appeal to:
-  - Servers who would like their players to "Build an empire", and/or "Conquer the World".
-  - Servers who like the idea of a war system, but are reluctant to enable anything that would damage existing structures.
-  - Servers who have many casual players who drop in for a few hours a week, who would enjoy getting involved in a war, but don't have capacity to arrange involvement in an organised event.
-  - Servers which are international, with many cross-timezone players.
+- Siege War supports 'casual' and 'cross-timezone' player bases.  Each siege is typically of a moderate duration (e.g. 3 days), which has the advantage of allowing both 'dedicated' and  'casual/cross-timezone' players to become involved and contribute meaningfully to most wars. 
 
 **MECHANICS**
 
