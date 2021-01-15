@@ -55,7 +55,7 @@
    - This could be done by dropping in the plugin, then using the admin command to set the siege-immunity-times of all towns to a few days, allowing players to setup military ranks or toggle peaceful etc.
 
 3. Be aware of common issues
-   - If system usability issue are encountered, then before requesting discord support or logging a ticket, consult the [FAQ Page](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ)
+   - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
 ## MODERATION GUIDE 
 1. Prevent/Rollback Siege-Zone-Grief
@@ -69,7 +69,7 @@
    - Example: "If you wish to surround a town with another town, the inner one must be peaceful."
 
 3. Be aware of common issues
-   - If system usability issue are encountered, then before requesting discord support or logging a ticket, consult the [FAQ Page](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ)
+   - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
 ## SUPPORTING PLUGINS 
 - Respawn protection - To prevent players being 'spawn killed' during sieges, add some respawn protection (e.g. temporary damage immunity after respawn).
