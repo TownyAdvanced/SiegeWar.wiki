@@ -48,7 +48,7 @@
 
 ## ADMIN GUIDE
 1. Follow the Installation Guide
-   - Follow the [https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-Installation](Installation Guide) carefully when installing.
+   - Follow the [Installation Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-Installation]) carefully.
 
 2. Manage Rollout 
    - Give players a few days to prepare before enabling the system fully.
