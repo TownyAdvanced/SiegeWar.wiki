@@ -39,12 +39,12 @@
 * Receive Nation Refund - `/sw nation refund` (if using SiegeWar.jar) or `/n refund` (if using Towny-with-SiegeWar.jar) - As a king, if your nation gets deleted for any reason, including capture of your last town, you will be refunded(80%) of the initial setup cost. This command claims that refund.
 
 (Admin)
+* Reload the SiegeWar config & language files - `/swa reload`.
 * Set siege immunities - `/swa immuity [alltowns/nation/town] ...` (if using SiegeWar.jar) or `/ta set siegeimmunities ...` (if using Towny-with-SiegeWar.jar).
 * End a siege - `/swa siege [town name] end`.
 * Set siege points - `/swa siege [town name] setpoints [points]`.
 * Set the siege plundered flag - `/swa siege[town name] setplundered [true/false]`.
 * Set the siege captured flag - `/swa town [town name] setcaptured [true/false]`.
-* Reload the SiegeWar config & language files - `/swa reload`.
 
 ## ADMIN GUIDE
 1. Configure Carefully
