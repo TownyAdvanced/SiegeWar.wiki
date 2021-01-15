@@ -47,10 +47,8 @@
 * Set the siege captured flag - `/swa town [town name] setcaptured [true/false]`.
 
 ## ADMIN GUIDE
-1. Configure Carefully
-   - Read the configs in the war-siege and war-common sections, and set them up to suit your server.
-   - Setup some town & claim refunds to avoid bankruptcy exploits.
-   - Configure nation tax to a sensible maximum, because recently captured towns have no choice but to pay this.
+1. Install and Configure Carefully
+   - Read the Installation Guide carefully before installing & configuring
 
 2. Manage Rollout 
    - Give players a few days to prepare before enabling the system fully.
