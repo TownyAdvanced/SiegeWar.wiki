@@ -1,7 +1,7 @@
 ### Installation Steps for First-Time Users
 1. Read the [user guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide) to ensure you know the basics of the war system.
 2. Pay careful attention to the short 'Admin' section of that document.
-3. Ensure your server is running Towny 0.96.5.12 or newer.
+3. Ensure your server is running Towny 0.96.5.15 or newer.
 4. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases).
 5. Open the Towny config.yml file, and make the following changes:
    - Enable "bankruptcy" ... ensures towns don't get deleted or ruined if they are plundered
