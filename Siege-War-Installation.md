@@ -3,11 +3,15 @@
 2. Pay careful attention to the short 'Admin' section of that document.
 3. Ensure your server is running Towny 0.96.5.12 or newer.
 4. Download the SiegeWar plugin jar from [here](https://github.com/TownyAdvanced/SiegeWar/releases).
-5. Stop your server.
-6. Drop the SiegeWar jar into your server plugins folder.
-7. Start your server.
-8. Open the SiegeWar config.yml file, read about what each config setting does, and make any changes you like.
-9. Make the following changes to your townyperms.yml file:
+5. Open the Towny config.yml file, and enable the following two settings:
+   - "bankruptcy" ... ensures towns don't get deleted or ruined if they are plundered
+   - "town_ruins" ... ensures mayors cannot escape occuption via 'delete + refound'
+6. Run `ta reload config` to allow the above 2 settings to take effect
+7. Stop your server.
+8. Drop the SiegeWar jar into your server plugins folder.
+9. Start your server.
+10. Open the SiegeWar config.yml file, read about what each config setting does, and make any changes you like.
+11. Make the following changes to your townyperms.yml file:
 > To the mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
 > It is recommended you add the `siegewar.town.siege.points` node to the sheriff while also creating a guard rank:
@@ -38,9 +42,9 @@
 > siegewar.immune.to.war.nausea 
 > siegewar.immune.to.battle.fatigue 
 > ```
-10. Run `/sw reload` to reload the modified siegewar config file
-11. Run `/ta reload townyperms` to reload the modified townyperms file
-12. And that's it. Note that SiegeWar has no added database, everything is stored in Towny's town metadata.
+12. Run `/sw reload` to reload the modified siegewar config file
+13. Run `/ta reload townyperms` to reload the modified townyperms file
+14. And that's it. Note that SiegeWar has no added database, all data is stored in either the existing town/nation files, or town/nation metadata.
 
 ### Installation Steps for Migrating Users
 1. Use these steps only when migrating from the Legacy bundled version to the Plugin version.
