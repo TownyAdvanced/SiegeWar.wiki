@@ -3,9 +3,11 @@
 2. Pay careful attention to the short 'Admin' section of that document.
 3. Ensure your server is running Towny 0.96.5.12 or newer.
 4. Download the SiegeWar plugin jar from [here](https://github.com/TownyAdvanced/SiegeWar/releases).
-5. Open the Towny config.yml file, and enable the following two settings:
-   - "bankruptcy" ... ensures towns don't get deleted or ruined if they are plundered
-   - "town_ruins" ... ensures mayors cannot escape occuption via 'delete + refound'
+5. Open the Towny config.yml file, and make the following changes:
+   - Enable "bankruptcy" ... ensures towns don't get deleted or ruined if they are plundered
+   - Enable "town_ruins" ... ensures mayors cannot escape occuption via 'delete + refound'
+   - Setup some town & claim refunds to avoid bankruptcy exploits.
+   - Configure nation tax to a sensible maximum, because recently captured towns have no choice but to pay this.
 6. Run `ta reload config` to allow the above 2 settings to take effect
 7. Stop your server.
 8. Drop the SiegeWar jar into your server plugins folder.
