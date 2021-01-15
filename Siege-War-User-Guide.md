@@ -47,8 +47,8 @@
 * Set the siege captured flag - `/swa town [town name] setcaptured [true/false]`.
 
 ## ADMIN GUIDE
-1. Install and Configure Carefully
-   - Read the Installation Guide carefully before installing & configuring
+1. Follow the Installation Guide
+   - Follow the [https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-Installation](Installation Guide) carefully when installing.
 
 2. Manage Rollout 
    - Give players a few days to prepare before enabling the system fully.
