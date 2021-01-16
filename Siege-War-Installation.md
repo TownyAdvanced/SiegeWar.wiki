@@ -16,7 +16,7 @@ Index:
 6. Run `ta reload config` to allow the above 2 settings to take effect
 7. Stop your server.
 8. Drop the SiegeWar jar into your server plugins folder.
-9. Start your server.
+9. Start your server (This will generate the SiegeWar config.yml file).
 10. Open the SiegeWar config.yml file, read about what each config setting does, and make any changes you like.
 11. Make the following changes to your townyperms.yml file:
 > To the mayor and town assistant rank add: `- siegewar.town.siege.*`
