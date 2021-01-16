@@ -18,7 +18,7 @@ A.
 3. Is the keep_inventory_on_siege_death' setting turned off ?
   This will have made the production and accumulation/capture of gods kits a critical part of war. Large nations are very good at this, smaller nations cannot compete.
 
-4. Is the 'tactical invisibility' setting turned off ?
+4. Is the 'map sneaking' setting turned off ?
   This will have made battles a numbers game, which always favours larger nations. Without this, smaller nations cannot use military tactics which would favour them, such as ambushes.
 
 5. Is the 'counterattack_booster_enabled' setting turned off ?
@@ -49,7 +49,7 @@ A.
          This will have made the production and accumulation/capture of gods kits a critical part of pvp.
          Large nations are very good at this, smaller nations cannot compete.
          Thus smaller nations will avoid pvp.
-4. Is the 'tactical invisibility' setting turned off ?
+4. Is the 'map sneaking' setting turned off ?
          This will have made battles a numbers game, which always favours larger nations.
          Without this, smaller nations cannot use military tactics which would favour them, such as ambushes.
          Thus smaller nations will avoid pvp.
@@ -101,10 +101,9 @@ Q. The political situation is getting stale because players refuse to attack the
 
 A.
 1. Reduce the costs of war, to shift the system towards being more 'chess-like', in which players can compete against each other without any big losses or bad feelings.
-1.1. Enable the keep_inventory_on_siege_death config. (so that a battle death does not mean a god kit gone)
+1.1. Enable the keep_inventory_on_siege_death config. (so that a battle death does not mean a god kit transferred to the enemy)
 1.2. Keep plunder to 15% or less of the town bank. 
 
-2. Enable tactical invisibility, increasing the respect players may have for their opponents' armies, more so that if each side knew all details of the enemy army positions.
 
 ***
 
@@ -122,24 +121,21 @@ A.
 1. Reduce the costs of war, to shift the system towards being more 'chess-like', in which players can compete against each other without any big losses or bad feelings.
 1.1. Enable the keep_inventory_on_siege_death config. (so that a death does not mean a god kit gone)
 1.2. Keep plunder to 15% or less of the town bank. 
-1.3. Enable the player health limiter config. (this is a less important tweak)
 
 2. Reduce the number of daily battles, as follows:
 2.1. Reduce the number of sieges allowed per nation (although 3 is pretty much the minimum feasible value)
 2.2. Increase the siege-immunity-time-modifier.
 2.3. Increase the expired-battle-session duration. (giving players longer breaks from PVP)
 
-3. Enable tactical invisibility, increasing the respect players may have for their opponents' armies, more so that if each side knew all details of the enemy army positions.
-
 ***
 
-Q. I am preparing for a siegewar trial and I am concerned the plunder money steal would create toxicity. Will it create a more relaxed server experience if I disable it?.
+Q. I am concerned the plunder money steal will create toxicity. Will it create a more relaxed server experience if I disable it?.
 
 A. No. If you disable it, it will more likely create a LESS relaxed server experience.
-* The true value of plunder is not simply an adjustment of bank balances.
+* The true value of plunder is not just an adjustment of bank balances.
 * Rather, the feature works as a 'glue' which allows empires to grow and hold together.
-* A famous example of this in R.L. was the Mongols. Many towns in their path would quickly throw their doors open and surrender without a fight, simply to avoid the threat of plunder. The Mongols would then generally peacefully occupy such towns.
-* Without plunder, aggression levels would be predicted to be higher. Because there would be less material cost in losing, then there would be less need for negotiation. Thus towns would be predicted to fight to the bitter end of most sieges (rather than negotiate or surrender early), and revolts would happen more frequently for the same reasons, stifling nation growth and stability.
+* A well known example of this in R.L. was the Mongols. Many towns in their path would quickly throw their doors open and surrender without a fight, simply to avoid the threat of plunder. The Mongols would then (generally) peacefully occupy such towns.
+* Without plunder, aggression levels would be predicted to be higher. Because there would virtually no material cost in losing, then there would be less need for negotiation. Thus towns would be predicted to fight to the bitter end of most sieges (rather than negotiate or surrender early), and revolts would happen more frequently for the same reasons, stifling nation growth and stability.
 
 ***
 
@@ -171,7 +167,7 @@ Q. An entire nation is peaceful and does not wish to fight, but rather wants to 
 
 A. 
 1. These players will never be fully happy sharing territory with geopolitical/empire-building players, and vice-versa ---> One group will be unhappy if some lands are off-limits to attack, the other will be unhappy if some lands are NOT off limits to attack.
-2. If possible move these two groups to separate locations e.g two continents (one for 'sandbox building', the other for 'geopolitics'), or separate servers (one with siegewar enabled, one without).
+2. If possible move these two groups to separate locations e.g two continents (one for 'sandbox building', the other for 'geopolitics'), or separate servers (one with SiegeWar enabled, one without).
 
 ***
 
@@ -183,7 +179,7 @@ A. No it doesn't. Walls will obstruct enemy movements and help you control the b
 
 Q. How do I use military ranks ?
 
-A. Only give military ranks to players who can be trusted.  Soldiers: Can get banner control, and don't lose items on death. Captains: Same, but with a leadership aura. Generals: Same, but they can use siege management actions: attack/abandon/invade/plunder. 
+A. Only give military ranks to players who can be trusted.  Soldiers: Can get banner control, and don't lose items on death. Generals: Same, but they can also use siege management actions: attack/abandon/invade/plunder. 
 
 ***
 
