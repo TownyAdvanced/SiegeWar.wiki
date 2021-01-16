@@ -27,7 +27,7 @@ A.
 6. Is the 'population_based_point_boosts_enabled' setting turned off ?
   This is off by default, but if enabled will give a boost to smaller nations
 
-   **Step 2**
+**Step 2**
 *  Enable features / adjust values.
 
 
