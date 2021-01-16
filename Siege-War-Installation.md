@@ -49,9 +49,10 @@ Index:
 > siegewar.immune.to.war.nausea 
 > siegewar.immune.to.battle.fatigue 
 > ```
-12. Run `/sw reload` to reload the modified siegewar config file
+12. Run `/ta reload config` to reload the modified towny config file
 13. Run `/ta reload townyperms` to reload the modified townyperms file
-14. And that's it. Note that SiegeWar has no added database, all data is stored in either the existing town/nation files, or town/nation metadata.
+14. Run `/sw reload` to reload the modified siegewar config file
+15. And that's it. Note that SiegeWar has no added database, all data is stored in either the existing town/nation files, or town/nation metadata.
 
 ### Installation Steps for Migrating Users
 1. Use these steps only when migrating from the Legacy bundled version to the Plugin version.
