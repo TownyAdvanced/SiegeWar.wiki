@@ -7,14 +7,11 @@
 * Towns can be captured (temporarily adding the defeated town to the victorious nation).
 * Casual & cross-timezone players can contribute to most wars (because the siege duration is 3 days).
 * Soldier inventory item durability is degraded by 10% if the soldier killed during a siege (similar to the system used in top online RPG games e.g. WOW, LOTRO).
-* Soldiers can disappear from the dynmap at any time (unlocking the development and use of both basic & advanced military tactics).
 * Player battle fatigue is moderated  (because fighting is organised into  hour 'battle sessions' for each player. After each session, the player gets a 10 min. enforced break from combat).
 * Peaceful towns can opt out of war (by toggling 'peaceful', a town opts out of war, receiving immunity from siege attacks & taxes. In return, its nation choice is more restricted, and its residents suffer from 'war allergy' if they approach a siege zone).
+* All soldiers can "Map Sneak" at any time to disappear from the dynmap (for military tactics such as ambushing).
 
 ## ACTIONS 
-* Go Tactically Invisible - As a player, equip a specific combination of items in your hands to disappear from the dynmap. Combos:
-    - compass & diamond-sword
-    - compass & bow
 * Attack town - As a king or general, place a coloured banner in the wilderness close to a town. This action will initiate a new siege on the town. $20/plot will be deposited into a 'war-chest', which will be automatically recovered by the siege winner. While under siege, the town has PVP forced-on, cannot recruit new residents, cannot claim/unclaim land, and only residents can spawn there.
 * Gain Siege Points: Banner Control - As a military-ranked attacked or defender, gain banner control for your side, by remaining alive and within 16 blocks of the siege-banner for 10 minutes. Once your side has banner control, 30 siege-points will be awarded automatically every minute for each player on the banner control list. Banner is control is lost once all player on the list log off.
 * Gain Siege Points: Kill Enemy - As an attacker or defender, kill enemy players of military rank, within 150 blocks of the siege-banner. Each kill gives a base 150 siege-points, regardless of how the player was killed.
@@ -23,6 +20,9 @@
 * Capture town - As an attacking king or general, after the siege is won, place a coloured banner in the wilderness close to the town. This action will temporarily capture the town, forcibly adding it to the nation for 10 days. The town will be in an 'occupied' state, in which its residents cannot affect siege points.
 * Abandon attack - As an attacking king or general, place an all-white banner in the wilderness close to the town.
 * Surrender town - As the defending mayor, place an all-white banner anywhere in the town.
+* "Map Sneak" - As a player, equip a specific combination of items in your hands to disappear from the dynmap:
+  - diamond sword + compass, or
+  - bow + compass
 
 ## COMMANDS
 
