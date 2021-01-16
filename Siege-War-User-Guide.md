@@ -21,8 +21,8 @@
 * Abandon attack - As an attacking king or general, place an all-white banner in the wilderness close to the town.
 * Surrender town - As the defending mayor, place an all-white banner anywhere in the town.
 * "Map Sneak" - As a player, equip a specific combination of items in your hands to disappear from the dynmap:
-  - diamond sword + compass, or
-  - bow + compass
+  - compass + diamond sword, or
+  - compass + bow
 
 ## COMMANDS
 
