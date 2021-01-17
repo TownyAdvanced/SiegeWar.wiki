@@ -188,3 +188,13 @@ Q. My nation is about to be destroyed, because my last remaining town will be ca
 Option 1 - Create  a 'refugee town', and flee there with loyal soldiers. 
 
 Option 2 - Accept defeat, take the 100% (for now) nation setup cost refund, and plan your next geopolitical move (maybe a revolt of some sort...)
+
+
+***
+
+Q. A very small number of players (e.g. 1-3) are sometimes staying up all night to "drag" big banner control lists through the night, gaining a big points advantage while the enemy cannot respond. This is encouraging even more people to stay up late. What can I do?
+
+A. 
+1. First note that this problem applies only to when a server has few cross-timezone players. If the server has many such players, then sieges can just be 'handed over' to be fought in the normal way by the cross-timezone participants (including allies).
+2. As an interim measure, add a moderation rule to your server to forbid this tactic. Instruct late night and cross-timezone players to avoid trying to get BC at certain times, and if they have it when the boundary time arrives, to temporarily log off and on again, to wipe it.
+3. As a permanent measure, get the following ticket implemented: https://github.com/TownyAdvanced/SiegeWar/issues/38
