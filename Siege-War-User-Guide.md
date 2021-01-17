@@ -72,11 +72,11 @@
    - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
 ## SUPPORTING PLUGINS
-- Dynmap - If you have the dynmap plugin deployed on your server, SiegeWar will automatically integrate with it, by showing a little "Fire" icon at the position of each siege banner. If the user hovers over, or clicks, the icon, informative siege information will be displayed.
+- Dynmap - If you have the dynmap plugin deployed on your server, SiegeWar will automatically integrate with it, by showing little "Fire" icons on the map, at the position of each siege banner. If the user hovers over, or clicks, the icon, informative siege information will be displayed.
 - Respawn protection - To prevent players being 'spawn killed' during sieges, add some respawn protection (e.g. temporary damage immunity after respawn).
 - Knockback Nerfing - To prevent extensive trap-warfare, add nerfing of knockback effects, so players cannot be easily knocked into traps.
 - TNT Minecart Nerfing - TNT minecarts can unbalance sieges by allowing defenders to construct them in the town and roll them out onto the siegezone, dropping them onto attackers from a great height. Consider adding a serverwide restriction on creating these carts.
-- Online Player Visibility - Any feature/plugin (besides a standard dynmap) which allows any player to see which other players are online, is problematic, because it reduces the effectiveness of certain military tactics such as ambushes. Disable (or restrict to admins/mods) as many of these features/plugins as possible.
+- Online Player Visibility - Any feature or plugin (besides dynmap) which allows any player to see which other players are online, is problematic, because it reduces the effectiveness of certain military tactics such as ambushes. Disable (or restrict to admins/mods) as many of these features/plugins as possible.
 
 ### NOTE ON SPECIFIC VALUES SHOWN ON THIS PAGE
 - Any specific values shown on this page (e.g. 30%, 2, 500)  are just defaults - Almost all values can be modified in the config.yml file, to suit individual servers.
