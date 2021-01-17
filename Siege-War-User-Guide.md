@@ -76,8 +76,8 @@
 - Respawn protection - To prevent players being 'spawn killed' during sieges, add some respawn protection (e.g. temporary damage immunity after respawn).
 - Knockback Nerfing - To prevent extensive trap-warfare, add nerfing of knockback effects, so players cannot be easily knocked into traps.
 - TNT Minecart Nerfing - TNT minecarts can unbalance sieges by allowing defenders to construct them in the town and roll them out onto the siegezone, dropping them onto attackers from a great height. Consider adding a serverwide restriction on creating these carts.
-- Online Player Visibility Reduction - Any feature or plugin (besides dynmap) which allows any player to see which other players are online, is problematic for war, because it reduces the effectiveness of certain military tactics such as ambushes. Disable (or restrict to admins/mods) as many of these features/plugins as possible.
 - Teleport Prevention - If you have any plugins (besides Towny) which might allow players to teleport into a siegezone (e.g. sethome), either disable these plugins, or try to configure them in such a way that they do not heavily impact warfare.
+- Online Player Visibility Reduction - Any feature or plugin (besides dynmap) which allows any player to see which other players are online, is somewhat problematic for war, because it reduces the effectiveness of certain military tactics such as ambushes. Disable (or restrict to admins/mods) as many of these features/plugins as possible.
 
 ### NOTE ON SPECIFIC VALUES SHOWN ON THIS PAGE
 - Any specific values shown on this page (e.g. 30%, 2, 500)  are just defaults - Almost all values can be modified in the config.yml file, to suit individual servers.
