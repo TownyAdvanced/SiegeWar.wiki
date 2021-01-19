@@ -4,7 +4,7 @@ Index:
 
 ----
 ### Installation Steps for First-Time Users
-1. It is recommended to first deploy the following plugins to your server:
+1. Deploy the following plugins to your server (recommended):
    - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)
    - [Towny Cultures](https://github.com/TownyAdvanced/TownyCultures)
 2. Ensure your server is running Towny 0.96.5.15 or newer.
