@@ -5,8 +5,8 @@ Index:
 ----
 ### Installation Steps for First-Time Users
 1. Deploy the following plugins to your server (recommended):
-   - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)
    - [Towny Cultures](https://github.com/TownyAdvanced/TownyCultures)
+   - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)
 2. Ensure your server is running Towny 0.96.5.15 or newer.
 3. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases).
 4. Open the Towny config.yml file, and make the following changes:
