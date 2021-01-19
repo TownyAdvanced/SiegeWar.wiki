@@ -4,21 +4,24 @@ Index:
 
 ----
 ### Installation Steps for First-Time Users
-1. Read the [user guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide) to ensure you know the basics of the war system.
-2. Pay careful attention to the short 'Admin' section of that document.
-3. Ensure your server is running Towny 0.96.5.15 or newer.
-4. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases).
-5. Open the Towny config.yml file, and make the following changes:
+1. It is recommended to first deploy the following plugins to your server:
+   - 'Dynmap'
+   - [Towny Cultures](https://github.com/TownyAdvanced/TownyCultures) plugin to your server.
+2. Read the [SiegeWar User Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide) to ensure you know the basics of the war system.
+3. Pay careful attention to the short 'Admin' section of that document.
+4. Ensure your server is running Towny 0.96.5.15 or newer.
+5. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases).
+6. Open the Towny config.yml file, and make the following changes:
    - Enable "bankruptcy" ... ensures towns don't get deleted or ruined if they are plundered
    - Enable "town_ruins" ... ensures mayors cannot escape occuption via 'delete + refound'
    - Setup some town & claim refunds to avoid bankruptcy exploits.
    - Configure nation tax to a sensible maximum, because recently captured towns have no choice but to pay this.
-6. Run `ta reload config` to allow the above 2 settings to take effect
-7. Stop your server.
-8. Drop the SiegeWar jar into your server plugins folder.
-9. Start your server (This will generate the SiegeWar config.yml file).
-10. Open the SiegeWar config.yml file, read about what each config setting does, and make any changes you like.
-11. Make the following changes to your townyperms.yml file:
+7. Run `ta reload config` to allow the above 2 settings to take effect
+8. Stop your server.
+9. Drop the SiegeWar jar into your server plugins folder.
+10. Start your server (This will generate the SiegeWar config.yml file).
+11. Open the SiegeWar config.yml file, read about what each config setting does, and make any changes you like.
+12. Make the following changes to your townyperms.yml file:
 > To the mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
 > It is recommended you add the `siegewar.town.siege.points` node to the sheriff while also creating a guard rank:
@@ -49,10 +52,10 @@ Index:
 > siegewar.immune.to.war.nausea 
 > siegewar.immune.to.battle.fatigue 
 > ```
-12. Run `/ta reload config` to reload the modified towny config file
-13. Run `/ta reload townyperms` to reload the modified townyperms file
-14. Run `/sw reload` to reload the modified siegewar config file
-15. And that's it. Note that SiegeWar has no added database, all data is stored in either the existing town/nation files, or town/nation metadata.
+13. Run `/ta reload config` to reload the modified towny config file
+14. Run `/ta reload townyperms` to reload the modified townyperms file
+15. Run `/sw reload` to reload the modified siegewar config file
+16. And that's it. Note that SiegeWar has no added database, all data is stored in either the existing town/nation files, or town/nation metadata.
 
 ### Installation Steps for Migrating Users
 1. Use these steps only when migrating from the Legacy bundled version to the Plugin version.
