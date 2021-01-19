@@ -53,7 +53,7 @@ Index:
 11. Run `/ta reload config` to reload the modified towny config file
 12. Run `/ta reload townyperms` to reload the modified townyperms file
 13. Run `/sw reload` to reload the modified siegewar config file
-14. That's it. Note that SiegeWar has no added database, all data is stored in either the existing town/nation files, or town/nation metadata.
+14. That's it. F.Y.I. SiegeWar has no added database, all data is stored in either the existing town/nation files, or town/nation metadata.
 
 ### Installation Steps for Migrating Users
 1. Use these steps only when migrating from the Legacy bundled version to the Plugin version.
