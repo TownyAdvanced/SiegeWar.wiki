@@ -14,7 +14,7 @@ Index:
    - Enable "town_ruins" ... ensures mayors cannot escape occuption via 'delete + refound'
    - Setup some town & claim refunds to avoid bankruptcy exploits.
    - Configure nation tax to a sensible maximum, because recently captured towns have no choice but to pay this.
-5. Run `ta reload config` to allow the above config changes to take effect
+5. Run `/ta reload config` to allow the above config changes to take effect
 6. Stop your server.
 7. Drop the SiegeWar jar into your server plugins folder.
 8. Start your server (This will generate the SiegeWar config.yml file).
