@@ -5,7 +5,7 @@ Index:
 ----
 ### Installation Steps for First-Time Users
 1. It is recommended to first deploy the following plugins to your server:
-   - 'Dynmap'
+   - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)
    - [Towny Cultures](https://github.com/TownyAdvanced/TownyCultures)
 2. Read the [SiegeWar User Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide) to ensure you know the basics of the war system.
 3. Pay careful attention to the short 'Admin' section of that document.
