@@ -23,7 +23,7 @@ A.
     - This will have made battles a numbers game, which generally favours larger armies. Without this, smaller armies cannot use military tactics which would favour them, such as ambushes.
 
   - Is the 'population_based_point_boosts_enabled' feature turned off ?
-    - This feature is off by default, but if enabled will give a boost to smaller nations. This is especially important to counter large armies who are trying to win by timed points while a smaller but more skilled army is offline.
+    - This feature is off by default, but if enabled will give a boost to smaller nations. This is especially important if a large nation/coalition is trying to win mainly by accumulating timed points while a smaller enemy is offline.
 
 **Step 2**
 *  Enable features / adjust values.
