@@ -16,6 +16,9 @@
 
 ## ACTIONS 
 * Attack town - As a king or general, place a coloured banner in the wilderness close to a town. This action will initiate a new siege on the town. $20/plot will be deposited into a 'war-chest', which will be automatically recovered by the siege winner. While under siege, the town has PVP forced-on, cannot recruit new residents, cannot claim/unclaim land, and only residents can spawn there.
+* "Map Sneak" - As a player, equip a specific combination of items in your hands to disappear from the dynmap:
+  - compass + diamond sword, or
+  - compass + bow
 * Gain Siege Points: 
   - Banner Control - As a military-ranked attacked or defender, gain banner control for your side, by remaining alive and within 16 blocks of the siege-banner for 10 minutes. Once your side has banner control, 30 siege-points will be awarded automatically every minute for each player on the banner control list. Banner is control is lost once all players on the list log off.
   - Kill Enemy - As an attacker or defender, kill enemy players of military rank, within 150 blocks of the siege-banner. The side without banner control gets a +10% kill point bonus for each enemy player on the banner control list. (This is very important to ensure that big unskilled armies do not dominate smaller skilled armies). The base siege point gain is 150 per enemy death.
@@ -24,9 +27,6 @@
 * Capture town - As an attacking king or general, after the siege is won, place a coloured banner in the wilderness close to the town. This action will temporarily capture the town, forcibly adding it to the nation for 10 days. The town will be in an 'occupied' state, in which its residents cannot affect siege points.
 * Abandon attack - As an attacking king or general, place an all-white banner in the wilderness close to the town.
 * Surrender town - As the defending mayor, place an all-white banner anywhere in the town.
-* "Map Sneak" - As a player, equip a specific combination of items in your hands to disappear from the dynmap:
-  - compass + diamond sword, or
-  - compass + bow
 
 ## COMMANDS
 
