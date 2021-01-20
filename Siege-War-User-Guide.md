@@ -5,7 +5,7 @@
 * Players win sieges by holding the ground around the siege banner, and/or by killing the enemy.
   - Soldiers can "Map Sneak" at any time to disappear from the dynmap (for military tactics such as ambushing).
   - If a soldier dies in the siege zone, their items are kept but tool/weapon durability is degraded by 10% (similar to the system used in nearly all top MMORPG games e.g. Everquest, LOTRO, W.O.W).
-  - Fighting is organised into  1-hour 'battle sessions' for each player. After each session, the player gets a 10 min. enforced break from combat (moderating player battle fatigue).
+  - Fighting is organised into  1-hour 'battle sessions' for each player. After each session, the player gets a 10 min. enforced break from combat (moderating battle fatigue).
 * Siege duration is 3 days by default (allowing casual & cross-timezone players to contribute to most wars)
   - Town structures & stored items remain safe (because town perm protections are unaffected by sieges).
 * Towns can be captured after being defeated in a siege (adding the town to the victorious nation, with no change of mayor).
