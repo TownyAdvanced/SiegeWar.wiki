@@ -1,6 +1,6 @@
 ## FEATURES 
 * Sieges are between nations - who attack, and towns - who defend.
-* A nation can start a siege against a town at any time (except when a town is new, recently besieged, or peaceful).
+* A nation can start a siege against a town at any time (except when a town is new/recently-sieged/peaceful).
   - A siege starts when the attacker places a coloured banner (known as the "siege banner") just outside the target town.
 * Players win sieges by holding the ground within 16 blocks of the siege banner (the "timed point zone"), and/or by killing enemy soldiers within 150 blocks of the siege banner (the "siege zone").
   - Soldiers can "Map Sneak" at any time to disappear from the dynmap (for military tactics such as ambushing).
