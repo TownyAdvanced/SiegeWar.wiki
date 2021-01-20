@@ -1,6 +1,6 @@
+* [Siege War Install Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-Installation)
 * [Siege War User Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide)
 * [Siege War FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ)
-* [Siege War Install Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-Installation)
 
 **INTRODUCTION**
 
