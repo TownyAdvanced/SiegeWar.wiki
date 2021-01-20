@@ -1,15 +1,17 @@
 ## FEATURES 
 * Sieges are between nations - who attack, and towns - who defend.
 * A nation can start a siege against a town at any time (except when a town is new, recently besieged, or peaceful).
-* Towns cannot fall due to war costs (they can only go 'bankrupt', preserving the town completely but blocking expansion).
-* Town structures & stored items remain safe (because town perm protections are unaffected).
-* Towns can be plundered (transferring wealth from the defeated town to the victorious nation).
-* Towns can be captured (temporarily adding the defeated town to the victorious nation).
+* Players win sieges by holding the ground around the siege banner, and/or by killing the enemy.
+  - Soldiers can "Map Sneak" at any time to disappear from the dynmap (for military tactics such as ambushing).
+  - If a soldier dies in the siege zone, their items are kept but tool/weapon durability is degraded by 10% (similar to the system used in nearly all top online MMORPG games e.g. Everquest, LOTRO, W.O.W).
+  - Fighting is organised into  hour 'battle sessions' for each player. After each session, the player gets a 10 min. enforced break from combat (moderating player battle fatigue).
+* Siege duration is 3 days by default (allowing casual & cross-timezone players to contribute to most wars)
+  - Town structures & stored items remain safe (because Towny perm protections are unaffected by the sieges).
+* Towns can be captured after being defeated in a siege (adding the town to the victorious nation, with no change of mayor).
+  - An occupied town can revolt after 10 days, freeing themselves from the occupying nation.
+* Towns can be plundered after being defeated in a siege (transferring wealth from the town to the victorious nation).
+  - A plundered town cannot fall due to plunder (it can only go 'bankrupt', preserving the town completely but blocking expansion).
 * Peaceful towns can opt out of war (by toggling 'peaceful', a town opts out of war, receiving immunity from siege attacks & taxes. In return, its nation choice is more restricted, and its residents suffer from 'war allergy' if they approach a siege zone).
-* Siege duration is 3 days (allowing casual & cross-timezone players to contribute to most wars)
-* Fighting is organised into  hour 'battle sessions' for each player. After each session, the player gets a 10 min. enforced break from combat (moderating player battle fatigue).
-* Soldier inventory item durability is degraded by 10% if the soldier killed during a siege (similar to the system used in top online RPG games e.g. WOW, LOTRO).
-* All soldiers can "Map Sneak" at any time to disappear from the dynmap (for military tactics such as ambushing).
 
 ## ACTIONS 
 * Attack town - As a king or general, place a coloured banner in the wilderness close to a town. This action will initiate a new siege on the town. $20/plot will be deposited into a 'war-chest', which will be automatically recovered by the siege winner. While under siege, the town has PVP forced-on, cannot recruit new residents, cannot claim/unclaim land, and only residents can spawn there.
