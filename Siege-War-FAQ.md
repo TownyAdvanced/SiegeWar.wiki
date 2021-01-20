@@ -1,7 +1,10 @@
 
 ***
 
-
+Q. Large, unskilled armies are dominating small PVP-skilled armies in sieges. What can I do ?
+<br><br>
+OR
+<br><br>
 Q. A handful of large nations are starting to dominate my server. What can I do ?
 
 A.
@@ -9,30 +12,24 @@ A.
 **Step 1**
 * Identify problem:
 
-1. Is the 'points_for_<attacker/defender>_death' setting very high ?
-  This will reduce the opportunities for smaller nations to try out risky tactics which might turn battles, thus usually favouring the larger nation.
+  - Is the keep_inventory_on_siege_death' feature turned off ?
+    - This will have made the production and accumulation/capture of gods kits a critical part of war. Large nation are better at this, allowing them to disproportionately dominate most smaller nations, except the smaller nations who are particularly good at PVP.
 
-2. Is the 'points_for_<attacker/defender>_occupation' setting very low ?
-  This will reduce the opportunities for smaller nations to try out risky tactics which might turn battles, thus usually favouring the larger nation.
+  - Is the 'counterattack_booster' feature turned off ?
+    - This is a critical feature for evening the siege odds between large & small armies
+    - More details and battle statistics are here: https://github.com/TownyAdvanced/SiegeWar/pull/50
 
-3. Is the keep_inventory_on_siege_death' setting turned off ?
-  This will have made the production and accumulation/capture of gods kits a critical part of war. Large nations are very good at this, smaller nations cannot compete.
+  - Is the 'map sneaking' feature turned off ?
+    - This will have made battles a numbers game, which generally favours larger nations. Without this, smaller nations cannot use military tactics which would favour them, such as ambushes.
 
-4. Is the 'map sneaking' setting turned off ?
-  This will have made battles a numbers game, which always favours larger nations. Without this, smaller nations cannot use military tactics which would favour them, such as ambushes.
-
-5. Is the 'counterattack_booster_enabled' setting turned off ?
-  This is off by default, but if enabled will give a boost to small towns and nations.
-
-6. Is the 'population_based_point_boosts_enabled' setting turned off ?
-  This is off by default, but if enabled will give a boost to smaller nations
+  - Is the 'population_based_point_boosts_enabled' feature turned off ?
+    - This feature is off by default, but if enabled will give a boost to smaller nations.
 
 **Step 2**
 *  Enable features / adjust values.
 
 
 ***
-
 
 Q. Many players are trying to win by A.F.K., instead of P.V.P. What can I do ?
 
