@@ -20,10 +20,10 @@ A.
     - More details and battle statistics are here: https://github.com/TownyAdvanced/SiegeWar/pull/50
 
   - Is the 'map sneaking' feature turned off ?
-    - This will have made battles a numbers game, which generally favours larger nations. Without this, smaller nations cannot use military tactics which would favour them, such as ambushes.
+    - This will have made battles a numbers game, which generally favours larger armies. Without this, smaller armies cannot use military tactics which would favour them, such as ambushes.
 
   - Is the 'population_based_point_boosts_enabled' feature turned off ?
-    - This feature is off by default, but if enabled will give a boost to smaller nations.
+    - This feature is off by default, but if enabled will give a boost to smaller nations. This is especially important to counter large armies who are trying to win by timed points while a smaller but more skilled army is offline.
 
 **Step 2**
 *  Enable features / adjust values.
