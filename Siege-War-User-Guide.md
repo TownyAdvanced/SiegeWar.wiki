@@ -46,7 +46,7 @@
 * Reload the SiegeWar config & language files - `/swa reload`.
 * Set siege immunities - `/swa immuity [alltowns/nation/town] ...` (if using SiegeWar.jar) or `/ta set siegeimmunities ...` (if using Towny-with-SiegeWar.jar).
 * Remove a siege (No winner) - `/swa siege [town_name] remove`
-* End a siege (Highest points wins) - `/swa siege [town name] end`.
+* End a siege (Best points wins) - `/swa siege [town name] end`.
 * Set siege points - `/swa siege [town name] setpoints [points]`.
 * Set the siege plundered flag - `/swa siege[town name] setplundered [true/false]`.
 * Set the siege captured flag - `/swa town [town name] setcaptured [true/false]`.
