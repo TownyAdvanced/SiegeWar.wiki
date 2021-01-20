@@ -1,6 +1,6 @@
 ## [SiegeWar](https://github.com/TownyAdvanced/SiegeWar/wiki)
 - [**User Guide**](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide)
 - [**FAQ**](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ)
-- [**Installation**](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-Installation)
+- [**Install Guide**](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-Installation)
 - [**Discord**](https://discord.gg/2zsJRwaEUp)
 - [**Towny Wiki**](https://github.com/TownyAdvanced/Towny/wiki)
