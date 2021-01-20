@@ -19,8 +19,8 @@ Index:
 7. Drop the SiegeWar jar into your server plugins folder.
 8. Start your server (This will generate the SiegeWar config.yml file).
 9. Open the SiegeWar config.yml file, read about what each config setting does, and make any changes you like.
-   - One critical change you should make is to set "counterattack_booster_enabled" to "true" (This will be enabled by default in an upcoming release)
-10. Make the following changes to your townyperms.yml file:
+10. If your plugin version is below 0.0.7, then in the SiegeWar config.yml file, set "counterattack_booster_enabled" from "false" to "true" (The feature is now recommended and defaults to enabled in version 0.0.7).
+11. Make the following changes to your townyperms.yml file:
 > To the mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
 > It is recommended you add the `siegewar.town.siege.points` node to the sheriff while also creating a guard rank:
@@ -51,10 +51,10 @@ Index:
 > siegewar.immune.to.war.nausea 
 > siegewar.immune.to.battle.fatigue 
 > ```
-11. Run `/ta reload config` to reload the modified towny config file
-12. Run `/ta reload townyperms` to reload the modified townyperms file
-13. Run `/sw reload` to reload the modified siegewar config file
-14. That's it. F.Y.I. SiegeWar has no added database, all data is stored in either the existing town/nation files, or town/nation metadata.
+12. Run `/ta reload config` to reload the modified towny config file
+13. Run `/ta reload townyperms` to reload the modified townyperms file
+14. Run `/sw reload` to reload the modified siegewar config file
+15. That's it. F.Y.I. SiegeWar has no added database, all data is stored in either the existing town/nation files, or town/nation metadata.
 
 ### Installation Steps for Migrating Users
 1. Use these steps only when migrating from the Legacy bundled version to the Plugin version.
