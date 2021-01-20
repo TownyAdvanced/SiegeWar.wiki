@@ -32,7 +32,7 @@
 
 (Player)
 * View Information:
-  - Siege - `/sw hud [town name]` - Toggle a convenient HUD on/off, to constantly monitor the progress of a particular siege.
+  - Siege - `/sw hud [town name]` - Toggle a convenient HUD on/off, to monitor the progress of a particular siege.
   - Town - `/t [town name]` - See if the given town is under siege, and view full information about the siege (if any).
   - Nation - `/n [nation name]` - View a list of all sieges the given nation is involved in (if any).
 * Assign Military Ranks:
