@@ -17,7 +17,7 @@ A.
 
   - Is the 'counterattack_booster' feature turned off ?
     - This is a critical feature for evening the siege odds between large & small armies
-    - More details and battle statistics are here: https://github.com/TownyAdvanced/SiegeWar/pull/50
+    - More details and statistic analysis of the problem/solution is here: https://github.com/TownyAdvanced/SiegeWar/pull/50
 
   - Is the 'map sneaking' feature turned off ?
     - This will have made battles a numbers game, which generally favours larger armies. Without this, smaller armies cannot use military tactics which would favour them, such as ambushes.
