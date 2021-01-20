@@ -11,7 +11,7 @@
 * Towns can be captured after being defeated in a siege (adding the town to the victorious nation, with no change of mayor).
   - An occupied town can revolt after 10 days, freeing themselves from the occupying nation.
 * Towns can be plundered after being defeated in a siege (transferring wealth from the town to the victorious nation).
-  - A plundered town cannot fall due to plunder (it can only go 'bankrupt', preserving the town completely but blocking expansion).
+  - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking expansion).
 * Peaceful towns can opt out of war (by toggling peaceful, a town opts out of all wars, receiving immunity from siege attacks & taxes. In return, its nation choice is more restricted, and its residents suffer from 'war allergy' if they approach a siege zone).
 
 ## ACTIONS 
