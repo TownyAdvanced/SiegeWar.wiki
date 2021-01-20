@@ -13,7 +13,7 @@ A.
 * Identify problem:
 
   - Is the keep_inventory_on_siege_death' feature turned off ?
-    - This will have made the production and accumulation/capture of gods kits a critical part of war. Large nation are better at this, allowing them to disproportionately dominate most smaller nations, except the smaller nations who are particularly good at PVP.
+    - This will have made the production and accumulation of gods kits a critical part of war. Large nation are generally better at this, allowing them to disproportionately dominate most smaller nations.
 
   - Is the 'counterattack_booster' feature turned off ?
     - This is a critical feature for evening the siege odds between large & small armies
