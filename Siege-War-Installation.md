@@ -20,7 +20,7 @@ Index:
 8. Start your server (This will generate the SiegeWar config.yml file).
 9. Open the SiegeWar config.yml file, read about what each config setting does, and make any required/desired changes. In particular:
    - Ensure that the "worlds" list matches the worlds on your server where you want the system to be active.
-   - Ensure that if your plugin version is below 0.0.7, that "counterattack_booster_enabled" is "true" (The feature is now recommended and defaults to enabled in version 0.0.7).
+   - If your plugin version is 0.0.6 or below, ensure that the "counterattack_booster_enabled" config is "true" (The feature is recommended today and defaults to enabled in version 0.0.7).
 11. Make the following changes to your townyperms.yml file:
 > To the mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
