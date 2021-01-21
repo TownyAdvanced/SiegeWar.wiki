@@ -53,10 +53,10 @@ Index:
 > siegewar.immune.to.war.nausea 
 > siegewar.immune.to.battle.fatigue 
 > ```
-12. Run `/ta reload config` to reload the modified towny config file
-13. Run `/ta reload townyperms` to reload the modified townyperms file
-14. Run `/sw reload` to reload the modified siegewar config file
-15. If you changed the "worlds" config, restart your server.
+12. Run `/ta reload config` to reload the modified Towny config file
+13. Run `/ta reload townyperms` to reload the modified Towny townyperms file
+14. Run `/sw reload` to reload the modified SiegeWar config file
+15. If you changed the "worlds" setting in the SiegeWar config file, restart your server.
 16. That's it. F.Y.I. SiegeWar has no added database, all data is stored in either the existing town/nation files, or town/nation metadata.
 
 ### Installation Steps for Migrating Users
