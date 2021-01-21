@@ -195,3 +195,16 @@ A.
 1. First note that this problem applies only to when a server has few cross-timezone players. If the server has many such players, then sieges can just be 'handed over' to be fought in the normal way by the cross-timezone participants (including allies).
 2. As an interim measure, add a moderation rule to your server to forbid this tactic. Instruct late night and cross-timezone players to avoid trying to get BC at certain times, and if they have it when the boundary time arrives, to temporarily log off and on again, to wipe it.
 3. As a permanent measure, get the following ticket implemented: https://github.com/TownyAdvanced/SiegeWar/issues/38
+
+***
+
+Q. Why isn't there special protections for nation capitals ?
+
+A.
+- The idea of a "capital must be last town to be attacked" rule has been considered before.  
+   - That particular form of the rule is not workable though, because of the exploit of kings constantly placing new 'buffer towns' in front of the capital, thus making the capital permanently immune
+- The idea of an x% war-chest increase for capitals is workable but not implemented at this time. Because capitals already get an IMPLICIT defence bonus, as follows:
+  - If a capital is attacked, the king himself/herself will be strongly motivated to organize a heavy defence, perhaps rallying the whole nation to the cause.
+  - If the king is liked and respected, this action can in fact have the exact opposite effect as the attacker intended, bringing the entire nation together to defend (or later retake) the capital, and giving them a thirst for revenge.
+  - If the king is disliked, then they will see nobody answer the call to arms, the battle may be lost, and this dynamic in fact drives the pattern of King's generally working to keep their subjects loyalty, rather than taking it for granted.
+
