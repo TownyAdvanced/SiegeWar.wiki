@@ -5,7 +5,7 @@
 * Players win sieges by holding the ground within 16 blocks of the siege banner (the "timed point zone"), and/or by killing enemy soldiers within 150 blocks of the siege banner (the "siege zone").
   - Allied nations can fully contribute to each other's sieges.
   - Soldiers can "Map Sneak" at any time to disappear from the dynmap (for military tactics such as ambushing).
-  - If a soldier dies in the siege zone, their items are kept but weapon/armour/tool durability is degraded by 10% (similar to the system used in nearly all top MMORPG games e.g. Everquest, LOTRO, W.O.W).
+  - If a soldier dies in the siege zone, their items are kept but weapon/armour/tool durability is degraded by 10% (similar to the system used in nearly all top MMORPG games e.g. WOW, LOTRO, Everquest, LOTRO).
   - Fighting is organised into 1-hour 'battle sessions' for each player. After each session, the player gets a 10 min. enforced break from combat (moderating battle fatigue).
 * Siege duration is 3 days by default (allowing casual & cross-timezone players to contribute to most wars)
   - Town structures & stored items remain safe during this time (because town perm protections are unaffected.
