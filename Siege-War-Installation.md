@@ -43,7 +43,7 @@ Index:
 >             - siegewar.nation.siege.*
 > ```
 > 
-> It is also recommended to create one or more additional ranks with the `siegewar.nation.siege.points` permission e.g. sergeant, lieutenant, captain, colonel.
+> It is also suggested to consider creating one or more additional ranks with the `siegewar.nation.siege.points` permission e.g. sergeant, lieutenant, captain, colonel.
 > This will help your players better organize their armies.
 >
 > For your server staff add:
