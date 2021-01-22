@@ -1,10 +1,11 @@
 ***
 
-Q. Large, unskilled armies are dominating small PVP-skilled armies in sieges. What can I do ?
+Q. A handful of large nations are starting to dominate my server. What can I do ?
 <br><br>
 OR
 <br><br>
-Q. A handful of large nations are starting to dominate my server. What can I do ?
+Q. Large, unskilled armies are dominating small PVP-skilled armies in sieges. What can I do ?
+
 
 A.
 
