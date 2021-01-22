@@ -163,8 +163,14 @@ A. The best option is for the mayor to toggle the town to peaceful using "/t tog
 Q. An entire nation is peaceful and does not wish to fight, but rather wants to use the Towny-Nation feature as something like a 'social club' or 'trading company', and with complete immunity to military conquest. What can I do ?
 
 A. 
-1. These players will never be fully happy sharing territory with geopolitical/empire-building players, and vice-versa ---> One group will be unhappy if some lands are off-limits to attack, the other will be unhappy if some lands are NOT off limits to attack.
-2. If possible move these two groups to separate locations e.g two continents (one for 'sandbox building', the other for 'geopolitics'), or separate servers (one with SiegeWar enabled, one without).
+- Option 1: Transition that nation to become a 'culture' (using the TownyCultures plugin), comprised of only peaceful towns.
+  - This should achieve the primary objectives of most communities of social players:
+    - All its towns are seen to be part of the culture (on the Town screen) 
+    - The culture gets its own comms channel (`/cc <msg>`)
+    - The culture is completely immune to direct military attack
+  - This removes the need for the social community to organize itself into the arrangement of a 'Nation' i.e. a the unnatural idea of a country which refuses to back its territorial claims by diplomacy or force of arms.
+  - It also brings the territory of the former nation fully into the geopolitical world, making for better server integration, and avoiding otherwise severe annoyance for geopolitical-minded players.
+- Option 2: Move the nations of the server into 2 locations, e.g. two continents (one for 'sandbox building', the other for 'geopolitics'), or separate servers (one with SiegeWar enabled, one without).
 
 ***
 
