@@ -18,8 +18,7 @@ Index:
 6. Stop your server.
 7. Drop the SiegeWar jar into your server plugins folder.
 8. Start your server (This will generate the SiegeWar config.yml file).
-9. Open the SiegeWar config.yml file, and make the following required change:
-   - Ensure the "worlds" list matches the worlds on your server where you want the system to be active.
+9. Open the SiegeWar config.yml file, and ensure the "worlds" list matches the worlds on your server where you want the system to be active.
 10. Make the following changes to your townyperms.yml file:
 > To the mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
@@ -51,7 +50,7 @@ Index:
 11. Run `/ta reload config` to reload the modified Towny config file
 12. Run `/ta reload townyperms` to reload the modified Towny townyperms file
 13. Run `/sw reload` to reload the modified SiegeWar config file
-14. If you changed the "worlds" setting in the SiegeWar config file, restart your server.
+14. If you changed the "worlds" list in the SiegeWar config file, restart your server.
 15. That's it. F.Y.I. SiegeWar has no added database, all data is stored in either the existing town/nation files, or town/nation metadata.
 
 ### Installation Steps for Migrating Users
