@@ -8,7 +8,7 @@
   - Fighting is organised into 1-hour 'battle sessions' for each player. After each session, the player gets a 10 min. enforced break from combat (moderating battle fatigue).
   - Bonus kill points are awarded if the enemy side has banner control. 
 <br>**IMPORTANT**: This means that individual battles are not straight-up kill & control contests. The advancing army (i.e. the side without banner control) will be rewarded for "kill all enemy soldiers" tactics, while the holding army (i.e. the side with banner control), will be rewarded for "hold the ground and try not to die" tactics. The larger the BC list, the more chance the holding army will find itself incurring too many casualties, and will be forced to withdraw and regroup.
-* Siege duration is 3 days by default (allowing casual & cross-timezone players to contribute to most wars)
+* Siege duration is 3 days by default (allowing casual & cross-timezone players to contribute to most wars).
   - Town structures & stored items remain safe during this time (because town perm protections are unaffected.
   - At the end of the 3 days, the side with the best points is declared the winner.
   - Sieges can also end early, if the attacker abandons, or the defender surrenders. 
