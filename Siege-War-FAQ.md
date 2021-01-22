@@ -76,17 +76,19 @@ A.
 
 ***
 
-Q. Non-Ranked players are interfering in the siege zone. What do I do ?
+Q. Non-official siege participants are trolling in the siege zone. What do I do ?
 
 A. 
 
 **Step 1**
 * Identify the cause of the problem:
 1.    Is the 'keep_inventory_on_siege_death' setting turned off ?
-           This will be discouraging ranks-only in the siege zone,
-           because although non-ranked players cannot get banner-control, 
-           they lose LESS on death than ranked players (as siege points are unaffected).
-2.   Are some players from uninvolved towns trying to 'spectate' the battle ?
+      - This setting is default enabled, and strongly discourages non-ranked players in the siege zone,
+      because unlike soldiers, such participants take a huge hit on death by losing their inventory
+2.   Is the "punish_non_siege_participants_in_siege_zone" setting turned off ?
+      - This setting is off by default. If enabled it will punish non-ranked players in the siegezone
+      - However be aware that it will also restrict certain legitimate, but unofficial, types of siege participants,
+        such as nomads who want to help one side, non-nation town members, mercenaries, secret allies, battlefield reporters, and explorers/traders/builders who just happen to be passing through the area
 
 **Step 2**
 1.   If (i), turn the relevant setting back on.
