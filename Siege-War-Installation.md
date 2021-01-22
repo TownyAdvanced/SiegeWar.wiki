@@ -24,7 +24,7 @@ Index:
 10. Make the following changes to your townyperms.yml file:
 > To the mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
-> It is recommended you add the `siegewar.town.siege.points` node to the sheriff while also creating a guard rank:
+> Create a guard rank with the `siegewar.town.siege.points`. It is also recommended to add that node to the sheriff rank:
 > ```
 >         sheriff:
 >             - towny.command.town.toggle.jail
@@ -43,9 +43,6 @@ Index:
 >         general:
 >             - siegewar.nation.siege.*
 > ```
-> 
-> It is also suggested to consider creating one or more additional ranks with the `siegewar.nation.siege.points` permission e.g. sergeant, lieutenant, captain, colonel.
-> This will help your players better organize their armies.
 >
 > For your server staff add:
 > ```
