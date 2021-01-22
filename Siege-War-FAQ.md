@@ -91,14 +91,8 @@ A.
         such as nomads who want to help one side, non-nation town members, mercenaries, secret allies, battlefield reporters, and explorers/traders/builders who just happen to be passing through the area
 
 **Step 2**
-1.   If (i), turn the relevant setting back on.
-            This strongly encourages ranks in the siege zone,
-            because non-ranked players will then 
-            lose MORE on death than ranked players (as they will lose their entire inventory).
-3.  If (ii), although there is a small chance that such players may actually interfere in the battle,
-            battle spectating for the purpose of News-Reporting may be good for the community.
-            This is especially so if some soldiers are using tactical invisibility,
-            in which case the Dynmap alone may not show critical details of the battle.
+
+Enable features / adjust values.
 
 ***
 
