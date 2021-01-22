@@ -20,7 +20,7 @@
 
 ## ACTIONS 
 * Attack town - As a king or general, place a coloured banner in the wilderness close to a town. This action will initiate a new siege on the town. $20/plot will be deposited into a 'war-chest', which will be automatically recovered by the siege winner. While under siege, the town has PVP forced-on, cannot recruit new residents, cannot claim/unclaim land, and only residents can spawn there.
-* "Map Sneak" - As a player, equip a specific combination of items in your hands to disappear from the dynmap:
+* "Map Sneak" - As a player, equip a specific combination of items in your hands to disappear from the dynmap (useful for stealth tactics):
   - compass + diamond sword, or
   - compass + bow
 * Gain Siege Points: 
