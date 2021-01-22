@@ -15,7 +15,7 @@
   - An occupied town can revolt after 10 days, freeing themselves from the occupying nation.
 * Towns can be plundered after being defeated in a siege (transferring money from the town to the victorious nation).
   - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
-* Peaceful towns can opt out of war (by toggling peaceful, a town opts out of all wars, receiving immunity from siege attacks & taxes. In return, its nation choice is more restricted, and its residents suffer from 'war allergy' if they approach a siege zone).
+* Peaceful towns can opt out of war (by toggling peaceful, a town receives immunity from siege attacks & taxes. In return, its nation choice is more restricted, and its residents suffer from 'war allergy' if they approach a siege zone).
 
 ## ACTIONS 
 * Attack town - As a king or general, place a coloured banner in the wilderness close to a town. This action will initiate a new siege on the town. $20/plot will be deposited into a 'war-chest', which will be automatically recovered by the siege winner. While under siege, the town has PVP forced-on, cannot recruit new residents, cannot claim/unclaim land, and only residents can spawn there.
