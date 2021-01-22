@@ -56,7 +56,7 @@ Index:
 15. That's it. F.Y.I. SiegeWar has no added database, all data is stored in either the existing town/nation files, or town/nation metadata.
 
 ### Installation Steps for Migrating Users
-1. Use these steps only when migrating from the Legacy bundled version to the Plugin version.
+1. Use the following steps only when migrating from the Legacy bundled version to the Plugin version.
 2. Note the following:
    - The SiegeWar.jar version uses metadata instead of the old sieges.txt and sieges folder in the towny database.
    - By switching to the new SiegeWar any existing sieges will vanish.
