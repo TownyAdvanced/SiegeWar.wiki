@@ -7,7 +7,7 @@ Index:
 1. Deploy the following plugins to your server (recommended):
    - [Towny Cultures](https://github.com/TownyAdvanced/TownyCultures)
    - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)
-2. Ensure your server is running Towny 0.96.6.0 or newer.
+2. Ensure your server is running Towny 0.96.7.0 or newer.
 3. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases).
 4. Open the Towny config.yml file, and make the following changes:
    - Enable "bankruptcy" ... ensures towns don't get deleted or ruined if they are plundered
