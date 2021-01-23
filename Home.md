@@ -12,7 +12,7 @@
   - If a town is plundered after being defeated in a siege, it will lose some money, but even if it runs out of money it will not be destroyed, but rather set to a 'bankrupt' state, where the town cannot recruit, claim, or build until the debt is repaid.
   - Optionally, SiegeWar can be configured to be more destructive by disabling the bankruptcy feature, thus causing bankrupted towns to fall into a ruined state where town structures can be destroyed and items stolen from chests.
 - Siege War also provides a 'Peacefulness' mechanic for towns which want to live in peace. This feature allows a town to become immune to sieges and taxes, in return for giving up some control over its national destiny, and causing its residents to experience 'war allergy' if they approach a siege zone.
-- Siege War facilitates on-demand attacks, but also gives defending players enough time to respond effectively (particularly 'casual' and 'cross-timezone' players). Thus, unless the defender surrenders or the attack abandons, sieges last a moderate duration (typically 3 days).
+- Siege War facilitates on-demand attacks, but also gives defending players enough time to respond effectively (particularly 'casual' and 'cross-timezone' players). Thus, unless the defender surrenders or the attacker abandons, sieges last a moderate duration (typically 3 days).
 
 **MECHANICS**
 
