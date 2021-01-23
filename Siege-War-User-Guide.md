@@ -4,7 +4,7 @@
   - A siege starts when the nation king (or a general) places a coloured banner (known as the "siege banner") just outside the target town.
 * Players win sieges by holding the ground within 16 blocks of the siege banner (the "timed point zone"), and/or by killing enemy soldiers within 150 blocks of the siege banner (the "siege zone").
   - Allied nations can fully contribute to each other's sieges.
-  - If a soldier dies in the siege zone, their items are kept but weapon/armour/tool durability is degraded by 10% (similar to the system used in nearly all top MMORPG games e.g. WOW, LOTRO, Everquest, LOTRO).
+  - If a soldier dies in the siege zone, their items are kept but weapon/armour/tool durability is degraded by 10% (similar to the system used in nearly all top MMORPG games e.g. WOW, LOTRO, Everquest).
   - Fighting is organised into 1-hour 'battle sessions' for each player. After each session, the player gets a 10 min. enforced break from combat (moderating battle fatigue).
   - Bonus kill points are awarded if the enemy side has banner control. 
 <br>**IMPORTANT**: This means that individual battles are not straight-up kill & control contests. The advancing army (i.e. the side without banner control) will be rewarded for "kill all enemy soldiers" tactics, while the holding army (i.e. the side with banner control), will be rewarded for "hold the ground and try not to die" tactics. The larger the BC list, the more chance the holding army will find itself incurring too many casualties, and will be forced to withdraw and regroup.
