@@ -1,5 +1,23 @@
 ***
 
+Q. 
+Why should I use the "Keep Inventory On Siege Death" feature?, because I see some other servers have turned it off.
+
+A. 
+To understand this feature (rather than simply copying poor configurations from other servers), consider that Towny SiegeWar cannot be directly compared to most other computer games, because it combines elements of combat, rpg, economics, and geopolitics. in more comprehensive way than those other games. Thus we must examine the feature on its merits in each of those areas:
+  - Combat: Nearly all modern battle games allow the player to restart after death with a standard and usable kit **(EXAMPLES - Counterstrike, Call of Duty, Battlefield)**. The reason is simple - it is more fun for everyone if killed players get back into the battle within a few minutes, rather than have them grind for gear for some extended duration depending on their experience.
+  - RPG: Nearly all modern RPG games allow the player to retain their inventory on death. **(EXAMPLES - WOW, LOTRO, Everquest)**. The reason is simple - it is more fun for the average/non-hardcore gamer to get back into the interesting parts of the game within a few minutes, rather than going on a lengthy 'corpse quest', while worrying if some random passerby will steal their items.
+  - Economics: To understand the effects in this area, we must look to Real Life. In RL, a close analogy of the 'drop items on battle death' ideology is **Unrestrained Corporate Capitalism**, where the strong companies defeat the weak and take all their stuff (money, property, equipment, employees). Like it or not, the effects of this ideology are undeniable - a small handful of very large corporations have grown to control much of our RL world.  Similarly, if keep-env-on-death is switched off on a Minecraft server, the server can expect the same corresponding result -> the corresponding assets (money, towns, god-sets, and players), will move with the same pattern as RL economic assets, and a handful of large nations will grow to control much of the server.
+  - Geopolitics: To understand the effects in this area, we also look to Real Life. In RL, towns and nations certainly get defeated, and all their stuff stolen, but the relevant observation is - **This is not fun for the defeated people**. Those defenders that most object, sometimes get (literally) killed, often giving them no chance to pass their perspectives down through history. SiegeWar completely changes this dynamic, because defeated players do not get literally killed, but are left alive on the server, sore from their loss and often hoping for a comeback/revenge. Allowing them to keep their inventory on death (with some degradation), gives them a chance at an effective comeback, whereas the alterative of actually transferring all their key military equipment to the enemy during the war, gives them a far slimmer chance to regain their previous relative power, leading them to sometimes either leave the server, or stew in permanent defeat and get toxic.
+
+***
+
+Q. Why does SiegeWar need to give bonus kill-points to the advancing-army (i.e. the army without Banner Control), while other war systems do "Capture The Flag" modes with simpler point-mechanics ?
+
+A. The answer is very simple: In those other games which have "Capture The Flag" mode (e.g. Counterstrike, Call of Duty, Battlefield), **the teams are automatically balanced for each individual battle**. Thus if you log in to a multiplayer Call of Duty server, the system will automatically assign you a side, so that both sides in a battle have almost exactly the same number of players. Obviously this would not work in a geo-political war system, where battles are naturally often mismatched and players have no intention of changing sides just to balance out the numbers.
+
+***
+
 Q. Why does SiegeWar need to give bonus kill-points to the advancing-army (i.e. the army without Banner Control), while other war systems do "Capture The Flag" modes with simpler point-mechanics ?
 
 A. The answer is very simple: In those other games which have "Capture The Flag" mode (e.g. Counterstrike, Call of Duty, Battlefield), **the teams are automatically balanced for each individual battle**. Thus if you log in to a multiplayer Call of Duty server, the system will automatically assign you a side, so that both sides in a battle have almost exactly the same number of players. Obviously this would not work in a geo-political war system, where battles are naturally often mismatched and players have no intention of changing sides just to balance out the numbers.
