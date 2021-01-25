@@ -82,7 +82,7 @@
    - Have rules in place to prevent this before the system is enabled
    - Example: "If you wish to surround a town with another town, the inner one must be peaceful."
 3. Know the basics of the system
-   - Be familiar with the basic features, actions, and commands of the system, as detailed in the the [User Guide](#siege-war-user-guide) 
+   - Be familiar with the basic features, actions, and commands of the system, as detailed in the the [User Guide](#features) 
  
 dsd((https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide)
 4. Be aware of common issues
