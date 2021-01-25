@@ -4,14 +4,15 @@
   - A siege starts when the nation king (or a general) places a coloured banner (known as the "siege banner") just outside the target town.
 * Players win sieges by holding the ground within 16 blocks of the siege banner (the "timed point zone"), and/or by killing enemy soldiers within 150 blocks of the siege banner (the "siege zone").
   - Allied nations can fully contribute to each other's sieges.
-  - If a soldier dies in the siege zone, their items are kept but weapon/armour/tool durability is degraded by 10% (similar to the system used in nearly all top MMORPG games e.g. WOW, LOTRO, Everquest).
+  - If a soldier dies in the siege zone, their items are kept but weapon/armour/tool durability is degraded by 10%. 
+<br>**IMPORTANT**: This feature is essential for a good server experience of the system. The benefits are discussed in detail [here](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
   - Fighting is organised into 1-hour 'battle sessions' for each player. After each session, the player gets a 10 min. enforced break from combat (moderating battle fatigue).
-  - Bonus kill points are awarded if the enemy side has banner control. 
-<br>**IMPORTANT**: This means that individual battles are not straight-up kill & control contests. The advancing army (i.e. the side without banner control) will be rewarded for "kill all enemy soldiers" tactics, while the holding army (i.e. the side with banner control), will be rewarded for "hold the ground and try not to die" tactics. The larger the BC list, the more chance the holding army will find itself incurring too many casualties, and will be forced to withdraw and regroup.
-* Max siege duration is 3 days (this is important to allow enough time for players to respond to siege attacks, especially casual & cross-timezone players)
-  - Town structures & stored items remain safe during this time (because town perm protections are unaffected.
-  - At the end of the max siege duration, the side with the best points is declared the winner.
-  - Sieges can also be ended early, if the attacker abandons, or the defender surrenders. 
+  - Bonus kill points are awarded if the enemy side has banner control.
+<br>**IMPORTANT**: This feature is essential for a good server experience of the system. The benefits are discussed in detail [here](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
+ * Max siege duration is 3 days (this is important to allow enough time for players to respond to siege attacks, especially casual & cross-timezone players)
+   - Town structures & stored items remain safe during this time (because town perm protections are unaffected.
+   - At the end of the max siege duration, the side with the best points is declared the winner.
+   - Sieges can also be ended early, if the attacker abandons, or the defender surrenders. 
 * Towns can be captured after being defeated in a siege (adding the town to the victorious nation, with no change of mayor).
   - An occupied town can revolt after 10 days, freeing themselves from the occupying nation.
 * Towns can be plundered after being defeated in a siege (transferring money from the town to the victorious nation).
@@ -25,7 +26,9 @@
   - compass + bow
 * Gain Siege Points: 
   - Banner Control - As a military-ranked attacked or defender, gain banner control for your side, by remaining alive and within 16 blocks of the siege-banner for 10 minutes. Once your side has banner control, 30 siege-points will be awarded automatically every minute for each player on the banner control list. Banner is control is lost once all players on the list log off.
-  - Kill Enemy - As an attacker or defender, kill enemy players of military rank, within 150 blocks of the siege-banner. The side without banner control gets a +10% kill point bonus for each enemy player on the banner control list. (This bonus is important to prevent large armies from complete domination in wars, as described in detail [here](https://github.com/TownyAdvanced/SiegeWar/pull/50)). The base siege point gain is 150 per enemy death.
+  - Kill Enemy - As an attacker or defender, kill enemy players of military rank, within 150 blocks of the siege-banner. The side without banner control gets a +10% kill point bonus for each enemy player on the banner control list. 
+    - The base siege point gain is 150 per enemy death.
+    - The bonus means that individual battles are not straight-up kill & control contests. The advancing army (i.e. the side without banner control) will be rewarded for "kill all enemy soldiers" tactics, while the holding army (i.e. the side with banner control), will be rewarded for "hold the ground and try not to die" tactics. The larger the BC list, the more chance the holding army will find itself incurring too many casualties, and will be forced to withdraw and regroup.
 * Win Siege - Be the side with the best score when the siege-victory-timer hits zero. The attacker requires positive points to win. The defender requires negative points to win.
 * Plunder town - As an attacking king or general, after the siege is won, place a chest in the wilderness close to the town. This action will rob the town of $40/plot, transferring it to the plundering nation. 
 * Capture town - As an attacking king or general, after the siege is won, place a coloured banner in the wilderness close to the town. This action will temporarily capture the town, forcibly adding it to the nation for 10 days. The town will be in an 'occupied' state, in which it cannot surrender, and residents cannot affect siege points. It can escape this state later (see the 'revolt' command below).
