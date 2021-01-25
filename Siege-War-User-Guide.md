@@ -5,10 +5,10 @@
 * Players win sieges by holding the ground within 16 blocks of the siege banner (the "timed point zone"), and/or by killing enemy soldiers within 150 blocks of the siege banner (the "siege zone").
   - Allied nations can fully contribute to each other's sieges.
   - If a soldier dies in the siege zone, their items are kept but weapon/armour/tool durability is degraded by 10%. 
-<br>**IMPORTANT**: This feature is essential for a good server experience of the system. The benefits are discussed in detail [here](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
+<br>**IMPORTANT**: This feature is essential for a good server experience. The benefits are discussed in detail [here](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
   - Fighting is organised into 1-hour 'battle sessions' for each player. After each session, the player gets a 10 min. enforced break from combat (moderating battle fatigue).
   - Bonus kill points are awarded if the enemy side has banner control.
-<br>**IMPORTANT**: This feature is essential for a good server experience of the system. The benefits are discussed in detail [here](https://github.com/TownyAdvanced/SiegeWar/pull/50).
+<br>**IMPORTANT**: This feature is essential for a good server experience. The benefits are discussed in detail [here](https://github.com/TownyAdvanced/SiegeWar/pull/50).
  * Max siege duration is 3 days (this is important to allow enough time for players to respond to siege attacks, especially casual & cross-timezone players)
    - Town structures & stored items remain safe during this time (because town perm protections are unaffected.
    - At the end of the max siege duration, the side with the best points is declared the winner.
