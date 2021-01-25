@@ -69,7 +69,10 @@
    - Give players a few days to prepare before enabling the system fully.
    - This could be done by dropping in the plugin, then using the admin command to set the siege-immunity-times of all towns to a few days, allowing players to setup military ranks or toggle peaceful etc.
 
-3. Be aware of common issues
+3. Know the basics of the system
+   - Be familiar with the basic features, actions, and commands of the system, as detailed in the the [User Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide)
+
+4. Be aware of common issues
    - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
 ## MODERATION GUIDE 
@@ -83,7 +86,10 @@
    - Have rules in place to prevent this before the system is enabled
    - Example: "If you wish to surround a town with another town, the inner one must be peaceful."
 
-3. Be aware of common issues
+3. Know the basics of the system
+   - Be familiar with the basic features, actions, and commands of the system, as detailed in the the [User Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide)
+
+4. Be aware of common issues
    - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
 ## SUPPORTING PLUGINS
