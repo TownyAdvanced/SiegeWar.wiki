@@ -82,18 +82,11 @@
    - Have rules in place to prevent this before the system is enabled
    - Example: "If you wish to surround a town with another town, the inner one must be peaceful."
 3. Know the basics of the system
-   - Be familiar with the basic features, actions, and commands of the system, as detailed in the the [User Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide)
+   - Be familiar with the basic features, actions, and commands of the system, as detailed in the the [User Guide](#siege-war-user-guide) 
+ 
+dsd((https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide)
 4. Be aware of common issues
    - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
-
-## SUPPORTING PLUGINS
-- TownyCultures - It is recommended to deploy the TownyCultures plugin on your server. This will allow mayors to display their town culture on the Town screen, and will add a new chat channel to allow town residents to communicate with others of the same culture. These features add a natural and interesting new flavour to geopolitics, and are also important to mitigate the otherwise potentially isolating event of a town capture. 
-- Dynmap - If you have the dynmap plugin deployed on your server, SiegeWar will automatically integrate with it, by showing little "fire" icons on the map, at the position of each siege banner. If the user hovers over, or clicks, one of the icons, informative siege information will be displayed.
-- Respawn protection - To prevent players being 'spawn killed' during sieges, add some respawn protection (e.g. temporary damage immunity after respawn).
-- Knockback Nerfing - To prevent extensive trap-warfare, add nerfing of knockback effects, so players cannot be easily knocked into traps.
-- TNT Minecart Nerfing - TNT minecarts can unbalance sieges by allowing defenders to construct them in the town and roll them out onto the siegezone, dropping them onto attackers from a great height. Consider adding a serverwide restriction on creating these carts.
-- Teleport Prevention - If you have any plugins (besides Towny) which might allow players to teleport into a siegezone (e.g. sethome), either disable these plugins, or try to configure them in such a way that they do not heavily impact warfare.
-- Online Player Visibility Reduction - Any feature or plugin (besides dynmap) which allows any player to see which other players are online, is somewhat problematic for war, because it reduces the effectiveness of certain military tactics such as ambushes. Disable (or restrict to admins/mods) as many of these features/plugins as possible.
 
 ### NOTE ON SPECIFIC VALUES SHOWN ON THIS PAGE
 - Any specific values shown on this page (e.g. 30%, 2, 500)  are just defaults - Almost all values can be modified in the config.yml file, to suit individual servers.
