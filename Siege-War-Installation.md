@@ -50,7 +50,7 @@ Index:
 ### Installation Steps for Migrating Users
 1. Use the following steps only when migrating from the Legacy bundled version to the Plugin version.
 2. Note the following:
-   - Some game mechanics have changed. In particular, the counterattack booster is now a recommended feature, as detailed in the User Guide & FAQ, and enabled by default.
+   - Some game mechanics have changed. In particular, the counterattack booster is now a recommended feature, as detailed in the [User Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide) & [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ), and enabled by default.
    - The SiegeWar.jar version uses metadata instead of the old sieges.txt and sieges folder in the towny database.
    - By switching to the new SiegeWar any existing sieges will vanish.
    - If you wish to preserve existing config settings, then before migrating, make a backup copy of your Towny config.yml file, which you can later use to migrates your siege-related settings over to the config.yml within the new Siegewar plugin folder.
