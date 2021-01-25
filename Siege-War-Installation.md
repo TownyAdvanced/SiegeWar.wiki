@@ -7,8 +7,8 @@ Index:
 ### Installation Steps for First-Time Users
 1. Ensure your server is running Towny 0.96.7.0 or newer.
 2. Open the Towny config.yml file, and make the following changes:
-   - Enable "bankruptcy" ... ensures towns don't get deleted or ruined if they are plundered
-   - Enable "town_ruins" ... ensures mayors cannot escape occuption via 'delete + refound'
+   - Enable "bankruptcy" ... ensures towns don't get deleted or ruined if they are plundered.
+   - Enable "town_ruins" ... ensures mayors cannot escape occuption via 'delete + refound'.
    - Configure nation tax to a sensible maximum, because recently captured towns have no choice but to pay this.
    - Setup some town & claim refunds to discourage bankruptcy exploits.
 3. Stop your server.
@@ -43,7 +43,7 @@ Index:
 > siegewar.immune.to.war.nausea 
 > siegewar.immune.to.battle.fatigue 
 > ```
-8. Run `/ta reload townyperms` to reload the modified Towny townyperms file
+8. Run `/ta reload townyperms` to reload the modified Towny townyperms file.
 9. If you changed the "worlds" list in the SiegeWar config file, restart your server.
 10. That's it. F.Y.I. SiegeWar has no added database, all data is stored in the existing Towny town/nation files.
 
