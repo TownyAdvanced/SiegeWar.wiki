@@ -64,14 +64,11 @@
 ## ADMIN GUIDE
 1. Follow the Installation Guide
    - Follow the [Installation Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-Installation) carefully.
-
 2. Manage Rollout 
    - Give players a few days to prepare before enabling the system fully.
    - This could be done by dropping in the plugin, then using the admin command to set the siege-immunity-times of all towns to a few days, allowing players to setup military ranks or toggle peaceful etc.
-
 3. Know the basics of the system
    - Be familiar with the basic features, actions, and commands of the system, as detailed in the the [User Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide)
-
 4. Be aware of common issues
    - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
@@ -80,15 +77,12 @@
    - With siegewar, a small wilderness area next to each besieged town will become an intense battleground.
    - Be prepared for this, and have rules in place before the system is enabled.
    - Example: "Only small functional military constructions are allowed in the siegezone (forts, ramps, traps etc.). No block changes for other reasons."
-
 2. Prevent Town-Claim-Surrounding
    - With siegewar, a town has complete immunity if it gets completely surrounded by the claims of another town.
    - Have rules in place to prevent this before the system is enabled
    - Example: "If you wish to surround a town with another town, the inner one must be peaceful."
-
 3. Know the basics of the system
    - Be familiar with the basic features, actions, and commands of the system, as detailed in the the [User Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide)
-
 4. Be aware of common issues
    - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
