@@ -72,7 +72,7 @@
 4. Be aware of common issues
    - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
-## MODERATION GUIDE 
+## MODERATOR GUIDE 
 1. Prevent/Rollback Siege-Zone-Grief
    - With siegewar, a small wilderness area next to each besieged town will become an intense battleground.
    - Be prepared for this, and have rules in place before the system is enabled.
