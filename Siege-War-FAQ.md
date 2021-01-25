@@ -4,10 +4,10 @@ Q.
 Why should I use the "Keep Inventory On Siege Death" feature?, because I see some other servers have turned it off.
 
 A. 
-To understand this feature (rather than simply copying poor configurations from other servers), consider that Towny SiegeWar cannot be directly compared to most other computer games, because it combines elements of Combat, RPG, Economics, and Geopolitics, in a more comprehensive way than most other games. Thus we must examine the feature on its merits in each of those areas:
+To understand this feature (*rather than simply copying poor configurations from other servers*), consider that Towny SiegeWar cannot be directly compared to most other computer games, because it combines elements of Combat, RPG, Economics, and Geopolitics, in a more comprehensive way than most other games. Thus we must examine the feature on its merits in each of those areas:
   - Combat: Nearly all modern battle games allow the player to restart after death with a standard and usable kit **(EXAMPLES - Counterstrike, Call of Duty, Battlefield)**. The reason is simple - it is more fun for everyone if killed players get back into the battle within a few minutes, rather than have them grind for gear for some extended duration depending on their experience.
   - RPG: Nearly all modern RPG games allow the player to retain their inventory on death. **(EXAMPLES - WOW, LOTRO, Everquest)**. The reason is simple - it is more fun for the average/non-hardcore gamer to get back into the interesting parts of the game within a few minutes, rather than going on a lengthy 'corpse quest', while worrying if some random passerby will steal their items.
-  - Economics: To understand the effects in this area, we must look to Real Life. In RL, a close analogy of the 'drop items on battle death' ideology is **Unrestrained Corporate Capitalism**, where the strong companies defeat the weak and take all their stuff (money, property, equipment, employees). Like it or not, the effects of this ideology are undeniable - a small handful of billionaires and mega-corporations have grown to control most of the wealth in our RL world. Similarly, if keep-env-on-death is switched off on a Minecraft server, the server can expect the same corresponding result -> the corresponding assets (money, towns, god-sets, and players), will move with the same pattern as RL assets, and a handful of large nations will grow to control much of the server.
+  - Economics: To understand the effects in this area, we must look to Real Life. In RL, a close analogy of the 'drop items on battle death' ideology is **Unrestrained Corporate Capitalism**, where the strong companies defeat the weak and take all their stuff (money, property, equipment, employees). The effects of this ideology are undeniable (whether you like the ideology or not) - a small handful of billionaires and mega-corporations have grown to control most of the wealth in our RL world, while a huge amount of the population live in dire poverty. Similarly, if keep-env-on-siege-death is switched off on a Minecraft server, the corresponding result can be expected -> the Minecraft assets (money, towns, god-sets, and players), will move with the same pattern as the RL assets, and a handful of large nations will grow to control much of the server.
   - Geopolitics: To understand the effects in this area, we also look to Real Life. In RL, towns and nations certainly get defeated, and all their stuff stolen, but the relevant observation is - **This is not fun for the defeated people**. Those defenders that most object, sometimes get (literally) killed, often giving them no chance to pass their perspectives down through history. SiegeWar changes this dynamic, because defeated players do not get literally killed, but are left alive on the server, sore from their loss and often hoping for a comeback/revenge. Allowing them to keep their inventory on death (with some degradation), gives them a chance at an effective comeback, whereas the alterative of actually transferring all their key military equipment to the enemy who defeated them, gives them a far slimmer chance to regain their previous relative power, leading them to sometimes either leave the server, or stew in permanent defeat and get toxic.
 
 ***
@@ -17,6 +17,26 @@ Q. Why does SiegeWar need to give bonus kill-points to the advancing-army (i.e. 
 A. The answer is very simple: In those other games which have "Capture The Flag" mode (e.g. Counterstrike, Call of Duty, Battlefield), **the teams are automatically balanced for each individual battle**. Thus if you log in to a multiplayer Call of Duty server, the system will automatically assign you a side, so that both sides in a battle have almost exactly the same number of players. Obviously this would not work in a geo-political war system, where battles are naturally often mismatched and players have no intention of changing sides just to balance out the numbers.
 
 The points bonus feature facilitates engaging battles regardless of how mismatched the sides area, and without automatically switching players to different sides to balance the teams. The feature is discussed in detail [here](https://github.com/TownyAdvanced/SiegeWar/pull/50).
+
+***
+
+Q. A town is peaceful and does not wish to fight. What can I do ?
+
+A. The mayor should toggle the town to peaceful using "/t toggle peaceful". See the user guide for more details.
+
+***
+
+Q. An entire nation is peaceful and does not wish to fight, but rather wants to use the Towny-Nation feature as something like a 'social club' or 'trading company', and with complete immunity to military conquest. What can I do ?
+
+A. 
+- Option 1: Transition that nation to become a 'culture' (using the TownyCultures plugin), comprised of only peaceful towns.
+  - This should achieve the primary objectives of most communities of social players:
+    - All its towns are seen to be part of the culture (on the Town screen) 
+    - The culture gets its own comms channel (`/cc <msg>`)
+    - The culture is completely immune to direct military attack
+  - This removes the need for the social community to organize itself into the arrangement of a 'Nation' i.e. a the unnatural idea of a country which refuses to back its territorial claims by diplomacy or force of arms.
+  - It also brings the territory of the former nation fully into the geopolitical world, making for better server integration, and avoiding otherwise severe annoyance for geopolitical-minded players.
+- Option 2: Move the nations of the server into 2 locations, e.g. two continents (one for 'sandbox building', the other for 'geopolitics'), or separate servers (one with SiegeWar enabled, one without).
 
 ***
 
@@ -47,25 +67,6 @@ A.
 **Step 2**
 *  Enable features / adjust values.
 
-***
-
-Q. A town is peaceful and does not wish to fight. What can I do ?
-
-A. The mayor should toggle the town to peaceful using "/t toggle peaceful". See the user guide for more details.
-
-***
-
-Q. An entire nation is peaceful and does not wish to fight, but rather wants to use the Towny-Nation feature as something like a 'social club' or 'trading company', and with complete immunity to military conquest. What can I do ?
-
-A. 
-- Option 1: Transition that nation to become a 'culture' (using the TownyCultures plugin), comprised of only peaceful towns.
-  - This should achieve the primary objectives of most communities of social players:
-    - All its towns are seen to be part of the culture (on the Town screen) 
-    - The culture gets its own comms channel (`/cc <msg>`)
-    - The culture is completely immune to direct military attack
-  - This removes the need for the social community to organize itself into the arrangement of a 'Nation' i.e. a the unnatural idea of a country which refuses to back its territorial claims by diplomacy or force of arms.
-  - It also brings the territory of the former nation fully into the geopolitical world, making for better server integration, and avoiding otherwise severe annoyance for geopolitical-minded players.
-- Option 2: Move the nations of the server into 2 locations, e.g. two continents (one for 'sandbox building', the other for 'geopolitics'), or separate servers (one with SiegeWar enabled, one without).
 
 ***
 
