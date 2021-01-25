@@ -76,7 +76,7 @@
 1. Prevent/Rollback Siege-Zone-Grief
    - With siegewar, a small wilderness area next to each besieged town will become an intense battleground.
    - Be prepared for this, and have rules in place before the system is enabled.
-   - Example: "Only small functional military constructions are allowed in the siegezone (forts, ramps, traps etc.). No block changes for other reasons."
+   - Example: "Only moderate-size functional military constructions are allowed in the siegezone (forts, ramps, traps etc.). No block changes for other reasons."
 2. Prevent Town-Claim-Surrounding
    - With siegewar, a town has complete immunity if it gets completely surrounded by the claims of another town.
    - Have rules in place to prevent this before the system is enabled
