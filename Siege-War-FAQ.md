@@ -70,9 +70,6 @@ A.
 
 ***
 
-
-***
-
 Q. Why does SiegeWar need to give bonus kill-points to the advancing-army (i.e. the army without Banner Control), while other war systems do "Capture The Flag" modes with simpler point-mechanics ?
 
 A. The answer is very simple: In those other games which have "Capture The Flag" mode (e.g. Counterstrike, Call of Duty, Battlefield), **the teams are automatically balanced for each individual battle**. Thus if you log in to a multiplayer Call of Duty server, the system will automatically assign you a side, so that both sides in a battle have almost exactly the same number of players. Obviously this would not work in a geo-political war system, where battles are naturally often mismatched and players have no intention of changing sides just to balance out the numbers.
