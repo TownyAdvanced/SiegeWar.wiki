@@ -20,6 +20,16 @@ The points bonus feature facilitates engaging battles regardless of how mismatch
 
 ***
 
+Q. Should I keep 'Map Sneaking' enabled on my server ?
+
+A. 
+- This feature is a core part of all modern (and older) successful online battle games.  Think Counterstrike, Call of Duty, or Battlefield -> you cannot constantly see where the enemy is -> that would completely remove the element of *the unknown/unexpected* from the battlefield.   
+- On the other hand, servers may use the dynmap to advertise the number of players online etc, which is important too.
+- But consider that map sneaking is not on all the time. Its only occurs for soldiers on very deliberate stealth maneuvres. Thus, it will not affect people players building or trading in towns for example.
+- Servers can decide for themselves whether the enhanced battle experience is worth the small drop in visual population indicators on the dynmap. 
+
+***
+
 Q. A town is peaceful and does not wish to fight. What can I do ?
 
 A. The mayor should toggle the town to peaceful using "/t toggle peaceful". See the user guide for more details.
@@ -66,31 +76,6 @@ A.
 
 **Step 2**
 *  Enable features / adjust values.
-
-
-***
-
-Q. Why does SiegeWar need to give bonus kill-points to the advancing-army (i.e. the army without Banner Control), while other war systems do "Capture The Flag" modes with simpler point-mechanics ?
-
-A. The answer is very simple: In those other games which have "Capture The Flag" mode (e.g. Counterstrike, Call of Duty, Battlefield), **the teams are automatically balanced for each individual battle**. Thus if you log in to a multiplayer Call of Duty server, the system will automatically assign you a side, so that both sides in a battle have almost exactly the same number of players. Obviously this would not work in a geo-political war system, where battles are naturally often mismatched and players have no intention of changing sides just to balance out the numbers.
-
-The points bonus feature facilitates engaging battles regardless of how mismatched the sides area, and without automatically switching players to different sides to balance the teams. The feature is discussed in detail [here](https://github.com/TownyAdvanced/SiegeWar/pull/50).
-
-***
-
-Q. A town is peaceful and does not wish to fight. What can I do ?
-
-A. The mayor should toggle the town to peaceful using "/t toggle peaceful". See the user guide for more details.
-
-***
-
-Q. Should I keep 'Map Sneaking' enabled on my server ?
-
-A. 
-- This feature is a core part of all modern (and older) successful battle games.  Think counterstrike, call of duty, or battlefield -> you cannot constantly see where the enemy is -> that would completely remove the element of *the unknown/unexpected* from the battlefield.   
-- On the other hand, servers may use the dynmap to advertise the number of players online etc, which is important too.
-- But consider that map sneaking is not on all the time. Its only occurs for soldiers on very deliberate stealth maneuvers. Thus it will not affect people players building or trading in towns for example.
-- Servers can decide for themselves whether the enhanced battle experience is worth the small drop in visual population indicators on the dynmap. 
 
 ***
 
