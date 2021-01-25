@@ -10,7 +10,7 @@
 <br>**IMPORTANT**: This feature is essential for a good server experience. The benefits are discussed in detail [here](https://github.com/TownyAdvanced/SiegeWar/pull/50)
   - Fighting is organised into 1-hour 'battle sessions' for each player. After each session, each player gets a 10 min. enforced break from combat (moderating fatigue).
 <br>**IMPORTANT**: This is not a 'fun' feature, and can be unpopular. Its purpose is to help servers look after the mental health of their players.
- * Max siege duration is 3 days (this is important to allow enough time for players to respond to siege attacks, especially casual & cross-timezone players)
+ * Max siege duration is 3 days (this is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players)
    - Town structures & stored items remain safe during this time (because town perm protections are unaffected.
    - At the end of the max siege duration, the side with the best points is declared the winner.
    - Sieges can also be ended early, if the attacker abandons, or the defender surrenders. 
