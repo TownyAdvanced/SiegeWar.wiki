@@ -53,8 +53,8 @@ Index:
    - Some game mechanics have changed. In particular, the counterattack booster is now a recommended feature, as detailed in the [User Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide) & [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ), and enabled by default.
    - The SiegeWar.jar version uses metadata instead of the old sieges.txt and sieges folder in the towny database.
    - By switching to the new SiegeWar any existing sieges will vanish.
-   - If you wish to preserve existing config settings, then before migrating, make a backup copy of your Towny config.yml file, which you can later use to migrates your siege-related settings over to the config.yml within the new Siegewar plugin folder.
-   - Also, if you wish to preserve town peacefulness statuses, then before migrating, use a batch-text-editor to edit the townname.txt files in the towny\data\towns\ folder, changing the `peaceful=` setting to `neutral=`.
+   - To preserve any existing config settings, then before migrating, make a backup copy of your Towny config.yml file, which you can later use to migrate some of your old siege-related settings over to the config.yml within the new Siegewar plugin folder.
+   - To preserve town peacefulness statuses, then before migrating, use a batch-text-editor to edit the townname.txt files in the towny\data\towns\ folder, changing the `peaceful=` setting to `neutral=`.
 3. Now follow the install steps listed in [Installation Steps for First-Time Users](#installation-steps-for-first-time-users).
 
 ### Supporting Plugins
