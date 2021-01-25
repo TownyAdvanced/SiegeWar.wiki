@@ -6,19 +6,16 @@ Index:
 ----
 ### Installation Steps for First-Time Users
 1. Ensure your server is running Towny 0.96.7.0 or newer.
-2. Deploy the following plugins to your server (recommended):
-   - [Towny Cultures](https://github.com/TownyAdvanced/TownyCultures)
-   - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)
-3. Open the Towny config.yml file, and make the following changes:
+2. Open the Towny config.yml file, and make the following changes:
    - Enable "bankruptcy" ... ensures towns don't get deleted or ruined if they are plundered
    - Enable "town_ruins" ... ensures mayors cannot escape occuption via 'delete + refound'
    - Configure nation tax to a sensible maximum, because recently captured towns have no choice but to pay this.
    - Setup some town & claim refunds to avoid bankruptcy exploits.
-4. Stop your server.
-5. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop into your server plugins folder.
-6. Start your server (This will generate the SiegeWar config.yml file).
-7. Open the SiegeWar config.yml file, and ensure the "worlds" list matches the worlds on your server where you want the system to be active.
-8. Make the following changes to your townyperms.yml file:
+3. Stop your server.
+4. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop into your server plugins folder.
+5. Start your server (This will generate the SiegeWar config.yml file).
+6. Open the SiegeWar config.yml file, and ensure the "worlds" list matches the worlds on your server where you want the system to be active.
+7. Make the following changes to your townyperms.yml file:
 > To the mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
 > Create a guard rank with the `siegewar.town.siege.points`. It is also recommended to add that node to the sheriff rank:
@@ -46,9 +43,9 @@ Index:
 > siegewar.immune.to.war.nausea 
 > siegewar.immune.to.battle.fatigue 
 > ```
-9. Run `/ta reload townyperms` to reload the modified Towny townyperms file
-10. If you changed the "worlds" list in the SiegeWar config file, restart your server.
-11. That's it. F.Y.I. SiegeWar has no added database, all data is stored in the existing Towny town/nation files.
+8. Run `/ta reload townyperms` to reload the modified Towny townyperms file
+9. If you changed the "worlds" list in the SiegeWar config file, restart your server.
+10. That's it. F.Y.I. SiegeWar has no added database, all data is stored in the existing Towny town/nation files.
 
 ### Installation Steps for Migrating Users
 1. Use the following steps only when migrating from the Legacy bundled version to the Plugin version.
@@ -60,8 +57,8 @@ Index:
 3. Now follow the install steps listed in [Installation Steps for First-Time Users](#installation-steps-for-first-time-users).
 
 ### Supporting Plugins
-- TownyCultures - It is recommended to deploy the TownyCultures plugin on your server. This will allow mayors to display their town culture on the Town screen, and will add a new chat channel to allow town residents to communicate with others of the same culture. These features add a natural and interesting new flavour to geopolitics, and are also important to mitigate the otherwise potentially isolating event of a town capture. 
-- Dynmap - If you have the dynmap plugin deployed on your server, SiegeWar will automatically integrate with it, by showing little "fire" icons on the map, at the position of each siege banner. If the user hovers over, or clicks, one of the icons, informative siege information will be displayed.
+- [TownyCultures](https://github.com/TownyAdvanced/TownyCultures) - It is recommended to deploy the TownyCultures plugin on your server. This will allow mayors to display their town culture on the Town screen, and will add a new chat channel to allow town residents to communicate with others of the same culture. These features add a natural and interesting new flavour to geopolitics, and are also important to mitigate the otherwise potentially isolating event of a town capture. 
+- [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) - If you have the dynmap plugin deployed on your server, SiegeWar will automatically integrate with it, by showing little "fire" icons on the map, at the position of each siege banner. If the user hovers over, or clicks, one of the icons, informative siege information will be displayed.
 - Respawn protection - To prevent players being 'spawn killed' during sieges, add some respawn protection (e.g. temporary damage immunity after respawn).
 - Knockback Nerfing - To prevent extensive trap-warfare, add nerfing of knockback effects, so players cannot be easily knocked into traps.
 - TNT Minecart Nerfing - TNT minecarts can unbalance sieges by allowing defenders to construct them in the town and roll them out onto the siegezone, dropping them onto attackers from a great height. Consider adding a serverwide restriction on creating these carts.
