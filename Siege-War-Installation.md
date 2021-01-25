@@ -46,10 +46,9 @@ Index:
 > siegewar.immune.to.war.nausea 
 > siegewar.immune.to.battle.fatigue 
 > ```
-9. Run `/ta reload config` to reload the modified Towny config file
-10. Run `/ta reload townyperms` to reload the modified Towny townyperms file
-11. If you changed the "worlds" list in the SiegeWar config file, restart your server.
-12. That's it. F.Y.I. SiegeWar has no added database, all data is stored in the existing Towny town/nation files.
+9. Run `/ta reload townyperms` to reload the modified Towny townyperms file
+10. If you changed the "worlds" list in the SiegeWar config file, restart your server.
+11. That's it. F.Y.I. SiegeWar has no added database, all data is stored in the existing Towny town/nation files.
 
 ### Installation Steps for Migrating Users
 1. Use the following steps only when migrating from the Legacy bundled version to the Plugin version.
