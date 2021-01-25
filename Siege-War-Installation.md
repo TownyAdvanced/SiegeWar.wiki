@@ -5,22 +5,20 @@ Index:
 
 ----
 ### Installation Steps for First-Time Users
-1. Deploy the following plugins to your server (recommended):
+1. Ensure your server is running Towny 0.96.7.0 or newer.
+2. Deploy the following plugins to your server (recommended):
    - [Towny Cultures](https://github.com/TownyAdvanced/TownyCultures)
    - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/)
-2. Ensure your server is running Towny 0.96.7.0 or newer.
-3. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases).
-4. Open the Towny config.yml file, and make the following changes:
+3. Open the Towny config.yml file, and make the following changes:
    - Enable "bankruptcy" ... ensures towns don't get deleted or ruined if they are plundered
    - Enable "town_ruins" ... ensures mayors cannot escape occuption via 'delete + refound'
    - Configure nation tax to a sensible maximum, because recently captured towns have no choice but to pay this.
    - Setup some town & claim refunds to avoid bankruptcy exploits.
-5. Run `/ta reload config` to allow the above config changes to take effect
-6. Stop your server.
-7. Drop the SiegeWar jar into your server plugins folder.
-8. Start your server (This will generate the SiegeWar config.yml file).
-9. Open the SiegeWar config.yml file, and ensure the "worlds" list matches the worlds on your server where you want the system to be active.
-10. Make the following changes to your townyperms.yml file:
+4. Stop your server.
+5. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop into your server plugins folder.
+6. Start your server (This will generate the SiegeWar config.yml file).
+7. Open the SiegeWar config.yml file, and ensure the "worlds" list matches the worlds on your server where you want the system to be active.
+8. Make the following changes to your townyperms.yml file:
 > To the mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
 > Create a guard rank with the `siegewar.town.siege.points`. It is also recommended to add that node to the sheriff rank:
@@ -48,10 +46,10 @@ Index:
 > siegewar.immune.to.war.nausea 
 > siegewar.immune.to.battle.fatigue 
 > ```
-11. Run `/ta reload config` to reload the modified Towny config file
-12. Run `/ta reload townyperms` to reload the modified Towny townyperms file
-13. If you changed the "worlds" list in the SiegeWar config file, restart your server.
-14. That's it. F.Y.I. SiegeWar has no added database, all data is stored in the existing Towny town/nation files.
+9. Run `/ta reload config` to reload the modified Towny config file
+10. Run `/ta reload townyperms` to reload the modified Towny townyperms file
+11. If you changed the "worlds" list in the SiegeWar config file, restart your server.
+12. That's it. F.Y.I. SiegeWar has no added database, all data is stored in the existing Towny town/nation files.
 
 ### Installation Steps for Migrating Users
 1. Use the following steps only when migrating from the Legacy bundled version to the Plugin version.
