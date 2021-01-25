@@ -234,6 +234,6 @@ A.
 - Yes there is a feature available (configured off by default), which adds a percentage war chest increase for attacking capitals.
 - Note that capitals also get an IMPLICIT defence bonus, as follows:
   - If a capital is attacked, the king himself/herself will be strongly motivated to organize a heavy defence, perhaps rallying the whole nation to the cause, and allies.
-  - If the king is liked and respected, the attack might in fact have the exact opposite effect as the attacker intended, bringing the entire nation and its allies together to defend (or later retake) the capital, and giving them a thirst for revenge.
+  - If the king is liked and respected, the attack might have the exact opposite effect as the attacker intended, bringing the entire nation and its allies together to defend (or later retake) the capital, and giving them a thirst for revenge.
   - If the king is disliked, then few may answer the call to arms, the battle may be lost, and this dynamic drives a pattern of King's generally working to maintain the loyalty of their subjects and allies.
 
