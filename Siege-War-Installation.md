@@ -10,7 +10,7 @@ Index:
    - Enable "bankruptcy" ... ensures towns don't get deleted or ruined if they are plundered
    - Enable "town_ruins" ... ensures mayors cannot escape occuption via 'delete + refound'
    - Configure nation tax to a sensible maximum, because recently captured towns have no choice but to pay this.
-   - Setup some town & claim refunds to avoid bankruptcy exploits.
+   - Setup some town & claim refunds to discourage bankruptcy exploits.
 3. Stop your server.
 4. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop into your server plugins folder.
 5. Start your server (This will generate the SiegeWar config.yml file).
