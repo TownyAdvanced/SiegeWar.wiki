@@ -16,6 +16,9 @@ Index:
 5. Start your server (This will generate the SiegeWar config.yml file).
 6. Open the SiegeWar config.yml file, and ensure the "worlds" list matches the worlds on your server where you want the system to be active.
 7. Make the following changes to your townyperms.yml file:
+
+> To the nomad group add `- siegewar.command.siegewar.hud`
+>
 > To the mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
 > Create a guard rank with the `siegewar.town.siege.points`. It is also recommended to add that node to the sheriff rank:
