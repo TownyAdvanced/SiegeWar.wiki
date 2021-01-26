@@ -47,7 +47,7 @@ Index:
 > siegewar.immune.to.battle.fatigue 
 > ```
 8. Run `/ta reload townyperms` to reload the modified Towny townyperms file.
-9. If you allow invisibility potions on your server, and you are using Dynmap, open the configuration.txt file, and ensure "hide-if-invisiblity-potion" is set to "false".
+9. If you allow invisibility potions on your server, and are using the Dynmap plugin, open the configuration.txt file, and ensure "hide-if-invisiblity-potion" is set to "false".
 10. If you updated the dynmap config, or changed the "worlds" list in the SiegeWar config file, restart your server.
 11. That's it. F.Y.I. SiegeWar has no added database, all data is stored in the existing Towny town/nation files.
 
