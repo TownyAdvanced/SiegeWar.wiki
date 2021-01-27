@@ -22,8 +22,8 @@
 * Peaceful towns can opt out of war (by toggling peaceful, a town receives immunity from siege attacks & taxes. In return, its nation choice is more restricted, and its residents suffer from 'war allergy' if they approach a siege zone).
 
 ## ACTIONS 
-* Attack town - As a king or general, place a coloured banner in the wilderness close to a town. This action will initiate a new siege on the town. $20/plot will be deposited into a 'war-chest', which will be automatically recovered by the siege winner. While under siege, the town has PVP forced-on, cannot recruit new residents, cannot claim/unclaim land, and only residents can spawn there.
 * "Map Sneak" - As a player, to disappear from the dynmap, for military stealth tactics or even just resource gathering, 'Dual Yield' any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows.
+* Attack town - As a king or general, place a coloured banner in the wilderness close to a town. This action will initiate a new siege on the town. $20/plot will be deposited into a 'war-chest', which will be automatically recovered by the siege winner. While under siege, the town has PVP forced-on, cannot recruit new residents, cannot claim/unclaim land, and only residents can spawn there.
 * Gain Siege Points: 
   - Banner Control - As a military-ranked attacked or defender, gain banner control for your side, by remaining alive and within 16 blocks of the siege-banner for 10 minutes. Once your side has banner control, 30 siege-points will be awarded automatically every minute for each player on the banner control list. Banner is control is lost once all players on the list log off.
   - Kill Enemy - As an attacker or defender, kill enemy players of military rank, within 150 blocks of the siege-banner. The side without banner control gets a +10% kill point bonus for each enemy player on the banner control list. 
