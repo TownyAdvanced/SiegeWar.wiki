@@ -48,7 +48,7 @@ Index:
 > siegewar.immune.to.war.nausea 
 > siegewar.immune.to.battle.fatigue 
 > ```
-8. Run `/ta reload townyperms` to reload the modified townyperms.
+8. Run `/ta reload townyperms` to reload the townyperms.
 9. Run `/swa reload` to reload the siegewar configurations.
 10. If you are using the Dynmap plugin, open the configuration.txt file, and ensure all settings which would hide players on the dynmap are disabled. This includes: crouching, under-a-block, invisible, and the use of '/dynmap hide'. This is important for a good server experience - otherwise players at siege zones will disappear themselves from the map, making it difficult for enemy armies to find each other for exciting PVP battles. **NOTE: Players CAN still disappear from the dynmap whenever they wish outside sieges, using the native SiegeWar "map sneaking" feature.** 
 11. If you updated the dynmap config, or changed the "worlds" list in the SiegeWar config file, restart your server.
