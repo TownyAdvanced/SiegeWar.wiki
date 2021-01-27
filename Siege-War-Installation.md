@@ -47,7 +47,7 @@ Index:
 > siegewar.immune.to.battle.fatigue 
 > ```
 8. Run `/ta reload townyperms` to reload the modified Towny townyperms file.
-9. If you are using the Dynmap plugin, open the configuration.txt file, and ensure all settings which would hide players on the dynmap are set to "false". This includes: crouching, under-a-block, and invisible. This is important for a good server experience - otherwise players at siege zones will disappear themselves from the map, making it difficult for enemy armies to find each other for exciting PVP battles. **NOTE: Players CAN still disappear from the dynmap whenever they wish outside sieges, using the native SiegeWar "map sneaking" feature.** 
+9. If you are using the Dynmap plugin, open the configuration.txt file, and ensure all settings which would hide players on the dynmap are set to "false". This includes: crouching, under-a-block, invisible, and using `/dynmap hide`. This is important for a good server experience - otherwise players at siege zones will disappear themselves from the map, making it difficult for enemy armies to find each other for exciting PVP battles. **NOTE: Players CAN still disappear from the dynmap whenever they wish outside sieges, using the native SiegeWar "map sneaking" feature.** 
 10. If you updated the dynmap config, or changed the "worlds" list in the SiegeWar config file, restart your server.
 11. That's it. F.Y.I. SiegeWar has no added database, all data is stored in the existing Towny town/nation files.
 
