@@ -56,7 +56,7 @@
   - Disadvantages
     - Residents cannot receive nation-military ranks. 
     - Residents are afflicted by 'war allergy' if they enter a siege zone. 
-    - Nation choice is more restricted, and depends on nearby 'Guardian Towns'. A town qualifies as a guardian town if it is non-peaceful, a member of an open nation, within 75 townblocks of the peaceful town, and has 30 plots or more. Nation choice works as follows for the peaceful town:
+    - Nation choice is more restricted, and depends on nearby 'Guardian Towns'. A town qualifies as a Guardian Town if it is non-peaceful, a member of an open nation, within 75 townblocks of the peaceful town, and has 30 plots or more. Nation choice works as follows for the peaceful town:
       - If there are no guardian towns nearby - Town has free choice of nation.
       - If there are guardian town(s) nearby, and 1 or more are NOT under siege - Town must choose the nation of one of those towns.
       - If there are guardian town(s) nearby, and all are under siege - Town must be nationless.
