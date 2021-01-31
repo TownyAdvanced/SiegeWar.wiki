@@ -16,7 +16,6 @@ Index:
 5. Start your server (This will generate the SiegeWar config.yml file).
 6. Open the SiegeWar config.yml file, and do the following:
    - Ensure the "worlds" list matches the worlds on your server where you want the system to be active.
-   - Update the "map_sneaking_items" list to the following: "diamond_sword|diamond_sword, diamond_axe|diamond_axe, diamond_shovel|diamond_shovel, bow|bow"
 7. Make the following changes to your townyperms.yml file:
 
 > To the nomad group add `- siegewar.command.siegewar.hud`
@@ -49,10 +48,9 @@ Index:
 > siegewar.immune.to.battle.fatigue 
 > ```
 8. Run `/ta reload townyperms` to reload the townyperms.
-9. Run `/swa reload` to reload the siegewar configurations.
-10. If you are using the Dynmap plugin, open the configuration.txt file, and ensure all settings which would hide players on the dynmap are disabled. This includes: crouching, under-a-block, invisible, and the use of '/dynmap hide'. This is important for a good server experience - otherwise players at siege zones will disappear themselves from the map, making it difficult for enemy armies to find each other for exciting PVP battles. **NOTE: Players CAN still disappear from the dynmap whenever they wish outside sieges, using the native SiegeWar "map sneaking" feature.** 
-11. If you updated the dynmap config, or changed the "worlds" list in the SiegeWar config file, restart your server.
-12. That's it. F.Y.I. SiegeWar has no added database, all data is stored in the existing Towny town/nation files.
+11. If you are using the Dynmap plugin, open the configuration.txt file, and ensure all settings which would hide players on the dynmap are disabled. This includes: crouching, under-a-block, invisible, and the use of '/dynmap hide'. This is important for a good server experience - otherwise players at siege zones will disappear themselves from the map, making it difficult for enemy armies to find each other for exciting PVP battles. **NOTE: Players CAN still disappear from the dynmap whenever they wish outside sieges, using the native SiegeWar "map sneaking" feature.** 
+12. If you updated the dynmap config, or changed the "worlds" list in the SiegeWar config file, restart your server.
+13. That's it. F.Y.I. SiegeWar has no added database, all data is stored in the existing Towny town/nation files.
 
 ### Installation Steps for Migrating Users
 1. Use the following steps only when migrating from the Legacy bundled version to the Plugin version.
