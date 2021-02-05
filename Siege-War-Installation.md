@@ -48,7 +48,7 @@ Index:
 > siegewar.immune.to.battle.fatigue 
 > ```
 8. Run `/ta reload townyperms` to reload the townyperms.
-9. If you updated the dynmap config, or changed the "worlds" list in the SiegeWar config file, restart your server.
+9. If you changed the "worlds" list in the SiegeWar config file, run `swa reload`.
 10. That's it. F.Y.I. SiegeWar has no added database, all data is stored in the existing Towny town/nation files.
 
 ### Installation Steps for Migrating Users
