@@ -66,7 +66,7 @@ Index:
 ### Upgrade Guide
 1. Stop your server
 2. Delete the old version of the SiegeWar plugin jar from your server plugins folder.
-3. Download the newer SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop into your server plugins folder.
+3. Download the newer version of the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop into your server plugins folder.
 4. Start your server
 
 ### Supporting Plugins
