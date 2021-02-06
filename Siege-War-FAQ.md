@@ -1,7 +1,7 @@
 ***
 
 Q. 
-Why should I use the "Keep Inventory On Siege Death" feature?, because I see some other servers have turned it off.
+Why should I use the "Keep Inventory On Siege Death" feature?
 
 A. 
 To understand this feature (*rather than simply copying poor configurations from other servers*), consider that Towny SiegeWar cannot be directly compared to most other computer games, because it combines elements of War, RPG, Economics, and Geopolitics, in a more comprehensive way than most other games. Thus we must examine the feature on its merits in each of those areas:
