@@ -70,10 +70,10 @@ Index:
 4. Start your server.
 
 ### Supporting Plugins
-- [TownyCultures](https://github.com/TownyAdvanced/TownyCultures) - It is recommended to deploy the TownyCultures plugin on your server. This will allow mayors to display their town culture on the Town screen, and will add a new chat channel to allow town residents to communicate with others of the same culture. These features add a natural and interesting new flavour to geopolitics, and are also important to mitigate the otherwise potentially isolating event of a town capture. 
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 
    - If you have the dynmap plugin deployed on your server, SiegeWar will automatically integrate with it, by showing little "fire" icons on the map, at the position of each siege banner. If the user hovers over, or clicks, one of the icons, informative siege information will be displayed.
    - If any players are contesting a siegezone, either in a banner control session, or on the BC list, the usual siege map icon turns into a "crossed swords" icon indicating that a battle is(or might be) taking place.
+- [TownyCultures](https://github.com/TownyAdvanced/TownyCultures) - It is recommended to deploy the TownyCultures plugin on your server. This will allow mayors to display their town culture on the Town screen, and will add a new chat channel to allow town residents to communicate with others of the same culture. These features add a natural and interesting new flavour to geopolitics, and are also important to mitigate the otherwise potentially isolating event of a town capture. 
 - Respawn protection - To prevent players being 'spawn killed' during sieges, add some respawn protection (e.g. temporary damage immunity after respawn).
 - Knockback Nerfing - To prevent extensive trap-warfare, add nerfing of knockback effects, so players cannot be easily knocked into traps.
 - TNT Minecart Nerfing - TNT minecarts can unbalance sieges by allowing defenders to construct them in the town and roll them out onto the siegezone, dropping them onto attackers from a great height. Consider adding a serverwide restriction on creating these carts.
