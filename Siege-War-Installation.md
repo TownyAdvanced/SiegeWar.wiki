@@ -1,6 +1,7 @@
 Index:
 - [Installation Steps for First-Time Users](#installation-steps-for-first-time-users)
 - [Installation Steps for Migrating Users](#installation-steps-for-migrating-users) (Towny-with-SiegeWar-built-in)
+- [Upgrade Guide] (#upgrade-guide)
 - [Supporting Plugins](#supporting-plugins)
 
 ----
@@ -61,6 +62,12 @@ Index:
    - To preserve any existing config settings, then before migrating, make a backup copy of your Towny config.yml file, which you can later use to migrate some of your old siege-related settings over to the config.yml within the new Siegewar plugin folder.
    - To preserve town peacefulness statuses, then before migrating, use a batch-text-editor to edit the townname.txt files in the towny\data\towns\ folder, changing the `peaceful=` setting to `neutral=`.
 3. Now follow the install steps listed in [Installation Steps for First-Time Users](#installation-steps-for-first-time-users).
+
+### Upgrade Guide
+1. Stop your server
+2. Delete the old version of the SiegeWar plugin jar from your server plugins folder.
+3. Download the newer SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop into your server plugins folder.
+4. Start your server
 
 ### Supporting Plugins
 - [TownyCultures](https://github.com/TownyAdvanced/TownyCultures) - It is recommended to deploy the TownyCultures plugin on your server. This will allow mayors to display their town culture on the Town screen, and will add a new chat channel to allow town residents to communicate with others of the same culture. These features add a natural and interesting new flavour to geopolitics, and are also important to mitigate the otherwise potentially isolating event of a town capture. 
