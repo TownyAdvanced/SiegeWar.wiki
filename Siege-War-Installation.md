@@ -64,10 +64,10 @@ Index:
 3. Now follow the install steps listed in [Installation Steps for First-Time Users](#installation-steps-for-first-time-users).
 
 ### Upgrade Guide
-1. Stop your server
+1. Stop your server.
 2. Delete the old version of the SiegeWar plugin jar from your server plugins folder.
 3. Download the newer version of the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop into your server plugins folder.
-4. Start your server
+4. Start your server.
 
 ### Supporting Plugins
 - [TownyCultures](https://github.com/TownyAdvanced/TownyCultures) - It is recommended to deploy the TownyCultures plugin on your server. This will allow mayors to display their town culture on the Town screen, and will add a new chat channel to allow town residents to communicate with others of the same culture. These features add a natural and interesting new flavour to geopolitics, and are also important to mitigate the otherwise potentially isolating event of a town capture. 
