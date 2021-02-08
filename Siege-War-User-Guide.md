@@ -1,15 +1,15 @@
 ## FEATURES 
 * Sieges are between nations - who attack, and towns - who defend.
-* A nation starts a siege when the king (or a general) places a coloured banner (known as the "siege banner") just outside the target town.
+* A nation starts a siege when the king (or a general) places a coloured banner (the **siege banner**) just outside the target town.
   - Each nation can have a maximum of 3 attack sieges at any one time.
   - Peaceful towns, and recently besieged towns, cannot be attacked.
-* Players win sieges by holding the ground within 16 blocks of the siege banner (the "timed point zone"), and/or by killing enemy soldiers within 150 blocks of the siege banner (the "siege zone").
+* Players win sieges by holding the ground within 16 blocks of the siege banner (the **timed point zone**), and/or by killing enemy soldiers within 150 blocks of the siege banner (the **siege zone**).
   - Allied nations can fully contribute to each other's sieges.
   - If a soldier dies in the siege zone, their items are kept but weapon/armour/tool durability is degraded by 10%. 
 <br>**IMPORTANT**: This feature is essential for a good server experience. The benefits are discussed in detail [here](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
-  - Bonus kill points are awarded if the enemy side has banner control.
+  - If the enemy side has banner control, bonus kill points are awarded.
 <br>**IMPORTANT**: This feature is essential for a good server experience. The benefits are discussed in detail [here](https://github.com/TownyAdvanced/SiegeWar/pull/50)
-  - Fighting is organised into 1-hour "battle sessions" for each player. After each session, the player gets a 10 minute enforced break from combat (moderating fatigue).
+  - Fighting is organised into 1-hour battle sessions for each player. After each session, the player gets a 10 minute enforced break from combat (moderating fatigue).
 <br>**IMPORTANT**: This is not a 'fun' feature, and can be unpopular. Its purpose is to help servers look after the mental health of their players.
  * Max siege duration is 3 days (this is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players)
    - Town structures & stored items remain safe during this time (because town perm protections are unaffected.
@@ -22,13 +22,13 @@
 * Peaceful towns can opt out of war (by toggling peaceful, a town receives immunity from siege attacks & taxes. In return, its nation choice is more restricted, and its residents suffer from 'war allergy' if they approach a siege zone).
 
 ## ACTIONS 
-* "Map Sneak" - As a player, to disappear from the dynmap, for military stealth tactics or even just resource gathering, 'Dual Yield' any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows. This is particularly useful if your server does not allow invisibility potions, or just as a cheaper option.
-* Attack town - As a king or general, place a coloured banner in the wilderness close to a town. This action will initiate a new siege on the town. $20/plot will be deposited into a 'war-chest', which will be automatically recovered by the siege winner. While under siege, the town has PVP forced-on, cannot recruit new residents, cannot claim/unclaim land, and only residents can spawn there.
+* **Map Sneak** - As a player, to disappear from the dynmap, for military stealth tactics or even just resource gathering, 'Dual Yield' any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows. This is particularly useful if your server does not allow invisibility potions, or just as a cheaper option.
+* Attack town - As a king or general, place a coloured banner in the wilderness close to a town. This action will initiate a new siege on the town. $20/plot will be deposited into a **War Chest**, which will be automatically recovered by the siege winner. While under siege, the town has PVP forced-on, cannot recruit new residents, cannot claim/unclaim land, and only residents can spawn there.
 * Gain Siege Points: 
-  - Banner Control - As a military-ranked attacked or defender, gain **banner control** for your side by remaining alive and within the **timed point zone** (16 block radius around the siege-banner) for 10 minutes. Multiple players can use the same method to get onto the **banner control list**. 30 Siege Points are awarded automatically every minute for each player on the list (even if those players have left the area). Banner control is lost if the enemy side flips banner control, or once all players on the list have logged off.
-  - Kill Enemy - As an attacker or defender, kill enemy players of military rank within the **siege zone** (150 block radius around the siege-banner). The side without banner control gets a +10% kill point bonus for each enemy player on the banner control list. 
+  - **Banner Control** - As a military-ranked attacked or defender, gain banner control for your side by remaining alive and within the timed point zone (16 block radius around the siege-banner) for 10 minutes. Multiple players can use the same method to get onto the **Banner Control List**. 30 Siege Points are awarded automatically every minute for each player on the list (even if those players have left the area). Banner control is lost if the enemy side flips banner control, or once all players on the list have logged off.
+  - Kill Enemy - As an attacker or defender, kill enemy players of military rank within the siege zone (150 block radius around the siege-banner). The side without banner control gets a +10% kill point bonus for each enemy player on the banner control list. 
     - The base Siege Point gain is 150 per enemy death.
-    - The bonus means that individual battles are not straight-up kill & control contests. The advancing army (i.e. the side without banner control) will be rewarded for "kill all enemy soldiers" tactics, while the holding army (i.e. the side with banner control), will be rewarded for "hold the ground and try not to die" tactics. The larger the BC list, the more chance the holding army will find itself incurring too many casualties, and will be forced to withdraw and regroup.
+    - The bonus means that individual battles are not straight-up kill & control contests. The **Advancing Side** (the side without banner control) will be rewarded for "kill all enemy soldiers" tactics, while the **Holding Side** (the side with banner control), will be rewarded for "hold the ground and try not to die" tactics. The larger the BC list, the more chance the holding side will find itself incurring too many casualties, and will be forced to withdraw and regroup.
 * Win Siege - Be the side with the best score when the siege-victory-timer hits zero. The attacker requires positive points to win. The defender requires negative points to win.
 * Plunder town - As an attacking king or general, after the siege is won, place a chest in the wilderness close to the town. This action will rob the town of $40/plot, transferring it to the plundering nation. 
 * Capture town - As an attacking king or general, after the siege is won, place a coloured banner in the wilderness close to the town. This action will temporarily capture the town, forcibly adding it to the nation for 10 days. The town will be in an 'occupied' state, in which it cannot surrender, and residents cannot affect siege points. It can escape this state later (see the 'revolt' command below).
