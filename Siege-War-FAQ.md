@@ -30,7 +30,7 @@ Q. Should I keep 'Map Sneaking' enabled on my server ?
 A. 
 - This feature is a core part of all modern (and older) successful online battle games.  Think Counterstrike, Call of Duty, or Battlefield -> you cannot constantly see where the enemy is -> that would completely remove the element of *the unknown/unexpected* from the battlefield.   
 - On the other hand, servers may use the dynmap to advertise the number of players online etc, which is important too.
-- But consider that map sneaking is not on all the time. Its only occurs for soldiers on very deliberate stealth maneuvres. Thus, it will not affect people players building or trading in towns for example.
+- But consider that map sneaking is not on all the time. Its usage can be restricted as a server wishes. The default settings already exclude players doing building activities.
 - Servers can decide for themselves whether the enhanced battle experience is worth the small drop in visual population indicators on the dynmap. 
 
 ***
