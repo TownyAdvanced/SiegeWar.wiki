@@ -44,8 +44,8 @@
   - Town - `/t` or `/t here` or `/t [town name]` - Check if the given town is under siege, and view detailed information about the siege (if any).
   - Nation - `/n [nation name]` - View a list of all sieges the given nation is involved in (if any).
 * Assign Military Ranks:
-  - Town - `/t rank add [player name] [rank]` - As a mayor, assign `guard` & `sheriff` ranks. As a sheriff, assign `guard` ranks. Guards, sheriffs, and mayors can gain siege points if the town is sieged. Mayors can also execute a siege surrender.
-  - Nation - `/n rank add [player name] [rank]` - As a king, assign `soldier` & `general` ranks. As a general, assign `soldier` ranks. Soldiers, generals, and kings can gain siege points in nation/ally sieges. Kings and generals can also execute a siege attack/abandon/invade/plunder.
+  - Town - `/t rank add [player name] [rank]` - As a mayor, assign `guard` & `sheriff` ranks. As a sheriff, assign `guard` ranks. Guards, sheriffs, and mayors can gain siege points if the town is sieged. Mayors can also execute siege surrenders.
+  - Nation - `/n rank add [player name] [rank]` - As a king, assign `soldier` & `general` ranks. As a general, assign `soldier` ranks. Soldiers, generals, and kings can gain siege points in nation/ally sieges. Kings and generals can also execute siege attacks/abandons/invasions/plunders.
 * Revolt - `/n leave` - As a mayor, immediately leave your current nation. This action is considered a 'revolt' (regardless of whether you are occupied or not), and requires that your town does not have an active 'revolt cooldown'. This action will send a global message to let the server know you have revolted against the nation!. If you wish to leave quietly, you must convince the king to remove your town using the relevant nation command.
 * Ruin Town - `/t delete` - As a mayor, deny your town to an invader. Your town will enter a ruined state for 3 days, after which full deletion occurs. In this state, all perm protections are disabled.
   - Reclaim Town - `/t reclaim` - As a resident, if your town falls into ruin, then after 24 hrs. have passed, reclaim it and become mayor.
