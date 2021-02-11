@@ -23,7 +23,7 @@ Index:
 >
 > To the town mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
-> To the town sheriff rank add: `siegewar.town.siege.points` and `siegewar.town.siege.points`
+> To the town sheriff rank add: `siegewar.town.siege.points` and `towny.command.town.rank.guard`
 >
 > Create the following town rank:
 > ```
