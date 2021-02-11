@@ -21,26 +21,25 @@ Index:
 
 > To the nomad group add `- siegewar.command.siegewar.hud`
 >
-> To the mayor and town assistant rank add: `- siegewar.town.siege.*`
+> To the town mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
-> Create a guard rank with the `siegewar.town.siege.points`. It is also recommended to add that node to the sheriff rank:
+> To the town sheriff rank add: `siegewar.town.siege.points` and `siegewar.town.siege.points`
+>
+> Create the following town rank:
 > ```
->         sheriff:
->             - towny.command.town.toggle.jail
->             - towny.outlaw.jailer
->             - siegewar.town.siege.points
 >         guard:
 >             - siegewar.town.siege.points
 > ```
 > 
-> To the king and nation assistant rank add: `siegewar.nation.siege.*`
+> To the nation king and nation assistant rank add: `siegewar.nation.siege.*`
 > 
-> Then create the following nation ranks:
+> Create the following nation ranks:
 > ```
->         soldier:
->             - siegewar.nation.siege.points
 >         general:
 >             - siegewar.nation.siege.*
+>             - towny.command.nation.rank.soldier
+>         soldier:
+>             - siegewar.nation.siege.points
 > ```
 >
 > For your server staff add:
