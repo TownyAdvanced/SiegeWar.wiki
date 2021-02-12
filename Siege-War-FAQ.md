@@ -4,7 +4,7 @@ Q.
 Why should I use the "Keep Inventory On Siege Death" feature?
 
 A. 
-First it must be acknowledged that soldiers dropping equipment on death is the "natural" expectation. In Real Life history, this was a common way for soldiers to supplement their income. HOWEVER - in Minecraft, this simply cannot work in the same way, because the equipment drop is critically linked to one of the most unnatural things which could ever happen ---> the instant return from death of the owner of the equipment.
+First it must be acknowledged that soldiers dropping equipment on death is the "natural" expectation. In Real Life history, this was a common way for soldiers to supplement their income. HOWEVER - in Minecraft, this simply cannot work in the same way, because this equipment drop is critically linked to one of the most unnatural things which could ever happen ---> the rise from the dead of the owner of the equipment.
 
 If a Minecraft multiplayer server wishes to be realistic, they can certainly turn on both hardcore mode (where players cannot return to the server when they die), along with equipment dropping on death. Otherwise the feature of keeping inventory on death cannot be dismissed just because it "feels" unrealistic to individual players.
 
@@ -18,7 +18,9 @@ A sensible server staff should consider the feature on its merits, using multipl
     - Multiplayer online games change this dynamic significantly, because players from defeated towns/nations do not get literally killed, but are left alive on the server, sore from their loss and often hoping for a comeback/revenge. 
     - The default SiegeWar configuration, by allowing soldiers to to keep inventory on death (with degradation), gives these players a chance at an effective comeback. 
     - The alterative SiegeWar configuration of transferring key military equipment to the enemy (on each death), would do the opposite. Small and medium-sized nations in particular would be very vulnerable. After one poorly fought battle where all stored godsets were transferred to a more powerful enemy, they might have little chance of comeback, leading the players to possibly leave the server, or worse - stew in defeat until the next reset, and get toxic.
-  - Individual Reward: SiegeWar does not give an immediate material reward for killing an enemy player. However the reward for victory comes if an army is victorious in a siege, then the plunder or captured war chest is made available in the nation/town bank. **Soldiers who want an material reward for victory should ask their king/mayor to pay them** (a natural and reasonable concept!). With Siegewar 0.2.0, individual soldiers will automatically get a share of plunder and may get a regular salary too.
+  - Individual Reward: SiegeWar does not give an immediate material reward for killing an enemy player. 
+    - However the reward for victory comes if an army is victorious in a siege, then the plunder or captured war chest is made available in the nation/town bank. **Soldiers who want an material reward for victory should ask their king/mayor to pay them** (a natural and reasonable concept!).
+    - With Siegewar 0.2.0, individual soldiers will automatically get a share of plunder and may get a regular salary too.
    
 ***
 
