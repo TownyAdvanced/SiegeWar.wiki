@@ -21,6 +21,9 @@
   - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
 * Peaceful Towns can opt out of war 
   - By toggling peaceful, a town receives immunity from siege attacks & taxes. In return, its nation choice is more restricted, and its residents suffer from 'war allergy' if they approach a siege zone.
+* Individual soldiers have two sources of income
+  - For each plunder, the soldier will receive a share based on their military rank.
+  - If the nation decides to make a military salary payment, the soldier will receive a share based on their military rank.
 
 ## ACTIONS 
 * **Map Sneak** - As a player, to disappear from the dynmap, for military stealth tactics or even just resource gathering, 'Dual Yield' any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows. This is particularly useful if your server does not allow invisibility potions, or just as a cheaper option.
@@ -32,6 +35,8 @@
     - The bonus means that individual battles are not straight-up kill & control contests. The **Advancing Side** (the side without banner control) will be rewarded for "kill all enemy soldiers" tactics, while the **Holding Side** (the side with banner control), will be rewarded for "hold the ground and try not to die" tactics. The larger the BC list, the more chance the holding side will find itself incurring too many casualties, and will be forced to withdraw and regroup.
 * Win Siege - Be the side with the best score when the siege-victory-timer hits zero. The attacker requires positive points to win. The defender requires negative points to win.
 * Plunder town - As an attacking king or general, after the siege is won, place a chest in the wilderness close to the town. This action will rob the town of $40/plot, transferring it to the plundering nation. 
+  - The plunder is divided between the nation bank and the soldiers of the nation, at a ratio of 3:1
+  - The amount each individual soldier receives, depends on their military rank
 * Capture town - As an attacking king or general, after the siege is won, place a coloured banner in the wilderness close to the town. This action will temporarily capture the town, forcibly adding it to the nation for 10 days. The town will be in an 'occupied' state, in which it cannot surrender, and residents cannot affect siege points. It can escape this state later (see the 'revolt' command below).
 * Abandon attack - As an attacking king or general, place an all-white banner in the wilderness close to the town.
 * Surrender town - As the defending mayor, place an all-white banner anywhere in the town.
@@ -46,10 +51,13 @@
 * Assign Military Ranks:
   - Town - `/t rank add [player name] [rank]` - As a mayor, assign `guard` & `sheriff` ranks. As a sheriff, assign `guard` ranks. Guards, sheriffs, and mayors can gain siege points if the town is sieged. Mayors can also execute siege surrenders.
   - Nation - `/n rank add [player name] [rank]` - As a king, assign `soldier` & `general` ranks. As a general, assign `soldier` ranks. Soldiers, generals, and kings can gain siege points in nation/ally sieges. Kings and generals can also execute siege attacks/abandons/invasions/plunders.
+* Pay Soldiers - `/sw nation paysoldiers <amount>` - As a king, make a military salary payment to your soldiers. Each soldier receives a share of the money, based on their military rank.
+* Collect Military Income - `/sw collect' - As a soldier, collect any income due to you from:
+  - Plunder
+  - Military Salary
 * Revolt - `/n leave` - As a mayor, immediately leave your current nation. This action is considered a 'revolt' (regardless of whether you are occupied or not), and requires that your town does not have an active 'revolt cooldown'. This action will send a global message to let the server know you have revolted against the nation!. If you wish to leave quietly, you must convince the king to remove your town using the relevant nation command.
 * Ruin Town - `/t delete` - As a mayor, deny your town to an invader. Your town will enter a ruined state for 3 days, after which full deletion occurs. In this state, all perm protections are disabled.
   - Reclaim Town - `/t reclaim` - As a resident, if your town falls into ruin, then after 24 hrs. have passed, reclaim it and become mayor.
-* Claim Nation Refund - `/sw nation refund` (if using SiegeWar.jar) or `/n refund` (if using Towny-with-SiegeWar.jar) - As a king, if your nation gets deleted for any reason, including capture of your last town, you will be refunded(80%) of the initial setup cost. This command claims that refund.
 * Toggle Town Peacefulness - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. The status will be confirmed in 5 days (or 2 if the town is new). 
   - Advantages:
     - The town is immune to sieges, taxes, & nationality-spawn-restrictions.
@@ -61,6 +69,7 @@
       - If there are no guardian towns nearby - Town has free choice of nation.
       - If there are guardian town(s) nearby, and 1 or more are NOT under siege - Town must choose the nation of one of those towns.
       - If there are guardian town(s) nearby, and all are under siege - Town must be nationless.
+* Collect Nation Refund - `/sw collect` (if using SiegeWar.jar) or `/n refund` (if using Towny-with-SiegeWar.jar) - As a king, if your nation gets deleted for any reason, including capture of your last town, you will be refunded(80%) of the initial setup cost. This command collects that refund.
 
 (Admin)
 * Reload the SiegeWar config & language files - `/swa reload`.
