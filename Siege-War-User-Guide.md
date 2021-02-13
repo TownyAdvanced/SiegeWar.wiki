@@ -21,7 +21,7 @@
   - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
 * Peaceful Towns can opt out of war 
   - By toggling peaceful, a town receives immunity from siege attacks & taxes. In return, its nation choice is more restricted, and its residents suffer from 'war allergy' if they approach a siege zone.
-* Individual soldiers have two sources of income
+* Individual soldiers have two extra sources of income
   - For each plunder, the soldier will receive a share based on their military rank.
   - If the nation decides to make a military salary payment, the soldier will receive a share based on their military rank.
 
