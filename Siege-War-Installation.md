@@ -88,12 +88,6 @@ Index:
    - To preserve town peacefulness statuses, then before migrating, use a batch-text-editor to edit the townname.txt files in the towny\data\towns\ folder, changing the `peaceful=` setting to `neutral=`.
 3. Now follow the install steps listed in [Installation Steps for First-Time Users](#installation-steps-for-first-time-users).
 
-### Upgrade Guide
-1. Stop your server.
-2. Delete the old version of the SiegeWar plugin jar from your server plugins folder.
-3. Download the newer version of the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop into your server plugins folder.
-4. Start your server.
-
 ### Supporting Plugins
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 
    - If you have the dynmap plugin deployed on your server, SiegeWar will automatically integrate with it, by showing little "fire" icons on the map, at the position of each siege banner. If the user hovers over, or clicks, one of the icons, informative siege information will be displayed.
