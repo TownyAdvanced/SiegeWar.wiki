@@ -35,11 +35,37 @@ Index:
 > 
 > Create the following nation ranks:
 > ```
->         general:
->             - siegewar.nation.siege.*
->             - towny.command.nation.rank.soldier
->         soldier:
->             - siegewar.nation.siege.points
+>     - private
+>        - towny.nation.siege.points
+>        - towny.nation.siege.pay.grade.100
+>     - sergeant
+>        - towny.nation.siege.points
+>        - towny.nation.siege.pay.grade.150
+>     - lieutenant
+>        - towny.nation.siege.points
+>        - towny.nation.siege.pay.grade.200
+>     - captain
+>        - towny.nation.siege.points
+>        - towny.nation.siege.pay.grade.250
+>     - major
+>        - towny.nation.siege.points
+>        - towny.nation.siege.pay.grade.300
+>     - colonel
+>        - towny.nation.siege.points
+>        - towny.nation.siege.pay.grade.400
+>     - brigadier
+>        - towny.nation.siege.points
+>        - towny.nation.siege.pay.grade.500
+>     - general
+>        - towny.nation.siege.*
+>        - towny.nation.siege.pay.grade.600
+>        - towny.command.nation.rank.private
+>        - towny.command.nation.rank.sergeant
+>        - towny.command.nation.rank.lieutenant
+>        - towny.command.nation.rank.captain
+>        - towny.command.nation.rank.major
+>        - towny.command.nation.rank.colonel
+>        - towny.command.nation.rank.brigadier
 > ```
 >
 > For your server staff add:
