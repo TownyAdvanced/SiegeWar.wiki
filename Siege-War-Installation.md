@@ -23,7 +23,7 @@ Index:
 >
 > To the town mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
-> To the town sheriff rank add: `siegewar.town.siege.points` and `towny.command.town.rank.guard`
+> To the town sheriff rank add: `- siegewar.town.siege.points` and `- towny.command.town.rank.guard`
 >
 > Create the following town rank:
 > ```
@@ -31,7 +31,7 @@ Index:
 >             - siegewar.town.siege.points
 > ```
 > 
-> To the nation king and nation assistant rank add: `siegewar.nation.siege.*`
+> To the nation king and nation assistant rank add: `- siegewar.nation.siege.*`
 > 
 > Create the following nation ranks:
 > ```
@@ -64,11 +64,8 @@ Index:
 >        - towny.command.nation.rank.colonel
 > ```
 >
-> For your server staff add:
-> ```
-> siegewar.immune.to.war.nausea 
-> siegewar.immune.to.battle.fatigue 
-> ```
+> For your server staff add: `- siegewar.immune.to.war.nausea` and `- siegewar.immune.to.battle.fatigue` 
+> 
 8. Run `/ta reload townyperms` to reload the townyperms.
 9. If you changed the "worlds" list in the SiegeWar config file, run `swa reload`.
 10. That's it. F.Y.I. SiegeWar has no added database, all data is stored in the existing Towny town/nation files.
