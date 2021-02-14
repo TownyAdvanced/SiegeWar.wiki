@@ -16,7 +16,7 @@
    - At the end of the max siege duration, the side with the best points is declared the winner.
    - Sieges can also be ended early, if the attacker abandons, or the defender surrenders. 
 * Towns can be captured after being defeated in a siege (adding the town to the victorious nation, with no change of mayor).
-  - An occupied town can revolt after 10 days, freeing themselves from the occupying nation.
+  - An occupied town can revolt after 10 days, freeing itself from the occupying nation.
 * Towns can be plundered after being defeated in a siege (transferring money from the town to the victorious nation).
   - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
 * Individual soldiers have two extra sources of income
