@@ -11,7 +11,7 @@
 <br>**IMPORTANT**: This feature is essential for a good server experience. The benefits are discussed in detail [here](https://github.com/TownyAdvanced/SiegeWar/pull/50)
   - Fighting is organised into 1-hour battle sessions for each player. After each session, the player gets a 10 minute enforced break from combat (moderating fatigue).
 <br>**IMPORTANT**: This is not a 'fun' feature, and can be unpopular. Its purpose is to help servers look after the mental health of their players.
- * Max siege duration is 3 days (this is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players)
+ * Max siege duration is 3 days (this is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players).
    - Town structures & stored items remain safe during this time (because town perm protections are unaffected.
    - At the end of the max siege duration, the side with the best points is declared the winner.
    - Sieges can also be ended early, if the attacker abandons, or the defender surrenders. 
@@ -19,10 +19,10 @@
   - An occupied town can revolt after 10 days, freeing itself from the occupying nation.
 * Towns can be plundered after being defeated in a siege (transferring money from the town to the victorious nation).
   - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
-* Individual soldiers have two extra sources of income
+* Individual soldiers have two extra sources of income.
   - For each plunder, the soldier will receive a share based on their military rank.
   - If the nation decides to make a military salary payment, the soldier will receive a share based on their military rank.
-* Peaceful Towns can opt out of war 
+* Peaceful Towns can opt out of war. 
   - By toggling peaceful, a town receives immunity from siege attacks & taxes. In return, its nation choice is more restricted, and its residents suffer from 'war allergy' if they approach a siege zone.
 
 ## ACTIONS 
