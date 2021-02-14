@@ -58,6 +58,7 @@
 * Revolt - `/n leave` - As a mayor, immediately leave your current nation. This action is considered a 'revolt' (regardless of whether you are occupied or not), and requires that your town does not have an active 'revolt cooldown'. This action will send a global message to let the server know you have revolted against the nation!. If you wish to leave quietly, you must convince the king to remove your town using the relevant nation command.
 * Ruin Town - `/t delete` - As a mayor, deny your town to an invader. Your town will enter a ruined state for 3 days, after which full deletion occurs. In this state, all perm protections are disabled.
   - Reclaim Town - `/t reclaim` - As a resident, if your town falls into ruin, then after 24 hrs. have passed, reclaim it and become mayor.
+* Collect Nation Refund - `/sw collect` (if using SiegeWar.jar) or `/n refund` (if using Towny-with-SiegeWar.jar) - As a king, if your nation gets deleted for any reason, including capture of your last town, you will be refunded(80%) of the initial setup cost. This command collects that refund.
 * Toggle Town Peacefulness - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. The status will be confirmed in 5 days (or 2 if the town is new). 
   - Advantages:
     - The town is immune to sieges, taxes, & nationality-spawn-restrictions.
@@ -65,11 +66,10 @@
   - Disadvantages
     - Residents cannot receive nation-military ranks. 
     - Residents are afflicted by 'war allergy' if they enter a siege zone. 
-    - Nation choice is more restricted, and depends on nearby 'Guardian Towns'. A town qualifies as a Guardian Town if it is non-peaceful, a member of an open nation, within 75 townblocks of the peaceful town, and has 30 plots or more. Nation choice works as follows for the peaceful town:
+    - Nation choice is more restricted, and depends on nearby 'Guardian Towns'. A town qualifies as a Guardian Town if it is a nation member, non-peaceful, open, within 75 townblocks of the peaceful town, and has 30 plots or more. Nation choice works as follows for the peaceful town:
       - If there are no guardian towns nearby - Town has free choice of nation.
       - If there are guardian town(s) nearby, and 1 or more are NOT under siege - Town must choose the nation of one of those towns.
       - If there are guardian town(s) nearby, and all are under siege - Town must be nationless.
-* Collect Nation Refund - `/sw collect` (if using SiegeWar.jar) or `/n refund` (if using Towny-with-SiegeWar.jar) - As a king, if your nation gets deleted for any reason, including capture of your last town, you will be refunded(80%) of the initial setup cost. This command collects that refund.
 
 (Admin)
 * Reload the SiegeWar config & language files - `/swa reload`.
