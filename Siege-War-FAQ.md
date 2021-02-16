@@ -17,7 +17,7 @@ A.
      - It gives each player 0 extra lives per God-Set they own,
      - With the addition of gifting 1 extra life to each player who makes a successful kill (via god-set-steal).
      - This can allow nations superior in PVP to "snowball" and dominate the server,
-     - Which can set the bar of success to be too high for build/economy/diplomacy/culture-focused or up-and-coming nations.
+     - Which can set the bar of success to be too high for build/economy/culture-focused or up-and-coming nations.
 ***
 
 Q. Why does SiegeWar need to give bonus kill-points to the advancing-army (i.e. the army without Banner Control), while other war systems do "Capture The Flag" modes with simpler point-mechanics ?
