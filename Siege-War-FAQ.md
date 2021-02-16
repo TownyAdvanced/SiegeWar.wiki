@@ -18,6 +18,12 @@ A.
      - With the addition of gifting 1 extra life to each player who makes a successful kill (via god-set-steal).
      - This can allow nations superior in PVP to "snowball" and dominate the server,
      - Which can set the bar of success to be too high for build/economy/culture-focused or up-and-coming nations.
+
+It is worth noting that almost no modern mmorpg games have their players lose inventory on death 
+  - Many years ago (5-10), the majority of these games made the switch from losing inv on death, to keeping it.
+  - The reason they ditched the older pattern is very simple, it didn't appeal to as many players, especially casual & low-skill ones.
+  - Thus by changing to the modern pattern, they successfully brought in more players and more $$$.
+
 ***
 
 Q. Why does SiegeWar need to give bonus kill-points to the advancing-army (i.e. the army without Banner Control), while other war systems do "Capture The Flag" modes with simpler point-mechanics ?
