@@ -1,7 +1,7 @@
 ***
 
 Q. 
-Why should I use the "Keep Inventory + Degrade On Siege Death" feature?
+Why should I use the "Keep Inventory with Degrade on Siege Death" feature?
 
 A. 
    The trick here is to calculate the "extra lives" which the feature gives to soldiers:
