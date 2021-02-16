@@ -4,7 +4,7 @@
 * [Siege War FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ)
 
 **INTRODUCTION**
-
+--------------
 - Siege War is a minimally destructive, war-on-demand system, focusing on geo-politics.
 - Siege War facilitates attacks on towns (whether in-nation or neutral) by nations. These attacks are known as 'sieges', and are started on demand by player kings/generals.
 - Siege War is (by default) completely non-destructive to towns:
