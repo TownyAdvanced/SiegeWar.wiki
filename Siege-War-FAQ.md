@@ -1,27 +1,23 @@
 ***
 
 Q. 
-Why should I use the "Keep Inventory On Siege Death" feature?
+Why should I use the "Keep Inventory + Degrade On Siege Death" feature?
 
 A. 
-First it must be acknowledged that soldiers dropping equipment on death is the "natural" expectation. In Real Life history, this was a common way for soldiers to supplement their income. HOWEVER - in Minecraft, this simply cannot work in the same way, because this equipment drop is critically linked to one of the most unnatural things which could ever happen ---> the rise from the dead of the owner of the equipment.
-
-If a Minecraft multiplayer server wishes to be realistic, they can certainly turn on both hardcore mode (where players cannot return to the server when they die), along with equipment dropping on death. Otherwise the feature of keeping inventory on death cannot be dismissed just because it "feels" unrealistic to individual players.
-
-A sensible server staff should consider the feature on its merits, using multiple categories:
-  - Combat: Nearly all modern battle games allow the player to restart after death with a standard and usable kit **(EXAMPLES - Counterstrike, Call of Duty, Battlefield)**. The reason is simple - it is more fun for everyone if killed players get back into the battle within a few minutes, rather than have them grind for equipment for some extended duration before returning.
-  - RPG: Nearly all modern RPG games ensure players keep inventory on death. **(EXAMPLES - WOW, LOTRO, Everquest)**. The reason is simple - it is more fun for the average/non-hardcore gamer to get back into the interesting parts of the game within a few minutes, rather than going on a lengthy 'corpse quest', while worrying if some random passerby will steal their items.
-  - Economics: To understand the effects in this area, we must look to Real Life. In RL, a close analogy of the 'drop items on battle death' ideology is **Unrestrained Capitalism**, where strong companies defeat weaker ones and take all their stuff (money, property, equipment, employees). The effects of this ideology are undeniable - a small handful of billionaires and mega-corporations have grown to control most of the wealth in our RL world, while a huge portion of the population lives in poverty. 
-    - Similarly, in the 'Minecraft Factions' game-mode, military equipment moves in a corresponding pattern, causing a handful (usually just 1 or 2) of Factions come to complete dominance, after which one must be declared the 'Winner', and the server must do a complete reset to restore balance and give smaller factions a chance again.
-    - Similarly, if keep-env-on-siege-death is switched off on in the 'Minecraft Towny + SiegeWar' game-mode, the same unsustainable pattern can be expected ->  a handful of nations will come to complete dominance, with a server reset being the only way to restore balance and give smaller nations a chance again.
-  - Geopolitics: To understand the effects in this area, we also look to Real Life. In RL, towns and nations can get defeated, and all their stuff stolen. 
-    - Multiplayer online games change this dynamic significantly, because players from defeated towns/nations do not get literally killed, but are left alive on the server, sore from their loss and often hoping for a comeback/revenge. 
-    - The default SiegeWar configuration, by allowing soldiers to to keep inventory on death (with degradation), gives these players a chance at an effective comeback. 
-    - The alterative SiegeWar configuration of transferring key military equipment to the enemy (on each death), would do the opposite. Small and medium-sized nations in particular would be very vulnerable. After one poorly fought battle where all stored godsets were transferred to a more powerful enemy, they might have little chance of comeback, leading the players to possibly leave the server, or worse - stew in defeat until the next reset, and get toxic.
-  - Individual Reward: SiegeWar does not give an immediate material reward for killing an enemy player. 
-    - However the reward for victory comes if an army is victorious in a siege, then the plunder or captured war chest is made available in the nation/town bank. **Soldiers who want an material reward for victory should ask their king/mayor to pay them** (a natural and reasonable concept!).
-    - With Siegewar 0.2.0, individual soldiers will automatically get a share of plunder and may get a regular salary too.
-   
+   The trick here is to calculate the "extra lives" which the feature gives to soldiers:
+   - 10% is probably too low.
+     - It gives each player about 9 extra lives per God-Set.
+     - In other words, a player can die 9 times before losing their set and having to find another one or exit a battle.
+     - This number can make battles drag on a bit long.
+   - 20% is the default recommendation.
+     - It gives each player about 4 extra lives lives per God-Set.
+   - 100% is probably too high.
+     - It gives each player 0 extra lives per God-Set.
+   - Disabling the feature completely produces an effect beyond even 100%, thus why it is not recommended.
+     - It gives each player 0 extra lives per God-Set they own,
+     - With the addition of gifting 1 extra life to each player who makes a successful kill (via god-set-steal).
+     - This can allow nations superior in PVP to "snowball" and dominate the server,
+     - Which can set the bar of success to be too high for more build/culture-focused or up-and-coming nations.
 ***
 
 Q. Why does SiegeWar need to give bonus kill-points to the advancing-army (i.e. the army without Banner Control), while other war systems do "Capture The Flag" modes with simpler point-mechanics ?
