@@ -62,7 +62,8 @@ Index:
 >            - towny.command.nation.rank.lieutenant
 >            - towny.command.nation.rank.captain
 >            - towny.command.nation.rank.major
->            - towny.command.nation.rank.colonel> ```
+>            - towny.command.nation.rank.colonel 
+>```
 >
 > For your server staff add: `- siegewar.immune.to.war.nausea` and `- siegewar.immune.to.battle.fatigue` 
 > 
