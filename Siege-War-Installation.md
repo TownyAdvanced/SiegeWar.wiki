@@ -36,34 +36,33 @@ Index:
 > 
 > Create the following nation ranks:
 > ```
->     - private
->        - siegewar.nation.siege.points
->        - siegewar.nation.siege.pay.grade.100
->     - sergeant
->        - siegewar.nation.siege.points
->        - siegewar.nation.siege.pay.grade.150
->     - lieutenant
->        - siegewar.nation.siege.points
->        - siegewar.nation.siege.pay.grade.200
->     - captain
->        - siegewar.nation.siege.points
->        - siegewar.nation.siege.pay.grade.250
->     - major
->        - siegewar.nation.siege.points
->        - siegewar.nation.siege.pay.grade.300
->     - colonel
->        - siegewar.nation.siege.points
->        - siegewar.nation.siege.pay.grade.400
->     - general
->        - siegewar.nation.siege.*
->        - siegewar.nation.siege.pay.grade.500
->        - towny.command.nation.rank.private
->        - towny.command.nation.rank.sergeant
->        - towny.command.nation.rank.lieutenant
->        - towny.command.nation.rank.captain
->        - towny.command.nation.rank.major
->        - towny.command.nation.rank.colonel
-> ```
+>        private:
+>            - siegewar.nation.siege.points
+>            - towny.nation.siege.pay.grade.100
+>        sergeant:
+>            - siegewar.nation.siege.points
+>            - towny.nation.siege.pay.grade.150
+>        lieutenant:
+>            - siegewar.nation.siege.points
+>            - towny.nation.siege.pay.grade.200
+>        captain:
+>            - siegewar.nation.siege.points
+>            - towny.nation.siege.pay.grade.250
+>        major:
+>            - siegewar.nation.siege.points
+>            - towny.nation.siege.pay.grade.300
+>        colonel:
+>            - siegewar.nation.siege.points
+>            - towny.nation.siege.pay.grade.400
+>        general:
+>            - siegewar.nation.siege.*
+>            - towny.nation.siege.pay.grade.500
+>            - towny.command.nation.rank.private
+>            - towny.command.nation.rank.sergeant
+>            - towny.command.nation.rank.lieutenant
+>            - towny.command.nation.rank.captain
+>            - towny.command.nation.rank.major
+>            - towny.command.nation.rank.colonel> ```
 >
 > For your server staff add: `- siegewar.immune.to.war.nausea` and `- siegewar.immune.to.battle.fatigue` 
 > 
