@@ -10,7 +10,9 @@
 - Siege War is (by default) completely non-destructive to towns:
   - If a town is captured after being defeated in a siege, it will be captured in its entirety, leaving the mayor in place, with no changes to plot perms. The victorious nation is cast as an 'occupying power'. 
   - If a town is plundered after being defeated in a siege, it will lose some money, but even if it runs out of money it will not be destroyed, but rather set to a 'bankrupt' state, where the town cannot recruit, claim, or build until the debt is repaid.
-  - Optionally, SiegeWar can be configured to be more destructive by disabling the bankruptcy feature, thus causing bankrupted towns to fall into a ruined state where town structures can be destroyed and items stolen from chests.
+  - Optionally, SiegeWar can be configured to be more destructive by:
+    - Disabling the bankruptcy feature, thus causing bankrupted towns to fall into a ruined state where town structures can be destroyed and items stolen from chests.
+    - Enabling the integration with the Cannons plugin, which allows the triggering of "Cannon Sessions", allowing brief (default 3 minute) exchanges of high calibre and explosive gun fire between siege opponents.
 - Siege War also provides a 'Peacefulness' mechanic for towns which want to live in peace. This feature allows a town to become immune to sieges and taxes, in return for giving up some control over its national destiny, and causing its residents to experience 'war allergy' if they approach a siege zone.
 - Siege War facilitates on-demand attacks, but also gives defending players enough time to respond effectively (particularly 'casual' and 'cross-timezone' players). Thus, unless the defender surrenders or the attacker abandons, sieges last a moderate duration (typically 3 days).
 
