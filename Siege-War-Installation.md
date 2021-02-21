@@ -32,7 +32,7 @@ Index:
 >             - siegewar.town.siege.points
 > ```
 > 
-> To the nation king and nation assistant rank add: `- siegewar.nation.siege.*`
+> To the nation king and nation assistant rank add: `- siegewar.nation.siege.*` and `siegewar.command.siegewar.nation.*`
 > 
 > Create the following nation ranks:
 > ```
