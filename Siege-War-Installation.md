@@ -92,7 +92,7 @@ Index:
     - While a town is under siege: 
       - Town cannons cannot be fired unless there is a 'Cannon Session' in effect.
       - A Cannon Session starts/refreshes when a town resident with the `siegewar.town.siege.startcannonsession` fires a town cannon.
-      - The mayor has the permission automatically. Typically a server might give it to the sheriff also (plus guards if a more explosive but riskier setup is desired).
+      - The mayor has the permission automatically. Typically a server might give it to the sheriff also (plus guards if the server wants to live more dangerously).
       - While a Cannon Session is in effect, town cannons can be fired, and any Towny explosion protections are ignored.
       - The cannon session last 3 minutes by default.
   - This integration is disabled by default, but can be enabled by SiegeWar admins using the SiegeWar config.yml.
