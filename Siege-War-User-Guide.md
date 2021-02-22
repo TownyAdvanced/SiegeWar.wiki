@@ -50,7 +50,7 @@
   - Nation - `/n [nation name]` - View a list of all sieges the given nation is involved in (if any).
 * Assign Military Ranks:
   - Town - `/t rank add [player name] [rank]` - As a mayor, assign `guard` & `sheriff` ranks. As a sheriff, assign `guard` ranks. Guards, sheriffs, and mayors can gain siege points if the town is sieged. Mayors can also execute siege surrenders.
-  - Nation - `/n rank add [player name] [rank]` - As a king, assign any nation military rank e.g. `private`, `sergeant`, `lieutenant`, `captain`, `major`, `colonel`, and `general`. As a general, assign any of these except `general`. The king, or any soldier, can gain siege points in nation/ally sieges. Kings and generals can also execute siege attacks/abandons/invasions/plunders.
+  - Nation - `/n rank add [player name] [rank]` - As a king, assign any nation military rank e.g. `private`, `sergeant`, `lieutenant`, `captain`, `major`, `colonel`, or `general`. As a general, assign any of these except `general`. The king, or any soldier, can gain siege points in nation/ally sieges. Kings and generals can also execute siege attacks/abandons/invasions/plunders.
 * Pay Soldiers - `/sw nation paysoldiers <amount>` - As a king, make a military salary payment to your soldiers. Each soldier receives a share of the money, based on their military rank.
 * Collect Military Income - `/sw collect` - As a soldier, collect any income due to you from:
   - Plunder
