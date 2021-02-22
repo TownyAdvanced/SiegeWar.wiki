@@ -5,7 +5,7 @@
   - New towns, recently besieged towns, and **Peaceful Towns** cannot be attacked.
 * Players win sieges by holding the ground within 16 blocks of the siege banner (the **timed point zone**), and/or by killing enemy soldiers within 150 blocks of the siege banner (the **siege zone**).
   - Allied nations can fully contribute to each other's sieges.
-  - If a soldier dies in the siege zone, their items are kept but weapon/armour/tool durability is degraded by 10%. 
+  - If a soldier dies in the siege zone, their items are kept but weapon/armour/tool durability is degraded by 20%. 
 <br>**IMPORTANT**: This feature is essential for a good server experience. The benefits are discussed in detail [here](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
   - If the enemy side has banner control, bonus kill points are awarded.
 <br>**IMPORTANT**: This feature is essential for a good server experience. The benefits are discussed in detail [here](https://github.com/TownyAdvanced/SiegeWar/pull/50)
