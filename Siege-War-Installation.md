@@ -1,7 +1,7 @@
 Index:
 - [Installation Steps for First-Time Users](#installation-steps-for-first-time-users)
 - [Installation Steps for Migrating Users](#installation-steps-for-migrating-users) (going from Towny-with-SiegeWar-built-in to Plugin)
-- [Supporting Plugins](#supporting-plugins)
+- [Support Plugins](#supporting-plugins)
 
 ----
 ### Installation Steps for First-Time Users
