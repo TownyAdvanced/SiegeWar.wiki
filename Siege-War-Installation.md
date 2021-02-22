@@ -96,7 +96,7 @@ Index:
       - While a Cannon Session is in effect, town cannons can be fired, and any Towny explosion protections are ignored.
       - The cannon session last 3 minutes by default.
   - This integration is disabled by default, but can be enabled by SiegeWar admins using the SiegeWar config.yml.
-  - **WARNING**: The latest official Cannons jar (from Oct 2020) should not generally be used with Towny, due to an issue with explosions & block protections. However the problem is now been fixed in the master Cannons code, and we are awaiting a Cannons plugin release. In the meantime Towny admins wishing to use Cannons should view [This Cannons PR](https://github.com/DerPavlov/Cannons/pull/37), which describes the changes required for admins to get Cannons working with Towny.
+  - **WARNING**: The latest official Cannons jar (from Oct 2020) should not generally be used with Towny, due to an issue with explosions & block protections. However the problem is fixed in the master Cannons code, and we are awaiting a Cannons plugin release. In the meantime Towny admins wishing to use Cannons should view [This Cannons PR](https://github.com/DerPavlov/Cannons/pull/37), which describes the changes required for admins to get Cannons working with Towny.
 - [TownyCultures](https://github.com/TownyAdvanced/TownyCultures) 
   - It is recommended to deploy the TownyCultures plugin on your server. 
   - This plugin will allow mayors to display their town culture on the Town screen, and will add a new chat channel to allow town residents to communicate with others of the same culture. 
