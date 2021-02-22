@@ -1,7 +1,7 @@
 Index:
 - [Installation Steps for First-Time Users](#installation-steps-for-first-time-users)
 - [Installation Steps for Migrating Users](#installation-steps-for-migrating-users) (going from Towny-with-SiegeWar-built-in to Plugin)
-- [Support Plugins](#supporting-plugins)
+- [3rd Party Plugin Integrations](#3rd-party-plugin-integrations)
 
 ----
 ### Installation Steps for First-Time Users
@@ -81,7 +81,7 @@ Index:
    - To preserve town peacefulness statuses, then before migrating, use a batch-text-editor to edit the townname.txt files in the towny\data\towns\ folder, changing the `peaceful=` setting to `neutral=`.
 3. Now follow the install steps listed in [Installation Steps for First-Time Users](#installation-steps-for-first-time-users).
 
-### Supporting Plugins
+### 3rd Party Plugin Integrations
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 
    - If you have the Dynmap plugin deployed on your server, SiegeWar will automatically integrate with it, by showing little "fire" icons on the map, at the position of each siege banner. If the user hovers over, or clicks, one of the icons, informative siege information will be displayed.
    - If any players are contesting a siegezone, either in a banner control session, or on the BC list, the usual siege map icon turns into a "crossed swords" icon indicating that a battle is(or might be) taking place.
