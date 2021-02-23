@@ -8,7 +8,7 @@ Considering different perspectives is key:
 
 - Perspective: Good PVP'er 
   - Dedicated to Minecraft, experienced at combat, and can click REALLY FAST. In war, the "front line infantry".
-  - Positive average siege K/D ratio e.g.  1:1,   5:4.   20:9.
+  - Positive average K/D ratio e.g.  1:1,   5:4.   20:9.
   - A death is something to inflict on others, and to be enjoyed.
   - Keep Inventory off:
     - Very appealing
@@ -19,7 +19,7 @@ Considering different perspectives is key:
 
 - Perspective: Poor PVP'er
   - Casual player, inexperienced at combat, and/or cannot click very fast. In war, the "support troops". Key battle contributions are in important support activities such as battle planning, logistics, scouting, and building fortifications.
-  - Negative average siege K/D ratio e.g.  8:11,   4:9.   1:3
+  - Negative average K/D ratio e.g.  8:11,   4:9.   1:3
   - A death is something which gets inflicted on them, and to be avoided.
   - Keep Inventory off:
     - A terrible idea.
@@ -41,6 +41,7 @@ Considering different perspectives is key:
     - With every lost war, even more God Sets are transferred to geopolitical opponents. 
     - In war, these nations face long and tedious equipment-replacement grinds.
     - In battle, these nations have no motivation to try any risky tactics, rather they are motivated to try to win on timed points when the enemy is not online.
+    - In practice these nations will probably just end up (as one player put it) "vibing until a reset".
   - Keep Inventory on:
      - Exactly what the nation needs for them to contribute to fun PVP siege experiences for the whole server
 
