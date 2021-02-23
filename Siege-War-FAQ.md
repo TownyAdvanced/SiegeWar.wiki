@@ -3,21 +3,54 @@
 Q. 
 Why should I use the "Keep Inventory with Degrade on Siege Death" feature?
 
-A. 
-   The trick here is to calculate the "extra lives" which the feature gives to soldiers:
-   - 10% is probably too low.
-     - It gives each player about 9 extra lives per God-Set.
-     - In other words, a player can die 9 times before losing their set and having to find another one or exit a battle.
-     - This number can make battles drag on a bit long.
-   - 20% is the default recommendation.
-     - It gives each player about 4 extra lives lives per God-Set.
-   - 100% is probably too high.
-     - It gives each player 0 extra lives per God-Set.
-   - Disabling the feature completely produces an effect beyond even 100%, thus why it is not recommended.
-     - It gives each player 0 extra lives per God-Set they own,
-     - With the addition of gifting 1 extra life to each player who makes a successful kill (via god-set-steal).
-     - This can allow nations superior in PVP to "snowball" and dominate the server,
-     - Which can set the bar of success to be too high for build/economy/culture-focused or up-and-coming nations.
+A.
+Considering different perspectives is key: 
+
+- Perspective: Good PVP'er 
+  - Dedicated to Minecraft, experienced at combat, and can click REALLY FAST. In war, the "front line infantry".
+  - Positive average siege K/D ratio e.g.  1:1,   5:4.   20:9.
+  - A death is something to inflict on others, and to be enjoyed.
+  - Keep Inventory off:
+    - Very appealing
+    - With every battle the player usually win multiple God Sets for their team, becoming a high-status celebrated part of their nation in battles.
+  - Keep Inventory on:
+    - Player will come out of successful battles with less booty than with the alternate setting.
+    - But the server can mitigate this very effectively by increasing plunder gains.  (don't forget the town level gains adjuster also).
+
+- Perspective: Poor PVP'er
+  - Casual player, inexperienced at combat, and/or cannot click very fast. In war, the "support troops". Key battle contributions are in critical support activities such as battle planning, logistics, scouting, and building fortifications.
+  - Negative average siege K/D ratio e.g.  8:11,   4:9.   1:3
+  - A death is something which gets inflicted on them, and to be avoided.
+  - Keep Inventory off:
+    - A terrible idea.
+    - With every battle the player usually lose multiple Gods Sets for their team, becoming a low-status burden to their nation in battles if they expose themselves to any danger.
+  - Keep Inventory on:
+    - Exactly what the player needs to feel like valued contributors to the nation, and actually participate in sieges.
+
+- Perspective: Nation with good PVP'ers
+  - Keep Inventory off:
+    - Very appealing.
+    - With every siege the nation can usually pick up more god sets than it loses, snowballing to become an unstoppable force.
+  - Keep Inventory on:
+    - Obviously not the preference, but the nation will do just fine without it, especially by utilizing the counterattack booster & stealth tactics to get in the face of opponents.
+
+- Perspective: Nation with poor PVP'ers
+  - Keep Inventory off:
+    - A terrible idea.
+    - Almost impossible to get a geopolitical foothold in the face of snowballed PVP nations.
+    - With every lost war, even more God Sets are transferred to geopolitical opponents. 
+    - In war, these nations face long and tedious equipment-replacement grinds.
+    - In battle, these nations have no motivation to try any risky tactics, rather they are motivated to try to win on timed points when the enemy is not online.
+  - Keep Inventory on:
+     - Exactly what the nation needs for them to contribute to fun PVP siege experiences for the whole server
+
+- Battle length
+   - Apart from the perspectives of different players/nations, the setting is also important for battle length.
+   - If inventory were to be kept with a very low degradation rate, battles could drag on a bit long.
+   - For example, if the degradation rate were 10%, each player could die 9 times before they had to take a break and go find another God Set.
+   - Thus the default degradation rate is 20%, allowing each player to die just 4 times before having to take a break.
+   - This should be effective, but if a server finds battles still dragging on, they can of course adjust this further upwards,
+     which should certainly be an effective mitigation of this issue.
 
 ***
 
