@@ -12,7 +12,7 @@ Considering different perspectives is key:
   - A death is something to inflict on others, and to be enjoyed.
   - Keep Inventory off:
     - Very appealing
-    - With every battle the player usually wins multiple God Sets for their team, becoming a high-status celebrated part of their nation in battles.
+    - In every battle the player usually wins multiple God Sets for their team, becoming a high-status celebrated part of their nation in battles.
   - Keep Inventory on:
     - Player will come out of successful battles with less booty than with the alternate setting.
     - But the server can mitigate this very effectively by increasing plunder gains.  (don't forget the town level gains adjuster also).
