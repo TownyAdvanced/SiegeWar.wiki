@@ -7,7 +7,7 @@ A.
 Considering different perspectives is key: 
 
 - Perspective: Good PVP'er 
-  - Dedicated to Minecraft, experienced at combat, and can click REALLY FAST. In war, the "front line infantry".
+  - Dedicated to Minecraft, experienced at combat, and fast reactions. In war, the "front line infantry".
   - Positive average K/D ratio e.g.  1:1,   5:4.   20:9.
   - A death is something to inflict on others, and to be enjoyed.
   - Keep Inventory off:
@@ -18,7 +18,7 @@ Considering different perspectives is key:
     - But the server can mitigate this very effectively by increasing plunder gains.  (don't forget the town level gains adjuster also).
 
 - Perspective: Poor PVP'er
-  - Casual player, inexperienced at combat, and/or cannot click very fast. In war, the "support troops". Key battle contributions are in important support activities such as battle planning, logistics, scouting, and building fortifications.
+  - Casual player, inexperienced at combat, and/or slow reactions. In war, the "support troops". Key battle contributions are in important support activities such as battle planning, logistics, scouting, and building fortifications.
   - Negative average K/D ratio e.g.  8:11,   4:9.   1:3
   - A death is something which gets inflicted on them, and to be avoided.
   - Keep Inventory off:
