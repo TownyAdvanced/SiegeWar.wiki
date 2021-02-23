@@ -204,7 +204,8 @@ Q. The server is getting very toxic, with too much aggression and smack-talk. Wh
 A. 
 1. Reduce the costs of war, to shift the system towards being more 'chess-like', in which players can compete against each other without any big losses or bad feelings.
 1.1. Enable the keep_inventory_on_siege_death config. (so that a death does not mean a god kit gone)
-1.2. Keep plunder to 15% or less of the town bank. 
+1.2. Ensure the equipment degrade-on-death is between 20-30%. (too low and battles drag on too long, too high and each death is too costly)
+1.3. Keep plunder to 15% or less of the town bank. 
 
 2. Reduce the number of daily battles, as follows:
 2.1. Reduce the number of sieges allowed per nation (although 3 is pretty much the minimum feasible value)
