@@ -18,7 +18,7 @@ Considering different perspectives is key:
     - But the server can mitigate this very effectively by increasing plunder gains.  (don't forget the town level gains adjuster also).
 
 - Perspective: Poor PVP'er
-  - Casual player, inexperienced at combat, and/or cannot click very fast. In war, the "support troops". Key battle contributions are in critical support activities such as battle planning, logistics, scouting, and building fortifications.
+  - Casual player, inexperienced at combat, and/or cannot click very fast. In war, the "support troops". Key battle contributions are in important support activities such as battle planning, logistics, scouting, and building fortifications.
   - Negative average siege K/D ratio e.g.  8:11,   4:9.   1:3
   - A death is something which gets inflicted on them, and to be avoided.
   - Keep Inventory off:
