@@ -32,7 +32,7 @@ Considering different perspectives is key:
     - Very appealing.
     - With every siege the nation can usually pick up more god sets than it loses, snowballing to become an unstoppable force.
   - Keep Inventory on:
-    - Obviously not the preference, but the nation will do just fine without it, especially by utilizing the counterattack booster & stealth tactics to get in the face of opponents.
+    - Obviously not the preference, but the nation will probably do fine without it, especially by utilizing the counterattack booster & stealth tactics to get in the face of opponents.
 
 - Perspective: Nation with poor PVP'ers
   - Keep Inventory off:
