@@ -23,7 +23,7 @@ Considering different perspectives is key:
   - A death is something which gets inflicted on them, and to be avoided.
   - Keep Inventory off:
     - A terrible idea.
-    - With every battle the player usually loses multiple Gods Sets for their team, becoming a low-status burden to their nation in battles if they expose themselves to any danger.
+    - In every battle the player usually loses multiple Gods Sets for their team, becoming a low-status burden to their nation in battles if they expose themselves to any danger.
   - Keep Inventory on:
     - Exactly what the player needs to feel like a valued member of the national army, and actually participate in sieges.
 
