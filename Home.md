@@ -26,4 +26,4 @@ The core mechanics of Siege War are quite straightforward:
 - Win Battle: When the current Battle Session ends, the team with the best Battle Score wins the Battle. Their Battle Score is then transformed into Siege Points. 
 - Win Siege: When the Siege Victory Timer hits 0, if the Siege Points are negative, the defender wins the siege; if they are positive, the attacker wins the siege.
 - Plunder Town: If the attacker has won the siege, they may place a chest outside the the town. This will plunder the town of X gold, and transfer the loot to the victorious attacking team (both nation bank and soldiers receive some of the plunder).
-- Capture Town: If the attacker has won, they may place a second coloured banner outside the town. This will capture the town, and forcibly add it to the victorious nation (which it cannot leave for a few days).
+- Capture Town: If the attacker has won the siege, they may place a second coloured banner outside the town. This will capture the town, and forcibly add it to the victorious nation (which it cannot leave for a few days).
