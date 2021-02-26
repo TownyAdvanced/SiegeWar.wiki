@@ -21,8 +21,8 @@ The core mechanics of Siege War are quite straightforward:
 - Wait for a Battle Session to start: Battle sessions usually start at the same time every hour, and last 50 minutes.
 - Start a Siege: Place a normal coloured Minecraft Banner next to an enemy town. This is called the Siege Banner.
 - Start a Battle: Move close to the Siege Banner. A Battle will start.
-- Increase Battle Score - Banner Control: As an attacker or defender, occupy the wilderness area close to the Siege Banner for 10 minutes. This will give you Banner Control, which provides small but constant Battle Score increases every few seconds.
-- Increase Battle Score - Kill: As an attacker or defender, gain major Battle Score increases by killing enemy players in a wide radius around the the Siege Banner.
+- Increase Battle Score - Get Banner Control: As an attacker or defender, occupy the wilderness area close to the Siege Banner for 10 minutes. This will give you Banner Control, which provides small but constant Battle Score increases every few seconds.
+- Increase Battle Score - Kill Enemy: As an attacker or defender, gain major Battle Score increases by killing enemy players in a wide radius around the the Siege Banner.
 - Win Battle: When the current Battle Session ends, the team with the best Battle Score wins the Battle. Their Battle Score is then transformed into Siege Points. 
 - Win Siege: When the Siege Victory Timer hits 0, if the Siege Points are negative, the defender wins the siege; if they are positive, the attacker wins the siege.
 - Plunder Town: If the attacker has won the siege, they may place a chest outside the the town. This will plunder the town of X gold, and transfer the loot to the victorious attacking team (both nation bank and soldiers receive some of the plunder).
