@@ -84,7 +84,7 @@ Index:
 ### Other Plugin Integrations
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 
    - If you have the Dynmap plugin deployed on your server, SiegeWar will automatically integrate with it, by showing little "fire" icons on the map, at the position of each siege banner. If the user hovers over, or clicks, one of the icons, informative siege information will be displayed.
-   - If any players are contesting a siegezone, either in a banner control session, or on the BC list, the usual siege map icon turns into a "crossed swords" icon indicating that a battle is(or might be) taking place.
+   - If any players are contesting a siege (via banner control or kills), the usual siege map icon turns into a "crossed swords" icon indicating that a battle is taking place.
 - [Cannons](https://www.spigotmc.org/resources/cannons.56764/)
   - If you have the Cannons plugin deployed on your server, SiegeWar will automatically integrate with it as follows:
     - While a town is not under siege:
