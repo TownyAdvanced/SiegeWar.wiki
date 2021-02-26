@@ -26,5 +26,5 @@
   - Score `Battle Points` - Kill:  As an attacker or defender, score high battle points by killing enemy players in a wide radius around the the siege banner.
   - Win Battle: Whoever has the highest battle points score at the end of a Battle Session, wins their respective battle. Their battle points are then transformed into "siege points". Battle points then reset to 0.
   - Win Siege:   When the siege-victory-timer hits 0, the side with the best siege-points total wins.
-  - Plunder Town:   If the attacker has won, they may place a chest outside the the town. This will 'plunder' the town of X gold, and transfer the loot to the victorious nation.
+  - Plunder Town:   If the attacker has won, they may place a chest outside the the town. This will plunder the town of X gold, and transfer the loot to the victorious nation.
   - Capture Town:   If the attacker has won, they may place a second coloured banner outside  the town. This will capture the town, and forcibly add it to the victorious nation (which it cannot leave for a few days).
