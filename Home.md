@@ -19,27 +19,12 @@
 **MECHANICS**
 
 - The core mechanics of SiegeWar are quite straightforward:
-  - Start a Siege:   Place a coloured banner next to an enemy town.
-  - Score Siege Points - Banner Control:   As an attacker or defender, occupy the wilderness area close to the siege-banner for 10 minutes, thus gaining 'banner control', which provides small but constant point increases every few seconds.
-  - Score Siege Points - Kill:  As an attacker or defender, score high siege points by killing enemy players in a wide radius around the the siege banner.
+  - Start a Siege:   Place a coloured banner next to an enemy town. This is the `Siege Banner`.
+  - Wait for a `Battle` Session to start:  Usually these start 1/hour, and last 50 mins.
+  - Start a `Battle`: Travel to a siege and move close to the siege banner, a battle will start. 
+  - Score `Battle Points` - `Banner Control`:   As an attacker or defender, occupy the wilderness area close to the siege-banner for 10 minutes, thus gaining banner control, which provides small but constant battle point increases every few seconds.
+  - Score `Battle Points` - Kill:  As an attacker or defender, score high battle points by killing enemy players in a wide radius around the the siege banner.
+  - Win Battle: Whoever has the highest battle points score at the end of a Battle Session, wins their respective battle. Their battle points are then transformed into "siege points". Battle points then reset to 0.
   - Win Siege:   When the siege-victory-timer hits 0, the side with the best siege-points total wins.
   - Plunder Town:   If the attacker has won, they may place a chest outside the the town. This will 'plunder' the town of X gold, and transfer the loot to the victorious nation.
   - Capture Town:   If the attacker has won, they may place a second coloured banner outside  the town. This will capture the town, and forcibly add it to the victorious nation (which it cannot leave for a few days).
-
-**EXAMPLE OF A SIEGE**
-> | For ages, the nation of the Stone Dwarves has eyed with greed the fertile lands of the Elven Woodland realm, across the river.
-> <br> | A new king, Skullsplitter101, has recently ascended to the Granite throne, and now in the great hall he steels his troops for war.
-> <br> | With banners ready, and diamond swords sharp, 10 dwarves emerge from their capital and march across the river, stopping at the cut stone walls of the town of Woodlandia.
-> <br> 00:00:00 | With one swift action, the dwarvish king takes out a banner, and plants it outside the walls. A global message goes out - A siege has begun!.
-> <br> 00:00:05 | BATTLE!!! After just 5 minutes preparation time, the brave citizens of Woodlandia  rush into action. 3 online players in the town charge out to attack the dwarves. They fight bravely but are cut down.
-> <br> The elves fall back and regroup.
-> <br> 00:00:30 | The dwarves, having gained banner control and with many soldiers now on the banner control list, feel that this will be a walkover. They appoint one player as a sentry, who occasionally checks the siege zone for danger, while the other dwarves go back to mining, building, and trading.
-> <br> 00:02:00 | The elves have finally organized a group of 5 players to repel the dwarves, and march to the siege zone. They find it unoccupied and secure the area.
-> <br> 00:03:00 | The dvarvish sentry returns, discovers the enemy, and raises the alarm. 6 dwarves march to the siege zone.
-> <br> 00:04:00 | CLOSE BATTLE!!!. A furious battle results in many casualties, and the elves are driven off. Both sides retire for the day.
-> <br> 00:05:00 to 00:23:00 | Some casual players come and go, with many minor skirmishes at the siegezone. Generally the dwarves hold.
-> <br> 01:00:00 |  This is a day for diplomacy, with elvish envoys sent far and wide for reinforcements.
-> <br> Eventually the Kingdom of Necromancers answer the call and agrees to come.
-> <br> 02:03:00 | EASY BATTLE!!! Finally the elves are ready to strike back. The elves and necromancers group up and at the command from the elvish king, 8 players charge into the siege zone. 3 dwarves are butchered like hogs and the alliance secures the area.
-> <br> 02:21:00 | DECISIVE BATTLE!!! The dwarvish counterrattack comes in force, but it is too late. The elves and necromancers have overcome the previous points difference, hold firm, and are victorious!.
-> <br> 03:00:00 |  As secretly agreed previously, the elves then accept a handful of rings from the necromancers...but that's a different story....
