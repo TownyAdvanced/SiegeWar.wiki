@@ -18,8 +18,8 @@
   - No battle scoring is possible for 10 minutes (everybody gets a break).
 * Max siege duration is 3 days (this is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players).
    - Town structures & stored items remain safe during this time (because town perm protections are unaffected.
-   - At the end of the max siege duration, the side with the best points is declared the winner.
-   - Sieges can also be ended early, if the attacker abandons, or the defender surrenders. 
+   - At the end of the max siege duration, if the Siege Points are negative, the defender wins; if the Siege Points are positive, the attacker wins.
+   - Sieges can also be ended early, if the attacker Abandons, or the defender Surrenders. 
 * Towns can be captured after being defeated in a siege (adding the town to the victorious nation, with no change of mayor).
   - An occupied town can revolt after 10 days, freeing itself from the occupying nation.
 * Towns can be plundered after being defeated in a siege (transferring money from the town to the victorious nation).
@@ -37,7 +37,7 @@
   - **Banner Control** - As a military-ranked attacked or defender, gain banner control for your side by remaining alive and within the timed point zone (16 block radius around the siege-banner) for 10 minutes. Multiple players can use the same method to get onto the **Banner Control List**. Your team automatically gets a battle score increase of 30 every minute for every minute for each player on the list. If a team steals battle control from the opposing team, the stealing team get a battle points bonus, equal to twice the points the other team had gained when they had control.
   - Enemy Deaths - As an attacker or defender, kill enemy players of military rank within the siege zone (150 block radius around the siege-banner). Each death increases their opponents battle score by 150 points.
 * Win Battle - Be the side with the best battle point score when the current battle session ends. The winner gets their Battle Score converted into Siege Points.
-* Win Siege - When the **Siege Victory Timer** hits 0, if the Siege Points are positive, the attacker wins; and if the Siege Points are negative, the defender wins.
+* Win Siege - When the **Siege Victory Timer** hits 0, if the Siege Points are negative, the defender wins; if the Siege Points are positive, the attacker wins.
 * Plunder town - As an attacking king or general, after the siege is won, place a chest in the wilderness close to the town. This action will rob the town of $40/plot, transferring it to the plundering nation. 
   - The plunder is divided between the nation bank and the soldiers of the nation, at a ratio of 3:1
   - The amount each individual soldier receives, depends on their military rank
