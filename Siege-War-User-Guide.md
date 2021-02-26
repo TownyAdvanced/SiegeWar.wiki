@@ -12,7 +12,7 @@
 <br>**IMPORTANT**: This feature is essential for a good server experience. The benefits are discussed in detail [here]
 (https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 * When a Battle Session Ends:
-  - The team with the highest Battle Score wins the Battle, and their Battle Score is transformed into **siege points**.
+  - The team with the highest Battle Score wins the Battle, and their Battle Score is transformed into **Siege Points**.
   - All Battle Scores are then wiped.
   - All Banner Control is then wiped.
   - No battle scoring is possible for 10 minutes (everybody gets a break).
