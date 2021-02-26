@@ -22,7 +22,7 @@
   - Wait for a `Battle Session` to start:  Battle sessions usually start at the same time every hour, and last 50 minutes.
   - Start a Siege:   Place a coloured banner next to an enemy town. This is the `Siege Banner`.
   - Start a `Battle`:   Move close to the siege banner. A battle will start. 
-  - Score `Battle Points` - `Banner Control`:   As an attacker or defender, occupy the wilderness area close to the siege-banner for 10 minutes, thus gaining banner control, which provides small but constant battle point increases every few seconds.
+  - Score `Battle Points` - `Banner Control`:   As an attacker or defender, occupy the wilderness area close to the siege-banner for 10 minutes. This will give you banner control, which provides a small but constant battle point increases every few seconds.
   - Score `Battle Points` - Kill:  As an attacker or defender, score high battle points by killing enemy players in a wide radius around the the siege banner.
   - Win Battle: Whichever team has the highest battle points score at the end of the battle, wins the battle. Their battle points are then transformed into "siege points". (Battle points then reset to 0).
   - Win Siege:   When the siege-victory-timer hits 0, the side with the best siege-points total wins.
