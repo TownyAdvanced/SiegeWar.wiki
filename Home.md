@@ -19,8 +19,8 @@
 **MECHANICS**
 
 - The core mechanics of SiegeWar are quite straightforward:
+  - Wait for a `Battle Session` to start:  Battle session usually start at the same time every hour, and last 50 mins.
   - Start a Siege:   Place a coloured banner next to an enemy town. This is the `Siege Banner`.
-  - Wait for a `Battle` Session to start:  Usually these start 1/hour, and last 50 mins.
   - Start a `Battle`: Travel to a siege and move close to the siege banner, a battle will start. 
   - Score `Battle Points` - `Banner Control`:   As an attacker or defender, occupy the wilderness area close to the siege-banner for 10 minutes, thus gaining banner control, which provides small but constant battle point increases every few seconds.
   - Score `Battle Points` - Kill:  As an attacker or defender, score high battle points by killing enemy players in a wide radius around the the siege banner.
