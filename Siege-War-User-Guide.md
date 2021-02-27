@@ -19,7 +19,7 @@
   - Then both Battle Points and Banner Control are blocked for 10 minutes (everybody gets a break).
 * Max siege duration is 3 days (this is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players).
    - Town structures & stored items remain safe during this time (because town perm protections are unaffected.
-   - At the end of the max siege duration, if the Siege Balance is positive, the attacker wins; if the Siege Balance is negative, the defender wins.
+   - At the end of the max siege duration, if the Siege Balance is positive, the attacker wins the siege; if the Siege Balance is negative, the defender wins the siege.
    - Sieges can also be ended early, if the attacker Abandons, or the defender Surrenders. 
 * Towns can be captured after being defeated in a siege (adding the town to the victorious nation, with no change of mayor).
   - An occupied town can revolt after 10 days, freeing itself from the occupying nation.
