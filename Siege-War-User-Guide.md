@@ -23,10 +23,10 @@
    - Sieges can also be ended early, if the attacker Abandons, or the defender Surrenders. 
 * Towns can be captured after being defeated in a siege (adding the town to the victorious nation, with no change of mayor).
   - An occupied town can revolt after 10 days, freeing itself from the occupying nation.
-* Towns can be plundered after being defeated in a siege (transferring money from the town to the victorious nation).
+* Towns can be plundered after being defeated in a siege (transferring money from the town to the victorious attackers).
   - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
 * Individual soldiers have two extra sources of income.
-  - For each plunder, the soldier will receive a share based on how much they contributed to the siege (Soldiers receive exactly one share if they gain banner control at least once during a battle).
+  - For each plunder, the soldier will receive a share based on how much they contributed to the siege.
   - If the nation decides to make a military salary payment, the soldier will receive a share based on their military rank.
 * Peaceful Towns can opt out of war. 
   - By toggling peaceful, a town receives immunity from siege attacks & taxes. In return, its nation choice is more restricted, and its residents suffer from 'war allergy' if they approach a siege zone.
@@ -39,9 +39,9 @@
   - Enemy Deaths - As an attacker or defender, kill enemy players of military rank within the siege zone (150 block radius around the siege-banner). Each death increases their opponents battle score by 150 points.
 * Win Battle - Be the team with the highest Battle Points when the current battle session ends. The winner gets their Battle Score applied to the Siege Balance (added for attacker; subtracted for defender).
 * Win Siege - When the **Siege Victory Timer** hits 0, if the Siege Balance is negative, the defender wins; if the Siege Balance is positive, the attacker wins.
-* Plunder town - As an attacking king or general, after the siege is won, place a chest in the wilderness close to the town. This action will rob the town of $40/plot, transferring it to the plundering nation. 
-  - The plunder is divided between the nation bank and the soldiers of the nation, at a ratio of 3:1
-  - The amount each individual soldier receives, depends on their military rank
+* Plunder town - As an attacking king or general, after the siege is won, place a chest in the wilderness close to the town. This action will rob the town of $40/plot. 
+  - The plunder is divided between the bank of the nation siege attacker, and the soldiers who contributed to the attack, at a ratio of 3:1
+  - Soldiers contribution are measured by banner control - a soldier receives exactly one share if they gain banner control at least once during a battle.
 * Capture town - As an attacking king or general, after the siege is won, place a coloured banner in the wilderness close to the town. This action will temporarily capture the town, forcibly adding it to the nation for 10 days. The town will be in an 'occupied' state, in which it cannot surrender, and residents cannot affect Battle Points. It can escape this state later (see the 'revolt' command below).
 * Abandon attack - As an attacking king or general, place an all-white banner in the wilderness close to the town.
 * Surrender town - As the defending mayor, place an all-white banner anywhere in the town.
