@@ -16,7 +16,7 @@
   - Then their Battle Points are applied to the **Siege Balance** (added for attacker; subtracted for defender).
   - Then all Battle Points are wiped.
   - Then all Banner Control is wiped.
-  - No battle scoring is possible for 10 minutes (everybody gets a break).
+  - Then both Battle Points and Banner Control are blocked for 10 minutes (everybody gets a break).
 * Max siege duration is 3 days (this is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players).
    - Town structures & stored items remain safe during this time (because town perm protections are unaffected.
    - At the end of the max siege duration, if the Siege Balance is positive, the attacker wins; if the Siege Balance is negative, the defender wins.
