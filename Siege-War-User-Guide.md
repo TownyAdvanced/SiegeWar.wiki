@@ -6,19 +6,20 @@
 * Players win sieges by winning **Battles**.
 * For a Battle to start, a **Battle Session** must be active. Battle sessions start at 10 minutes past the hour, and last 50 minutes.
 * Once players start to contest a siege, a Battle starts.
-* Players increase their **Battle Score** by holding the ground within 16 blocks of the Siege Banner (the **Timed Point Zone**), and/or by killing enemy soldiers within 150 blocks of the Siege Banner (the **Siege Zone**).
+* Players gain **Battle Points** by holding the ground within 16 blocks of the Siege Banner (the **Timed Point Zone**), and/or by killing enemy soldiers within 150 blocks of the Siege Banner (the **Siege Zone**).
   - Allied nations can fully contribute to each other's sieges.
   - If a soldier dies in the Siege Zone, their items are kept but weapon/armour/tool durability is degraded by 20%. 
 <br>**IMPORTANT**: This feature is essential for a good server experience. The benefits are discussed in detail [here]
 (https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 * When a Battle Session Ends:
-  - The team with the highest Battle Score wins the Battle, and their Battle Score is transformed into **Siege Points**.
-  - All Battle Scores are then wiped.
-  - All Banner Control is then wiped.
+  - The team with the highest Battle Points wins the Battle
+  - Then their Battle Points are applied to the **Siege Balance** (added for attacker; subtracted for defender).
+  - Then all Battle Points are wiped.
+  - Then all Banner Control is wiped.
   - No battle scoring is possible for 10 minutes (everybody gets a break).
 * Max siege duration is 3 days (this is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players).
    - Town structures & stored items remain safe during this time (because town perm protections are unaffected.
-   - At the end of the max siege duration, if the Siege Points are negative, the defender wins; if the Siege Points are positive, the attacker wins.
+   - At the end of the max siege duration, if the Siege Balance is positive, the attacker wins; if the Siege Balance is negative, the defender wins.
    - Sieges can also be ended early, if the attacker Abandons, or the defender Surrenders. 
 * Towns can be captured after being defeated in a siege (adding the town to the victorious nation, with no change of mayor).
   - An occupied town can revolt after 10 days, freeing itself from the occupying nation.
@@ -36,12 +37,12 @@
 * Increase Battle Score: 
   - **Banner Control** - As a military-ranked attacked or defender, gain banner control for your side by remaining alive and within the timed point zone (16 block radius around the siege-banner) for 10 minutes. Multiple players can use the same method to get onto the **Banner Control List**. Your team automatically gets a battle score increase of 30 every minute for every minute for each player on the list. If a team steals battle control from the opposing team, the stealing team get a **Banner Control Reversal Bonus**, equal to twice the Battle Score the other team had gained from the control which was stolen.
   - Enemy Deaths - As an attacker or defender, kill enemy players of military rank within the siege zone (150 block radius around the siege-banner). Each death increases their opponents battle score by 150 points.
-* Win Battle - Be the team with the best Battle Score when the current battle session ends. The winner gets their Battle Score converted into Siege Points.
-* Win Siege - When the **Siege Victory Timer** hits 0, if the Siege Points are negative, the defender wins; if the Siege Points are positive, the attacker wins.
+* Win Battle - Be the team with the highest Battle Points when the current battle session ends. The winner gets their Battle Score applied to the Siege Balance (added for attacker; subtracted for defender).
+* Win Siege - When the **Siege Victory Timer** hits 0, if the Siege Balance is negative, the defender wins; if the Siege Balance is positive, the attacker wins.
 * Plunder town - As an attacking king or general, after the siege is won, place a chest in the wilderness close to the town. This action will rob the town of $40/plot, transferring it to the plundering nation. 
   - The plunder is divided between the nation bank and the soldiers of the nation, at a ratio of 3:1
   - The amount each individual soldier receives, depends on their military rank
-* Capture town - As an attacking king or general, after the siege is won, place a coloured banner in the wilderness close to the town. This action will temporarily capture the town, forcibly adding it to the nation for 10 days. The town will be in an 'occupied' state, in which it cannot surrender, and residents cannot affect siege points. It can escape this state later (see the 'revolt' command below).
+* Capture town - As an attacking king or general, after the siege is won, place a coloured banner in the wilderness close to the town. This action will temporarily capture the town, forcibly adding it to the nation for 10 days. The town will be in an 'occupied' state, in which it cannot surrender, and residents cannot affect Battle Points. It can escape this state later (see the 'revolt' command below).
 * Abandon attack - As an attacking king or general, place an all-white banner in the wilderness close to the town.
 * Surrender town - As the defending mayor, place an all-white banner anywhere in the town.
 
@@ -53,8 +54,8 @@
   - Town - `/t` or `/t here` or `/t [town name]` - Check if the given town is under siege, and view detailed information about the siege (if any).
   - Nation - `/n [nation name]` - View a list of all sieges the given nation is involved in (if any).
 * Assign Military Ranks:
-  - Town - `/t rank add [player name] [rank]` - As a mayor, assign `guard` & `sheriff` ranks. As a sheriff, assign `guard` ranks. Guards, sheriffs, and mayors can gain siege points if the town is sieged. Mayors can also execute siege surrenders.
-  - Nation - `/n rank add [player name] [rank]` - As a king, assign any nation military rank e.g. `private`, `sergeant`, `lieutenant`, `captain`, `major`, `colonel`, or `general`. As a general, assign any of these except `general`. The king, or any soldier, can gain siege points in nation/ally sieges. Kings and generals can also execute siege attacks/abandons/invasions/plunders.
+  - Town - `/t rank add [player name] [rank]` - As a mayor, assign `guard` & `sheriff` ranks. As a sheriff, assign `guard` ranks. Guards, sheriffs, and mayors can gain Battle Points if the town is sieged. Mayors can also execute siege surrenders.
+  - Nation - `/n rank add [player name] [rank]` - As a king, assign any nation military rank e.g. `private`, `sergeant`, `lieutenant`, `captain`, `major`, `colonel`, or `general`. As a general, assign any of these except `general`. The king, or any soldier, can gain Battle Points in nation/ally sieges. Kings and generals can also execute siege attacks/abandons/invasions/plunders.
 * Pay Soldiers - `/sw nation paysoldiers <amount>` - As a king, make a military salary payment to your soldiers. Each soldier receives a share of the money, based on their military rank.
 * Collect Military Income - `/sw collect` - As a soldier, collect any income due to you from:
   - Plunder
@@ -79,8 +80,8 @@
 * Reload the SiegeWar config & language files - `/swa reload`.
 * Set siege immunities - `/swa immuity [alltowns/nation/town] ...` (if using SiegeWar.jar) or `/ta set siegeimmunities ...` (if using Towny-with-SiegeWar.jar).
 * Remove a siege (No winner) - `/swa siege [town_name] remove`
-* End a siege (Best points wins) - `/swa siege [town name] end`.
-* Set siege points - `/swa siege [town name] setpoints [points]`.
+* End a siege (winner decided by current Siege Balance) - `/swa siege [town name] end`.
+* Set Siege Balance - `/swa siege [town name] setbalance [balance]`.
 * Set the siege plundered flag - `/swa siege[town name] setplundered [true/false]`.
 * Set the siege captured flag - `/swa town [town name] setcaptured [true/false]`.
 
