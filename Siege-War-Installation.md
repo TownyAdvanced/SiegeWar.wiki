@@ -64,7 +64,7 @@ Index:
 >            - towny.command.nation.rank.colonel 
 >```
 >
-> For your server staff add: `- siegewar.immune.to.war.nausea` and `- siegewar.immune.to.battle.fatigue` 
+> For your server staff add: `- siegewar.immune.to.war.nausea` and `- towny.admin.spawn` 
 > 
 8. Run `/ta reload townyperms` to reload the townyperms.
 9. If you changed the "worlds" list in the SiegeWar config file, run `swa reload`.
