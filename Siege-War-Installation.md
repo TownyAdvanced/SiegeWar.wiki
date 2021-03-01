@@ -23,12 +23,18 @@ Index:
 >
 > To the town mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
-> To the town sheriff rank add: `- siegewar.town.siege.points` and `- towny.command.town.rank.guard`
+> To the town sheriff rank add:
+>``` 
+>             - siegewar.town.siege.points (0.2.2 or before)
+>             - siegewar.town.siege.battle.points (0.2.3 or after)
+>             - towny.command.town.rank.guard
+>```
 >
 > Create the following town rank:
 > ```
 >         guard:
->             - siegewar.town.siege.points
+>             - siegewar.town.siege.points (0.2.2 or before)
+>             - siegewar.town.siege.battle.points (0.2.3 or after)
 > ```
 > 
 > To the nation king and nation assistant rank add: `- siegewar.nation.siege.*` and `siegewar.command.siegewar.nation.*`
@@ -36,22 +42,28 @@ Index:
 > Create the following nation ranks:
 > ```
 >        private:
->            - siegewar.nation.siege.points
+>            - siegewar.town.siege.points (0.2.2 or before)
+>            - siegewar.town.siege.battle.points (0.2.3 or after)
 >            - towny.nation.siege.pay.grade.100
 >        sergeant:
->            - siegewar.nation.siege.points
+>            - siegewar.town.siege.points (0.2.2 or before)
+>            - siegewar.town.siege.battle.points (0.2.3 or after)
 >            - towny.nation.siege.pay.grade.150
 >        lieutenant:
->            - siegewar.nation.siege.points
+>            - siegewar.town.siege.points (0.2.2 or before)
+>            - siegewar.town.siege.battle.points (0.2.3 or after)
 >            - towny.nation.siege.pay.grade.200
 >        captain:
->            - siegewar.nation.siege.points
+>            - siegewar.town.siege.points (0.2.2 or before)
+>            - siegewar.town.siege.battle.points (0.2.3 or after)
 >            - towny.nation.siege.pay.grade.250
 >        major:
->            - siegewar.nation.siege.points
+>            - siegewar.town.siege.points (0.2.2 or before)
+>            - siegewar.town.siege.battle.points (0.2.3 or after)
 >            - towny.nation.siege.pay.grade.300
 >        colonel:
->            - siegewar.nation.siege.points
+>            - siegewar.town.siege.points (0.2.2 or before)
+>            - siegewar.town.siege.battle.points (0.2.3 or after)
 >            - towny.nation.siege.pay.grade.400
 >        general:
 >            - siegewar.nation.siege.*
