@@ -25,16 +25,16 @@ Index:
 > 
 > To the town sheriff rank add:
 >``` 
->             - siegewar.town.siege.points (0.2.2 or before)
->             - siegewar.town.siege.battle.points (0.2.3 or after)
->             - towny.command.town.rank.guard
+>            - siegewar.town.siege.points (0.2.2 or before)
+>            - siegewar.town.siege.battle.points (0.2.3 or after)
+>            - towny.command.town.rank.guard
 >```
 >
 > Create the following town rank:
 > ```
->         guard:
->             - siegewar.town.siege.points (0.2.2 or before)
->             - siegewar.town.siege.battle.points (0.2.3 or after)
+>        guard:
+>            - siegewar.town.siege.points (0.2.2 or before)
+>            - siegewar.town.siege.battle.points (0.2.3 or after)
 > ```
 > 
 > To the nation king and nation assistant rank add: `- siegewar.nation.siege.*` and `siegewar.command.siegewar.nation.*`
