@@ -85,6 +85,10 @@ Index:
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 
    - If you have the Dynmap plugin deployed on your server, SiegeWar will automatically integrate with it, by showing little "fire" icons on the map, at the position of each siege banner. If the user hovers over, or clicks, one of the icons, informative siege information will be displayed.
    - If any players are contesting a siege (via banner control or kills), the usual siege map icon turns into a "crossed swords" icon indicating that a battle is taking place.
+- [TownyCultures](https://github.com/TownyAdvanced/TownyCultures) 
+  - It is recommended to deploy the TownyCultures plugin on your server. 
+  - This plugin will allow mayors to display their town culture on the Town screen, and will add a new chat channel to allow town residents to communicate with others of the same culture. 
+  - These features add a natural and interesting new flavour to geopolitics, and are also important to mitigate the otherwise potentially isolating event of a town capture. 
 - [Cannons](https://www.spigotmc.org/resources/cannons.56764/)
   - If you have the Cannons plugin deployed on your server, SiegeWar will automatically integrate with it as follows:
     - While a town is not under siege:
@@ -97,10 +101,6 @@ Index:
       - The cannon session last 3 minutes by default.
   - This integration is disabled by default, but can be enabled by SiegeWar admins using the SiegeWar config.yml.
   - **WARNING**: The latest official Cannons jar (from Oct 2020) should not generally be used with Towny, due to an issue with explosions & block protections. However the problem is fixed in the master Cannons code, and we are awaiting a Cannons plugin release. In the meantime Towny admins wishing to use Cannons should view [This Cannons PR](https://github.com/DerPavlov/Cannons/pull/37), which describes the changes required for admins to get Cannons working with Towny.
-- [TownyCultures](https://github.com/TownyAdvanced/TownyCultures) 
-  - It is recommended to deploy the TownyCultures plugin on your server. 
-  - This plugin will allow mayors to display their town culture on the Town screen, and will add a new chat channel to allow town residents to communicate with others of the same culture. 
-  - These features add a natural and interesting new flavour to geopolitics, and are also important to mitigate the otherwise potentially isolating event of a town capture. 
 - Knockback Nerfing 
   - To prevent extensive trap-warfare, add nerfing of knockback effects, so players cannot be easily knocked into traps.
 - Respawn protection 
