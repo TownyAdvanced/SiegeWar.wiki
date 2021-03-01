@@ -33,8 +33,16 @@
 * **Map Sneak** - As a player, to disappear from the dynmap, for military stealth tactics or even just resource gathering, 'Dual Yield' any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows. This is particularly useful if your server does not allow invisibility potions, or just as a cheaper option.
 * Attack town - As a king or general, place a coloured banner in the wilderness close to a town. This action will initiate a new siege on the town. $20/plot will be deposited into a **War Chest**, which will be automatically recovered by the siege winner. While under siege, the town has PVP forced-on, cannot recruit new residents, cannot claim/unclaim land, and only residents can spawn there.
 * Get Battle Points: 
-  - **Banner Control** - As a military-ranked attacked or defender, gain banner control for your side by remaining alive and within the timed point zone (16 block radius around the siege-banner) for 7 minutes. This is a **Banner Control Session**. All enemy players must be cleared from the area for the session to succeed. Multiple players can use the same method to get onto the **Banner Control List**. Your team will automatically gets 30 Battle Points every minute for each player on the list. If a team steals battle control from the opposing team, the stealing team get a **Banner Control Reversal Bonus**, equal to twice the Battle Points the other team had gained from the control which was stolen.
-  - Enemy Deaths - As an attacker or defender, kill enemy players of military rank within the siege zone (150 block radius around the siege-banner). Each death gives 150 Battle Points.
+  - Enemy Deaths 
+    - As an attacker or defender, kill enemy players of military rank within the siege zone (150 block radius around the siege-banner). 
+    - Each death gives 150 Battle Points.
+  - **Banner Control** 
+    - As a military-ranked attacked or defender, gain banner control for your side by remaining alive and within the timed point zone (16 block radius around the siege-banner) for 7 minutes. 
+    - This is a **Banner Control Session**. 
+    - All enemy players must be cleared from the area for the session to succeed (as of 0.2.3). 
+    - Multiple players can use the same method to get onto the **Banner Control List**. 
+    - Your team will automatically gets 30 Battle Points every minute for each player on the list. 
+    - If a team steals battle control from the opposing team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the number battle points the enemy earned from capping the banner.
 * Win Battle - Be the team with the highest Battle Points when the current battle session ends. The winner gets their Battle Points applied to the Siege Balance (added for attacker; subtracted for defender).
 * Win Siege - When the **Siege Victory Timer** hits 0, if the Siege Balance is negative, the defender wins; if the Siege Balance is positive, the attacker wins.
 * Plunder town - As an attacking king or general, after the siege is won, place a chest in the wilderness close to the town. This action will rob the town of $40/plot. 
