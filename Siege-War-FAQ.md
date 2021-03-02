@@ -37,7 +37,7 @@ A.
     - Thus the remaining combatants will generally prefer simple head-on PVP encounters over any clever ground-occupation tactics.
     - Thus the AFK tactic issue will statistically not be attempted so much.
 - Second:
-  - Deploy SiegeWar-0.2.2 or later
+  - Deploy SiegeWar-0.2.3 or later
   - With this release, the system now comes with an effective "Anti-AFK" feature, called the "Banner Control Reversal Bonus", which allows strong PVP'ers to completely reverse the timed point gains from weaker opponents who attempt the AFK strategy. 
   - The release also provides mechanisms to amplify the mitigation as much as they want, via increasing battle session length, preventing night time sieges, or enabling the counter attack booster feature.
   - With this release there is no need to set the death points very high and the timed points very low.
