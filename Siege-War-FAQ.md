@@ -1,7 +1,7 @@
 ***
 
 Q. 
-Why should I use the "Keep Inventory with Degrade on Siege Death" feature?
+Should I leave the "Keep Inventory with Degrade on Siege Death" feature enabled on my server?
 
 A.
 Considering different perspectives is key: 
@@ -53,17 +53,10 @@ Considering different perspectives is key:
    - This should be effective, but if a server finds battles still dragging on, they can of course adjust this further upwards,
      which should certainly be an effective mitigation of this issue.
 
-***
-
-Q. Why does SiegeWar need to give bonus kill-points to the advancing-army (i.e. the army without Banner Control), while other war systems do "Capture The Flag" modes with simpler point-mechanics ?
-
-A. The answer is very simple: In those other games which have "Capture The Flag" mode (e.g. Counterstrike, Call of Duty, Battlefield), **the teams are automatically balanced for each individual battle**. Thus if you log in to a multiplayer Call of Duty server, the system will automatically assign you a side, so that both sides in a battle have almost exactly the same number of players. Obviously this would not work in a geo-political war system, where battles are naturally often mismatched and players have no intention of changing sides just to balance out the numbers.
-
-The points bonus feature facilitates engaging battles regardless of how mismatched the sides area, and without automatically switching players to different sides to balance the teams. The feature is discussed in detail [here](https://github.com/TownyAdvanced/SiegeWar/pull/50).
 
 ***
 
-Q. Should I keep 'Map Sneaking' enabled on my server ?
+Q. Should I leave 'Map Sneaking' enabled on my server ?
 
 A. 
 - This feature is a core part of all modern (and older) successful online battle games.  Think Counterstrike, Call of Duty, or Battlefield -> you cannot constantly see where the enemy is -> that would completely remove the element of *the unknown/unexpected* from the battlefield.   
