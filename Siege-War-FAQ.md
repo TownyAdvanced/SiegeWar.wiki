@@ -11,20 +11,21 @@ Generally yes, for 3 reasons:
    - Thus, strong nations can "snowball", while weak ones get left in the dust.
    - This is a well recognized effect on Factions servers, leading to the inevitability of one nation becoming the "winner", 
       and every else "vibing until a reset".
- - Combat Happiness
+ - Player Happiness from Siege Costs/Benefits
    - Feature enabled:
-     - Strong players/nations are moderately happy. They get regular public victory announcements, plus plunder at the end of sieges.
+     - Strong players/nations are moderately happy. They get regular public victory announcements, plus plunder at the end of attack-sieges.
      - Weak players/nations are moderately happy. They get regularly defeated in battles, but they get to keep their prized God-Sets, allowing them a chance to continue competing in sieges and geopolitics.
    - Feature disabled:
      - Strong players/nations are very happy. They get regular influxes of God-Sets from defeated opponents. snowballing their nations to complete dominance.
      - Weak players/nations are very unhappy. They constantly lose God-Sets to snowballed opposition, ultimately losing all ability to compete in sieges or geopolitics. Be wary of self-serving assertions from dedicated players who may insist that casual players can quickly and easily replace their God-Sets. This is rarely the case. If you are unsure, survey your casual players on the matter.
    - Key Point: **You cannot make one group *very* happy without making the other group *very* unhappy**. It is recommended to strike a balance and keep both groups moderately happy, by using the default settings.
- - Battle Lengths
-   - The keep-inventory-with-degrade feature has important effects on battle lengths.
-   - If inventory were to be kept with a very low degradation rate, battles could drag on a bit long.
-   - For example, if the degradation rate were 10%, each player could die 9 times before they had to take a break and go find another God Set.
-   - Thus the default degradation rate is 20%, allowing each player to die just 4 times before having to take a break.
-   - If a server still finds battles dragging on, they can adjust this further upwards to fully resolve the issue.
+ - Total Daily Combat Duration
+   - If inventory were to be kept with a very low degradation rate, combat might last on and off the whole day.
+     - For example, if the degradation rate were 10%, each player could die 9 times before they had to take a break and go find another God Set.
+     - Thus the default degradation rate is 20%, allowing each player to die just 4 times before having to take a break.
+   - If a server staff finds the total daily combat duration is still too large, it can very effectively resolve the issue by:
+     - Adjusting the degrade further upwards to as much as 100%.
+     - Reducing the duration or frequency of battle sessions.
 
 ***
 
