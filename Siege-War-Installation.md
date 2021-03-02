@@ -1,10 +1,9 @@
 Index:
-- [Installation Steps for First-Time Users](#installation-steps-for-first-time-users)
-- [Installation Steps for Migrating Users](#installation-steps-for-migrating-users) (going from Towny-with-SiegeWar-built-in to Plugin)
-- [Other Plugin Integrations](#other-plugin-integrations)
+- [Installation Steps](#installation-steps)
+- [Supporting Plugins](#supporting-plugins)
 
 ----
-### Installation Steps for First-Time Users
+### Installation Steps
 1. Ensure your server is running Towny 0.96.7.0 or newer.
 2. Open the Towny config.yml file, and make the following changes:
    - Enable "bankruptcy" ... ensures towns don't get deleted or ruined if they are plundered.
@@ -82,18 +81,7 @@ Index:
 9. If you changed the "worlds" list in the SiegeWar config file, run `swa reload`.
 10. That's it. F.Y.I. SiegeWar has no added database, all data is stored in the existing Towny town/nation files.
 
-### Installation Steps for Migrating Users
-1. Use the following steps only when migrating from the Legacy bundled version to the Plugin version.
-2. Note the following:
-   - Some game mechanics have changed. In particular, the counterattack booster is now a recommended feature, as detailed in the [User Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-User-Guide) & [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ), and is enabled by default.
-   - There are new features such as a HUD to monitor sieges, and new Admin commands.
-   - The SiegeWar.jar version uses metadata instead of the old sieges.txt and sieges folder in the towny database.
-   - By switching to the new SiegeWar any existing sieges will vanish.
-   - To preserve any existing config settings, then before migrating, make a backup copy of your Towny config.yml file, which you can later use to migrate some of your old siege-related settings over to the config.yml within the new Siegewar plugin folder.
-   - To preserve town peacefulness statuses, then before migrating, use a batch-text-editor to edit the townname.txt files in the towny\data\towns\ folder, changing the `peaceful=` setting to `neutral=`.
-3. Now follow the install steps listed in [Installation Steps for First-Time Users](#installation-steps-for-first-time-users).
-
-### Other Plugin Integrations
+### Supporting Plugins
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 
    - If you have the Dynmap plugin deployed on your server, SiegeWar will automatically integrate with it, by showing little "fire" icons on the map, at the position of each siege banner. If the user hovers over, or clicks, one of the icons, informative siege information will be displayed.
    - If any players are contesting a siege (via banner control or kills), the usual siege map icon turns into a "crossed swords" icon indicating that a battle is taking place.
