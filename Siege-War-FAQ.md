@@ -20,7 +20,7 @@ Generally yes.
    - If inventory were to be kept with a very low degradation rate, battles could drag on a bit long.
    - For example, if the degradation rate were 10%, each player could die 9 times before they had to take a break and go find another God Set.
    - Thus the default degradation rate is 20%, allowing each player to die just 4 times before having to take a break.
-   - If a server finds battles still dragging on, they can adjust this further upwards to fully resolve the issue.
+   - If a server still finds battles dragging on, they can adjust this further upwards to fully resolve the issue.
 
 ***
 
