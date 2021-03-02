@@ -18,8 +18,6 @@ Index:
    - Ensure the "worlds" list matches the worlds on your server where you want the system to be active.
 7. Make the following changes to your townyperms.yml file:
 
-> To the nomad group add `- siegewar.command.siegewar.hud`
->
 > To the town mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
 > To the town sheriff rank add:
