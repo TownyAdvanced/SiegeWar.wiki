@@ -4,55 +4,23 @@ Q.
 Should I leave the "Keep Inventory with Degrade on Siege Death" feature enabled on my server?
 
 A.
-Considering different perspectives is key: 
-
-- Perspective: Good PVP'er 
-  - Dedicated to Minecraft, experienced at combat, and fast reactions. In war, the "front line infantry".
-  - Positive average K/D ratio e.g.  1:1,   5:4.   20:9.
-  - A death is something to inflict on others, and to be enjoyed.
-  - Keep Inventory off:
-    - Very appealing
-    - In every battle the player usually wins multiple God Sets for their team, becoming a high-status celebrated part of their nation in battles.
-  - Keep Inventory on:
-    - Player will come out of successful battles with less booty than with the alternate setting.
-    - But the server can mitigate this very effectively by increasing plunder gains.  (don't forget the town level gains adjuster also).
-
-- Perspective: Poor PVP'er
-  - Casual player, inexperienced at combat, and/or slow reactions. In war, the "support troops". Key battle contributions are in important support activities such as battle planning, logistics, scouting, and building fortifications.
-  - Negative average K/D ratio e.g.  8:11,   4:9.   1:3
-  - A death is something which gets inflicted on them, and to be avoided.
-  - Keep Inventory off:
-    - A terrible idea.
-    - In every battle the player usually loses multiple Gods Sets for their team, becoming a low-status burden to their nation in battles if they expose themselves to any danger.
-  - Keep Inventory on:
-    - Exactly what the player needs to feel like a valued member of the national army, and actually participate in sieges.
-
-- Perspective: Nation with good PVP'ers
-  - Keep Inventory off:
-    - Very appealing.
-    - With every siege the nation can usually pick up more god sets than it loses, snowballing to become an unstoppable force.
-  - Keep Inventory on:
-    - Obviously not the preference, but the nation will probably do fine without it, especially by utilizing the counterattack booster & stealth tactics to get in the face of opponents.
-
-- Perspective: Nation with poor PVP'ers
-  - Keep Inventory off:
-    - A terrible idea.
-    - Almost impossible to get a geopolitical foothold in the face of snowballed PVP nations.
-    - With every lost war, even more God Sets are transferred to geopolitical opponents. 
-    - In war, these nations face long and tedious equipment-replacement grinds.
-    - In battle, these nations have no motivation to try any risky tactics, rather they are motivated to try to win on timed points when the enemy is not online.
-    - In practice these nations will probably just end up (as one player put it) "vibing until a reset".
-  - Keep Inventory on:
-     - Exactly what the nation needs for them to contribute to fun PVP siege experiences for the whole server
-
-- Battle length
-   - Apart from the perspectives of different players/nations, the setting is also important for battle length.
+Generally yes.
+ - Reason 1:
+   - On a Towny server, dropping a God-Set during a war, is not the same as dropping it on a Survival server.
+   - This is because that God-Set is taken by a geopolitical enemy, not by some random passer-by.
+   - Thus, strong nations can "snowball", while weak ones get left in the dust.
+   - This is a well recognized effect on Factions servers, leading to the inevitability of one nation becoming the "winner", 
+      and every else "vibing until a reset".
+ - Reason 2:
+   - Casual players have neither the knowledge, wealth, factories, nor PVP skills, to quickly replace their God-Sets.
+   - Thus if a casual player drops a God-Set during a battle, this is a huge setback, often enough that it is pointless for casual players or nations to even turn up for battles.
+   - Dedicated players often (*sometimes self-servingly*) fail to understand this perspective, because for them replacing a God-Set is a non-issue; a simple matter of either splashing out a little of their huge wealth on a new set, firing up their factories, or turning up to battle and stealing one from one of the weaker opponents who they will inevitably kill.
+ - Note on Battle length
+   - The keep-inventory-with-degrade feature has important effects battle length.
    - If inventory were to be kept with a very low degradation rate, battles could drag on a bit long.
    - For example, if the degradation rate were 10%, each player could die 9 times before they had to take a break and go find another God Set.
    - Thus the default degradation rate is 20%, allowing each player to die just 4 times before having to take a break.
-   - This should be effective, but if a server finds battles still dragging on, they can of course adjust this further upwards,
-     which should certainly be an effective mitigation of this issue.
-
+   - If a server finds battles still dragging on, they can adjust this further upwards to fully resolve the issue.
 
 ***
 
