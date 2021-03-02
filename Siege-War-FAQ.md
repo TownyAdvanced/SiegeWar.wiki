@@ -4,23 +4,22 @@ Q.
 Should I leave the "Keep Inventory with Degrade on Siege Death" feature enabled on my server?
 
 A.
-Generally yes.
- - Reason 1:
+Generally yes, for 3 reasons:
+ - Power Balance
    - On a Towny server, dropping a God-Set during a war, is not the same as dropping it on a Survival server.
    - This is because that God-Set is taken by a geopolitical enemy, not by some random passer-by.
    - Thus, strong nations can "snowball", while weak ones get left in the dust.
    - This is a well recognized effect on Factions servers, leading to the inevitability of one nation becoming the "winner", 
       and every else "vibing until a reset".
- - Reason 2:
-   - Casual players have neither the knowledge, wealth, factories, nor PVP skills, to quickly replace their God-Sets.
-   - Thus if a casual player drops a God-Set during a battle, this is a huge setback, often enough that it is pointless for casual players or nations to even turn up for battles.
-   - Dedicated players often (*sometimes self-servingly*) fail to understand this perspective, because for them replacing a God-Set is a non-issue; a simple matter of either splashing out a little of their huge wealth on a new set, firing up their factories, or turning up to battle and stealing one from one of the weaker opponents who they will inevitably kill.
- - Note on Rewards & Pun
-   - The keep-inventory-with-degrade feature has important effects on perceived siege rewards
-   - If disabled, dedicated (PVP-skilled) players will certainly be getting less "reward" from battles
-   - Also if disabled, casual pla
-
- - Note on Battle length
+ - Combat Happiness
+   - Feature enabled:
+     - Strong players/nations are moderately happy. They get regular public victory announcements, plus plunder at the end of sieges.
+     - Weak players/nations are moderately happy. They get regularly defeated in battles, but they get to keep their prized God-Sets, allowing them a chance to continue competing in sieges and geopolitics.
+   - Feature disabled:
+     - Strong players/nations are very happy. They get regular influxes of God-Sets from defeated opponents. snowballing their nations to complete dominance.
+     - Weak players/nations are very unhappy. They constantly lose God-Sets to snowballed opposition, ultimately losing all ability to compete in sieges or geopolitics.
+   - Key Point: **You cannot make one group *very* happy without making the other group *very* unhappy**. It is recommended to strike a balance and keep both groups moderately happy, by using the default settings.
+ - Battle Lengths
    - The keep-inventory-with-degrade feature has important effects on battle lengths.
    - If inventory were to be kept with a very low degradation rate, battles could drag on a bit long.
    - For example, if the degradation rate were 10%, each player could die 9 times before they had to take a break and go find another God Set.
