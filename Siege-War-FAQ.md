@@ -24,6 +24,21 @@ Generally yes.
 
 ***
 
+Q. There is a nation with many soldiers which is weak in PVP skills, which is using 'AFK' tactics to win battles using timed points when the enemy is not at the siege.  What should I do?
+
+A. 
+- First:
+  - Do not put the death very points high, and the timed points very low. 
+  - This will drive casual players away from sieges, wars and your server. 
+  - This might could certainly give the impression that it resolved the issue, because any casual players who before might have been willing to show up to sieges and try some legitimate ground occupation tactics, will not be there any more
+- Second:
+  - Deploy SiegeWar-0.2.2 or later
+  - With this release, the system now deploys with an effective "Anti-AFK" feature, called the "Banner Control Reversal Bonus", which allows skilled PVP'ers to completely reverse the timed point gains from weak opponents who attempt an AFK strategy. 
+  - The release also provides mechanisms to amplify the mitigation as much as they want, via increasing battle session length, preventing night time sieges, or enabling the counter attack booster feature.
+  - With this release there is no need to set the death points very high and the timed points very low.
+
+***
+
 Q. Should I leave 'Map Sneaking' enabled on my server ?
 
 A. 
