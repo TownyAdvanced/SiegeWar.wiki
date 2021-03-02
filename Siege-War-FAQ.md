@@ -29,11 +29,16 @@ Q. There is a nation with many soldiers which is weak in PVP skills, which is us
 A. 
 - First:
   - Do not put the death very points high, and the timed points very low. 
-  - This will drive casual players away from sieges, wars and your server. 
-  - This might could certainly give the impression that it resolved the issue, because any casual players who before might have been willing to show up to sieges and try some legitimate ground occupation tactics, will not be there any more
+  - This will drive casual players away from sieges, wars and your server
+    - These players have (as always) a poor K/D ratio.
+    - With the configured ratio setup in the above way, these players become a liability at sieges, instead of welcome participants. 
+  - Curiously, this setting can resolve the problem, but possibly not in the way the server staff intends:
+    - It strips siege-zones of many tactical players.
+    - Thus the remaining combatants will generally prefer simple head-on PVP encounters over any clever ground-occupation tactics.
+    - Thus the AFK tactic issue will statistically not be attempted so much.
 - Second:
   - Deploy SiegeWar-0.2.2 or later
-  - With this release, the system now deploys with an effective "Anti-AFK" feature, called the "Banner Control Reversal Bonus", which allows skilled PVP'ers to completely reverse the timed point gains from weak opponents who attempt an AFK strategy. 
+  - With this release, the system now comes with an effective "Anti-AFK" feature, called the "Banner Control Reversal Bonus", which allows strong PVP'ers to completely reverse the timed point gains from weaker opponents who attempt the AFK strategy. 
   - The release also provides mechanisms to amplify the mitigation as much as they want, via increasing battle session length, preventing night time sieges, or enabling the counter attack booster feature.
   - With this release there is no need to set the death points very high and the timed points very low.
 
