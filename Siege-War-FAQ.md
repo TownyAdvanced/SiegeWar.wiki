@@ -17,7 +17,7 @@ Generally yes, for 3 reasons:
      - Weak players/nations are moderately happy. They get regularly defeated in battles, but they get to keep their prized God-Sets, allowing them a chance to continue competing in sieges and geopolitics.
    - Feature disabled:
      - Strong players/nations are very happy. They get regular influxes of God-Sets from defeated opponents. snowballing their nations to complete dominance.
-     - Weak players/nations are very unhappy. They constantly lose God-Sets to snowballed opposition, ultimately losing all ability to compete in sieges or geopolitics. Be wary of self-serving assertions from dedicated players who may insist that casual players can quickly and easily replace their God-Sets. *This is rarely the case*. If you are unsure, survey your casual players on the matter.
+     - Weak players/nations are very unhappy. They constantly lose God-Sets to snowballed opposition, ultimately losing all ability to compete in sieges or geopolitics. Be wary of self-serving assertions from dedicated players who may insist that casual players can quickly and easily replace their God-Sets. This is rarely the case. If you are unsure, survey your casual players on the matter.
    - Key Point: **You cannot make one group *very* happy without making the other group *very* unhappy**. It is recommended to strike a balance and keep both groups moderately happy, by using the default settings.
  - Battle Lengths
    - The keep-inventory-with-degrade feature has important effects on battle lengths.
@@ -35,8 +35,8 @@ A.
   - Do not put the death very points high, and the timed points very low. 
   - This will drive casual players away from sieges, wars and your server
     - These players have (as always) a poor K/D ratio.
-    - With the configured ratio setup in the above way, these players become a liability at sieges, instead of welcome participants. 
-  - Curiously, this setting can resolve the problem, but possibly not in the way the server staff intends:
+    - With the indicated configuration, these players become a liability at sieges, instead of welcome participants. 
+  - Curiously, this configuration does sometimes resolve the problem, but possibly not in the way the server staff intends:
     - It strips siege-zones of many tactical players.
     - Thus the remaining combatants will generally prefer simple head-on PVP encounters over any clever ground-occupation tactics.
     - Thus the AFK tactic issue will statistically not be attempted so much.
