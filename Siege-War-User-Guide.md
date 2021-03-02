@@ -69,7 +69,7 @@
 * Revolt - `/n leave` - As a mayor, immediately leave your current nation. This action is considered a 'revolt' (regardless of whether you are occupied or not), and requires that your town does not have an active 'revolt cooldown'. This action will send a global message to let the server know you have revolted against the nation!. If you wish to leave quietly, you must convince the king to remove your town using the relevant nation command.
 * Ruin Town - `/t delete` - As a mayor, deny your town to an invader. Your town will enter a ruined state for 3 days, after which full deletion occurs. In this state, all perm protections are disabled.
   - Reclaim Town - `/t reclaim` - As a resident, if your town falls into ruin, then after 24 hrs. have passed, reclaim it and become mayor.
-* Collect Nation Refund - `/sw collect` (if using SiegeWar.jar) or `/n refund` (if using Towny-with-SiegeWar.jar) - As a king, if your nation gets deleted for any reason, including capture of your last town, you will be refunded(80%) of the initial setup cost. This command collects that refund.
+* Collect Nation Refund - `/sw collect` - As a king, if your nation gets deleted for any reason, including capture of your last town, you will be refunded(80%) of the initial setup cost. This command collects that refund.
 * Toggle Town Peacefulness - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. The status will be confirmed in 5 days (or 2 if the town is new). 
   - Advantages:
     - The town is immune to sieges, taxes, & nationality-spawn-restrictions.
@@ -84,7 +84,7 @@
 
 (Admin)
 * Reload the SiegeWar config & language files - `/swa reload`.
-* Set siege immunities - `/swa immuity [alltowns/nation/town] ...` (if using SiegeWar.jar) or `/ta set siegeimmunities ...` (if using Towny-with-SiegeWar.jar).
+* Set siege immunities - `/swa immuity [alltowns/nation/town] ...`
 * End a siege (Siege ends, and winner is decided by current Siege Balance) - `/swa siege [town name] end`.
 * Remove a siege (Siege is removed with no winner) - `/swa siege [town_name] remove`
 * Set Siege Balance - `/swa siege [town name] setbalance [balance]`.
