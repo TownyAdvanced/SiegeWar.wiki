@@ -5,7 +5,7 @@ Should I leave the "Keep Inventory with Degrade on Siege Death" feature enabled 
 
 A.
 Generally yes, for 3 reasons:
- - Power Balance
+ - Server Balance
    - On a Towny server, dropping a God-Set during a war, is not the same as dropping it on a Survival server.
    - This is because that God-Set is taken by a geopolitical enemy, not by some random passer-by.
    - Thus, strong nations can "snowball", while weak ones get left in the dust.
