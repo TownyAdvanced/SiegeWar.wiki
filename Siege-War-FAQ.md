@@ -15,8 +15,13 @@ Generally yes.
    - Casual players have neither the knowledge, wealth, factories, nor PVP skills, to quickly replace their God-Sets.
    - Thus if a casual player drops a God-Set during a battle, this is a huge setback, often enough that it is pointless for casual players or nations to even turn up for battles.
    - Dedicated players often (*sometimes self-servingly*) fail to understand this perspective, because for them replacing a God-Set is a non-issue; a simple matter of either splashing out a little of their huge wealth on a new set, firing up their factories, or turning up to battle and stealing one from one of the weaker opponents who they will inevitably kill.
+ - Note on Rewards & Pun
+   - The keep-inventory-with-degrade feature has important effects on perceived siege rewards
+   - If disabled, dedicated (PVP-skilled) players will certainly be getting less "reward" from battles
+   - Also if disabled, casual pla
+
  - Note on Battle length
-   - The keep-inventory-with-degrade feature has important effects battle length.
+   - The keep-inventory-with-degrade feature has important effects on battle lengths.
    - If inventory were to be kept with a very low degradation rate, battles could drag on a bit long.
    - For example, if the degradation rate were 10%, each player could die 9 times before they had to take a break and go find another God Set.
    - Thus the default degradation rate is 20%, allowing each player to die just 4 times before having to take a break.
