@@ -40,7 +40,7 @@ A.
   - Curiously, this configuration does sometimes resolve the problem, but possibly not in the way the server staff intends:
     - It strips siege-zones of many tactical players.
     - Thus the remaining combatants will generally prefer simple head-on PVP encounters over any clever ground-occupation tactics.
-    - Thus the AFK tactic issue will statistically not be attempted so much.
+    - Thus the AFK tactic issue will statistically just not be attempted as much.
 - Second:
   - Deploy SiegeWar-0.2.3 or later
   - With this release, the system now comes with an effective "Anti-AFK" feature, called the "Banner Control Reversal Bonus", which allows strong PVP'ers to completely reverse the timed point gains from weaker opponents who attempt the AFK strategy. 
