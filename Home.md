@@ -11,8 +11,8 @@
   - If a town is captured after being defeated in a siege, it will be captured in its entirety, leaving the mayor in place, with no changes to plot perms. The victorious nation is cast as an 'occupying power'. 
   - If a town is plundered after being defeated in a siege, it will lose some money, but even if it runs out of money it will not be destroyed, but rather set to a 'bankrupt' state, where the town cannot recruit, claim, or build until the debt is repaid.
   - Optionally, Siege War can be configured to be more destructive by:
-    - Enabling the native Siege War integration with the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin, allowing for fun exchanges of high-calibre gunfire between siege opponents, while ensuring that town residents still remain fully in control of when in-town explosions are allowed.
-    - Disabling the Bankruptcy feature, thus causing Bankrupted towns to fall into a Ruined state where town structures can be destroyed and items stolen from chests.
+    - Enabling the native Siege War integration with the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin. This will allow fun exchanges of high-calibre gunfire between siege opponents, while ensuring that town residents still remain fully in control of when in-town explosions are allowed.
+    - Disabling the Bankruptcy feature. This will cause Town which cannot afford their plunder costs to fall into Ruined states where town structures can be destroyed and items stolen from chests.
 - Siege War also provides a 'Peacefulness' mechanic for towns which want to live in peace. This feature allows a town to become immune to sieges and taxes, in return for giving up some control over its national destiny, and causing its residents to experience War Allergy if they approach a Siege Zone.
 - Siege War facilitates on-demand attacks, but also gives defending players enough time to respond effectively (particularly 'casual' and 'cross-timezone' players). Thus, unless the defender surrenders or the attacker abandons, sieges last a moderate duration (typically 3 days).
 
