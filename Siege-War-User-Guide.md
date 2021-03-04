@@ -6,7 +6,7 @@
 * Players win sieges by winning **Battles**.
 * For a Battle to start, a **Battle Session** must be active. Battle sessions start at 10 minutes past the hour, and last 50 minutes.
 * Once players start to contest a siege, a Battle starts.
-* Players gain **Battle Points** by holding the ground within 16 blocks of the Siege Banner (the **Timed Point Zone**), and/or by killing enemy soldiers within 150 blocks of the Siege Banner (the **Siege Zone**).
+* Players gain **Battle Points** by holding the ground above and within 16 blocks of, the Siege Banner (the **Timed Point Zone**), and/or by killing enemy soldiers within 150 blocks of the Siege Banner (the **Siege Zone**).
   - Allied nations can fully contribute to each other's sieges.
   - If a soldier dies in the Siege Zone, their items are kept but weapon/armour/tool durability is degraded by 20%. 
 <br>**IMPORTANT**: This feature is essential for a good server experience. The benefits are discussed in detail [here]
