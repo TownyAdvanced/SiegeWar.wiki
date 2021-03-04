@@ -17,7 +17,7 @@
   - Then Battle Points and Banner Control are wiped, and blocked, for the next 10 minutes (so everybody can take break from fighting).
 * Max siege duration is 3 days (this is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players).
    - Town structures & stored items remain safe during this time (because town perm protections are unaffected.
-   - At the end of the max siege duration, if the Siege Balance is positive, the attacker wins the siege; if the Siege Balance is negative, the defender wins the siege.
+   - At the end of the max siege duration, if the Siege Balance is positive, the attacker wins the siege; if the Siege Balance is zero or negative, the defender wins the siege.
    - Sieges can also be ended early, if the attacker Abandons, or the defender Surrenders. 
 * Towns can be plundered after being defeated in a siege, transferring money from the defeated town to the victorious attackers.
   - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
