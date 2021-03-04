@@ -37,7 +37,7 @@
     - As an attacker or defender, kill enemy players of military rank within the siege zone (150 block radius around the siege-banner). 
     - Each death gives 150 Battle Points.
   - **Banner Control** 
-    - As a military-ranked attacked or defender, gain banner control for your side by remaining alive and within the timed point zone (16 block radius around the siege-banner) for 7 minutes. 
+    - As a military-ranked attacked or defender, gain banner control for your side by remaining alive and within the timed point zone (16 block radius around the siege-banner, and above its altitude) for 7 minutes. 
     - This is a **Banner Control Session**. 
     - All enemy players must be cleared from the area for the session to succeed (as of 0.2.3). 
     - Multiple players can use the same method to get onto the **Banner Control List**. 
