@@ -7,7 +7,7 @@
 --------------
 - Siege War is a minimally destructive, war-on-demand system, focusing on geo-politics.
 - Siege War facilitates attacks on towns (whether in-nation or not-in-nation) by nations. These attacks are known as 'Sieges', and are started on demand by player kings/generals.
-- Siege War is (by default) completely non-destructive to towns:
+- Siege War is, by default, completely non-destructive to towns:
   - If a town is captured after being defeated in a siege, it will be captured in its entirety, leaving the mayor in place, with no changes to plot perms. The victorious nation is cast as an 'occupying power'. 
   - If a town is plundered after being defeated in a siege, it will lose some money, but even if it runs out of money it will not be destroyed, but rather set to a 'bankrupt' state, where the town cannot recruit, claim, or build until the debt is repaid.
   - Optionally, Siege War can be configured to be more destructive by:
