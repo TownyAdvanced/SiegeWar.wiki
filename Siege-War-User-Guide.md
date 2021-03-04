@@ -109,12 +109,14 @@
    - Be prepared for this, and have rules in place before the system is enabled.
    - Example: "Only moderate-size functional military constructions are allowed in the siegezone (forts, ramps, obstruction etc.). No block changes for other reasons."
 2. Ban Fall traps
-   - Traps which (traps which are large pits) can ruin battles, because they take away from face to face (or arrow to face) combat, and can stop attackers escaping if placed in town claims.
-   - Have a rule in place to ban Fall Traps in the siegezone i.e. no pits more than 3 metres deep.
+   - Fall Traps are very deep pits, typically where an enemy is lured to their deaths. 
+   - These traps can ruin battles, because they take away from face to face (or arrow to face) combat, and can stop attackers escaping if placed in town claims.
+   - Have a rule in place to ban Fall Traps in the siegezone i.e. no pits more than 5 metres deep.
    - Note that the defenders can still place pits in their claims which the attacker cannot escape from.
    - But it is up to the attacker to:
      - Decide how close the siege banner should be to the town
-     - Avoid falling into these pits.
+     - Avoid falling into these town pits.
+     - Bring enderpearls (if available) to escape
 3. Prevent Town-Claim-Surrounding
    - With siegewar, a town has complete immunity if it gets completely surrounded by the claims of another town.
    - Have rules in place to prevent this before the system is enabled
