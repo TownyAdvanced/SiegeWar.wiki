@@ -9,7 +9,7 @@
 - Siege War facilitates attacks on towns (whether in-nation or not-in-nation) by nations. These attacks are known as 'Sieges', and are started on demand by player kings/generals.
 - Siege War is, if default settings are used, completely non-destructive to towns:
   - If a town is captured after being defeated in a siege, it will be captured in its entirety, leaving the mayor in place, with no changes to plot perms. The victorious nation is cast as an 'occupying power'. 
-  - If a town is plundered after being defeated in a siege, it will lose some money, but even if it runs out of money it will not be destroyed, but rather set to a 'bankrupt' state, where the town cannot recruit, claim, or build until the debt is repaid.
+  - If a town is plundered after being defeated in a siege, it will lose some money. If it runs out of money it will not be destroyed, but rather set to a 'bankrupt' state, where the town cannot recruit, claim, or build until the debt is repaid.
   - Optionally, Siege War can be configured to be more destructive by:
     - Enabling the native Siege War integration with the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin. This will allow fun exchanges of high-calibre gunfire between siege opponents, while ensuring that town residents still remain fully in control of when in-town explosions are allowed.
     - Disabling the Bankruptcy feature. This will cause towns which cannot afford their plunder costs to fall into a Ruined state, where town structures can be destroyed and items stolen from chests.
