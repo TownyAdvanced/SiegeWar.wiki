@@ -113,7 +113,7 @@
    - These traps can ruin battles, because they take away from face to face (or arrow to face) combat, and can stop attackers escaping if placed in town claims.
    - To mitigate these tactics, do one or both of the following: 
      - Create a moderated rule banning fall traps e.g. "no pits more than 5 blocks deep in the siegezone".
-     - Enable the `war.siege.switches.trap_warfare_mitigation_enabled` config setting, in combination with a moderated rule banning any trap creation *before* placing the siege banner.
+     - Enable the `war.siege.switches.trap_warfare_mitigation_enabled` config setting, in combination with a moderated rule banning trap creation *before* placing the siege banner.
 3. Prevent Town-Claim-Surrounding
    - With siegewar, a town has complete immunity if it gets completely surrounded by the claims of another town.
    - Have rules in place to prevent this before the system is enabled
