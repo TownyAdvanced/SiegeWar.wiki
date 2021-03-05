@@ -36,7 +36,7 @@ A.
   - Do not put the death very points high, and the timed points very low. 
   - This will drive casual players away from sieges, wars and your server
     - These players generally have less siege experience, and a poor K/D ratio.
-    - Thus whether they attend a siege and try to fight, or try to stay alive and die by mistakes, they will lose more points than they can help to gain for their team. 
+    - Thus whether they attend a siege and die fighting, or attend a siege and try to stay alive but die by mistakes, they will lose more points than they can help to gain for their team. 
     - Thus with the indicated configuration, these players become a liability at sieges, instead of welcome participants. 
   - Curiously, this configuration does sometimes resolve the problem, but possibly not in the way the server staff intends:
     - It strips siege-zones of many tactical players, thus the remaining combatants will generally prefer simple head-on PVP encounters over any clever ground-occupation tactics.
