@@ -7,7 +7,8 @@
 * Players gain **Battle Points** by holding the ground within 16 blocks of the Siege Banner (the **Timed Point Zone**), and/or by killing enemy soldiers within 150 blocks of the Siege Banner (the **Siege Zone**).
   - Allied nations can fully contribute to each other's sieges.
   - If a soldier dies in the Siege Zone, their items are kept but weapon/armour/tool durability is degraded by 20%. 
-<br>**IMPORTANT**: This feature is generally essential for a good Towny server experience. The benefits are discussed in detail [here](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
+<br>**IMPORTANT**: This feature is generally essential for a good Towny server experience. 
+<br>The benefits are discussed in detail [here](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 * When a Battle Session Ends:
   - The team with the highest Battle Points wins the Battle
   - Then their Battle Points are applied to the **Siege Balance** (added for attacker; subtracted for defender).
