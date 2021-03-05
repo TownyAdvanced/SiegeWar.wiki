@@ -1,8 +1,6 @@
 ## FEATURES 
 * Sieges are between nations - who attack, and towns - who defend.
 * A siege starts when a nation king (or general) places a coloured banner (the **Siege Banner**) just outside the target town.
-  - Each nation can have a maximum of 3 attack sieges at any one time.
-  - New towns, recently besieged towns, and **Peaceful Towns** cannot be attacked.
 * Players win sieges by winning **Battles**.
 * For a Battle to start, a **Battle Session** must be active. Battle sessions start at 10 minutes past the hour, and last 50 minutes.
 * Once players start to contest a siege, a Battle starts.
@@ -31,7 +29,12 @@
 
 ## ACTIONS 
 * **Map Sneak** - As a player, to disappear from the dynmap, for military stealth tactics or even just resource gathering, 'Dual Yield' any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows. This is particularly useful if your server does not allow invisibility potions, or just as a cheaper option.
-* Attack town - As a king or general, place a coloured banner in the wilderness close to a town. This action will initiate a new siege on the town. $20/plot will be deposited into a **War Chest**, which will be automatically recovered by the siege winner. While under siege, the town has PVP forced-on, cannot recruit new residents, cannot claim/unclaim land, and only residents can spawn there.
+* Attack town - As a king or general, place a coloured banner in the wilderness close to a town. 
+  - This action will initiate a new siege on the town. 
+  - $20/plot will be deposited into a **War Chest**, which will be automatically recovered by the siege winner. 
+  - Each nation can have a maximum of 3 attack sieges at any one time.
+  - New towns, recently besieged towns, and Peaceful Towns cannot be attacked.
+  - While under siege, a town has PVP forced-on, cannot recruit new residents, cannot claim/unclaim land, and only residents can spawn there.
 * Get Battle Points: 
   - Enemy Deaths 
     - As an attacker or defender, kill enemy players of military rank within the siege zone (150 block radius around the siege-banner). 
