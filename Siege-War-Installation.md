@@ -4,7 +4,7 @@ Index:
 
 ----
 ### Installation Steps
-1. Ensure your server is running Towny 0.96.7.0 or newer.
+1. Ensure your server is running Towny 0.96.7.4 or newer.
 2. Open the Towny config.yml file, and make the following changes:
    - Enable "bankruptcy" ... ensures towns don't get deleted or ruined if they are plundered.
    - Enable "do_bankrupt_towns_pay_nation_tax" ... ensures town's can't escape occupation simply by going bankrupt  
@@ -22,16 +22,14 @@ Index:
 > 
 > To the town sheriff rank add:
 >``` 
->            - siegewar.town.siege.points (0.2.2 or before)
->            - siegewar.town.siege.battle.points (0.2.3 or after)
+>            - siegewar.town.siege.battle.points
 >            - towny.command.town.rank.guard
 >```
 >
 > Create the following town rank:
 > ```
 >        guard:
->            - siegewar.town.siege.points (0.2.2 or before)
->            - siegewar.town.siege.battle.points (0.2.3 or after)
+>            - siegewar.town.siege.battle.points
 > ```
 > 
 > To the nation king and nation assistant rank add: `- siegewar.nation.siege.*` and `siegewar.command.siegewar.nation.*`
@@ -39,28 +37,22 @@ Index:
 > Create the following nation ranks:
 > ```
 >        private:
->            - siegewar.town.siege.points (0.2.2 or before)
->            - siegewar.town.siege.battle.points (0.2.3 or after)
+>            - siegewar.town.siege.battle.points
 >            - towny.nation.siege.pay.grade.100
 >        sergeant:
->            - siegewar.town.siege.points (0.2.2 or before)
->            - siegewar.town.siege.battle.points (0.2.3 or after)
+>            - siegewar.town.siege.battle.points
 >            - towny.nation.siege.pay.grade.150
 >        lieutenant:
->            - siegewar.town.siege.points (0.2.2 or before)
->            - siegewar.town.siege.battle.points (0.2.3 or after)
+>            - siegewar.town.siege.battle.points
 >            - towny.nation.siege.pay.grade.200
 >        captain:
->            - siegewar.town.siege.points (0.2.2 or before)
->            - siegewar.town.siege.battle.points (0.2.3 or after)
+>            - siegewar.town.siege.battle.points
 >            - towny.nation.siege.pay.grade.250
 >        major:
->            - siegewar.town.siege.points (0.2.2 or before)
->            - siegewar.town.siege.battle.points (0.2.3 or after)
+>            - siegewar.town.siege.battle.points
 >            - towny.nation.siege.pay.grade.300
 >        colonel:
->            - siegewar.town.siege.points (0.2.2 or before)
->            - siegewar.town.siege.battle.points (0.2.3 or after)
+>            - siegewar.town.siege.battle.points
 >            - towny.nation.siege.pay.grade.400
 >        general:
 >            - siegewar.nation.siege.*
