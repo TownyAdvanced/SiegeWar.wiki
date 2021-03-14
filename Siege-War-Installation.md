@@ -37,22 +37,22 @@ Index:
 > Create the following nation ranks:
 > ```
 >        private:
->            - siegewar.town.siege.battle.points
+>            - siegewar.nation.siege.battle.points
 >            - towny.nation.siege.pay.grade.100
 >        sergeant:
->            - siegewar.town.siege.battle.points
+>            - siegewar.nation.siege.battle.points
 >            - towny.nation.siege.pay.grade.150
 >        lieutenant:
->            - siegewar.town.siege.battle.points
+>            - siegewar.nation.siege.battle.points
 >            - towny.nation.siege.pay.grade.200
 >        captain:
->            - siegewar.town.siege.battle.points
+>            - siegewar.nation.siege.battle.points
 >            - towny.nation.siege.pay.grade.250
 >        major:
->            - siegewar.town.siege.battle.points
+>            - siegewar.nation.siege.battle.points
 >            - towny.nation.siege.pay.grade.300
 >        colonel:
->            - siegewar.town.siege.battle.points
+>            - siegewar.nation.siege.battle.points
 >            - towny.nation.siege.pay.grade.400
 >        general:
 >            - siegewar.nation.siege.*
