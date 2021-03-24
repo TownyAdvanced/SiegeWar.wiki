@@ -6,17 +6,29 @@
 **INTRODUCTION**
 --------------
 - Siege War is a minimally destructive, war-on-demand system, focusing on geo-politics.
-- Siege War allows attacks on towns (whether in-nation or not-in-nation) by nations. These attacks are known as 'Sieges'
-- Siege War is (out-of-the-box), completely non-destructive to towns AND nations:
-  - Capture: A town can be captured after being defeated in a siege.
-    - It will not be moved from its home nation. 
-    - The only effects are:
-      - The occupying nation now uses the town to calculate its bonus plots.
-      - The `/n list` now counts the town as belonging to the occupying nation.
-      - The Towny-Dynmap now displays the town with the occupying nation's colours.
-  - Plunder: A town can be plundered after being defeated in a siege.
-    - The plundering nation will steal this money from the town bank. 
-    - However, even if the town runs out of money it will not be destroyed, but rather set to a 'bankrupt' state, where the town cannot recruit, claim, or build until the debt is repaid.
+- Siege War allows attacks known as "Sieges"
+  - There are 4 siege types:
+    - Conquest - _Nation attacks unoccupied town._
+    - Liberation - _Nation attacks occupied town, to free town from occupation._
+    - Revolt - _Town revolts against its occupier, to free town from occupation._
+    - Suppression - _Nation attacks a town it occupies, to suppress rebel activity in the town._
+- Siege War is completely non-destructive to towns AND nations (out of the box). 
+  - Full list of effects:
+    - Mid-Siege:
+      - PVP enabled in the town.
+      - The town cannot recruit or claim.
+      - Only residents can spawn into the town.
+    - Post-Siege Capture:
+      - Allowed once if a nation has defeated the town.
+      - The town will **not** be moved from its home nation. 
+      - Occupation effects:
+        - The occupying nation now uses the town to calculate its bonus plots.
+        - The `/n list` now counts the town as belonging to the occupying nation.
+        - The Towny-Dynmap now displays the town with the occupying nation's colours.
+    - Post-Siege Plunder:
+      - Allowed once if a nation has defeated the town.
+      - The plundering nation will steal this money from the town bank. 
+      - However, even if the town runs out of money it will not be destroyed, but rather set to a 'bankrupt' state, where the town cannot recruit, claim, or build until the debt is repaid.
 - Optionally, Siege War can be configured to be more destructive by:
   - Enabling the native Siege War integration with the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin. This integration enables fun exchanges of high-calibre gunfire between siege opponents, while ensuring that town residents still remain fully in control of when in-town explosions are allowed.
   - Disabling the Bankruptcy feature. This will cause towns which cannot afford their plunder costs to fall into a Ruined state, where town structures can be destroyed and items stolen from chests.
@@ -31,5 +43,5 @@
 - Kill Enemy: Kill enemy players in a wide radius around the the Siege Banner. Each kill will give you a large number of Battle Points.
 - Win Battle: When the current Battle Session ends, the team with the most Battle Points wins the Battle. The winner's Battle Points are then applied to the Siege Balance (added for attacker wins; subtracted for defender wins).
 - Win Siege: When the Siege Victory Timer hits 0, if the Siege Balance is positive, the attacker wins the siege; if the Siege Balance is zero or negative, the defender wins the siege.
-- Plunder Town: If the attacker has won the siege, they may place a chest outside the the defeated town. This will plunder the town of X gold, and distribute the loot among the victorious attackers.
-- Capture Town: If the attacker has won the siege, they may place a second coloured banner outside the defeated town. This will capture the town, and forcibly add it to the victorious nation (which it cannot leave for a few days).
+- Plunder Town: Victory in some siege types will allow plunder. As a king/general, place a chest outside the the defeated town. This will plunder the town of X gold, and distribute the loot among the victorious attackers.
+- Invade Town: Victory in some siege types will allow invasion. As a king/general, place a second coloured banner outside the defeated town. This will invade the town, and set the nation as its occupier.
