@@ -1,31 +1,52 @@
 ## FEATURES 
-* Sieges are between nations - who attack, and towns - who defend.
-* A siege starts when a nation king (or general) places a coloured banner (the **Siege Banner**) just outside the target town.
+* Siege War allows attacks known as "Sieges".
+* A siege starts when a player places a coloured banner (the **Siege Banner**) outside a target town.
+* The type of siege depends on the scenario. There are 4 siege-types:
+    - Enemy king outside unoccupied town - **Conquest**.
+    - King outside occupied town - **Liberation**.
+    - Town mayor outside occupied town - **Revolt**. 
+    - King outside a town the nation occupies - **Suppression**. 
 * Players win sieges by winning **Battles**.
-* For a Battle to start, a **Battle Session** must be active. Battle sessions start at 10 minutes past the hour, and last 50 minutes.
-* Once players start to contest a siege, a Battle starts.
-* Players gain **Battle Points** by holding the ground within 16 blocks of the Siege Banner (the **Timed Point Zone**), and/or by killing enemy soldiers within 150 blocks of the Siege Banner (the **Siege Zone**).
-  - Allied nations can fully contribute to each other's sieges.
-  - If a soldier dies in the Siege Zone, their items are kept but weapon/armour/tool durability is degraded by 20%. 
+  * For a Battle to start, a **Battle Session** must be active. Battle sessions start at 10 minutes past the hour, and last 50 minutes.
+  * Once players start to contest a siege, a Battle starts.
+  * Players gain **Battle Points** by holding the ground within 16 blocks of the Siege Banner (the **Timed Point Zone**), and/or by killing enemy soldiers within 150 blocks of the Siege Banner (the **Siege Zone**).
+    - Allied nations can fully contribute to each other's sieges.
+    - If a soldier dies in the Siege Zone, their items are kept but weapon/armour/tool durability is degraded by 20%. 
 <br>**IMPORTANT**: This feature is generally essential for a good Towny server experience. Details [here](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
-* When a Battle Session Ends:
-  - The team with the highest Battle Points wins the Battle
-  - Then their Battle Points are applied to the **Siege Balance** (added for attacker; subtracted for defender).
-  - Then Battle Points and Banner Control are wiped, and blocked, for the next 10 minutes (so everybody can take break from fighting).
+  * When a Battle Session Ends:
+    - The team with the highest Battle Points wins the Battle
+    - Then their Battle Points are applied to the **Siege Balance** (added for attacker; subtracted for defender).
+    - Then Battle Points and Banner Control are wiped, and blocked, for the next 10 minutes (so everybody can take break from fighting).
 * Max siege duration is 3 days 
    - This is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players.
    - Town structures & stored items remain safe during this time (because town perm protections are unaffected.
    - At the end of the max siege duration, if the Siege Balance is positive, the attacker wins the siege; if the Siege Balance is zero or negative, the defender wins the siege.
    - Sieges can also be ended early, if the attacker Abandons, or the defender Surrenders. 
-* Towns can be plundered after being defeated in a siege, transferring money from the defeated town to the victorious attackers.
-  - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
-* Towns can be captured after being defeated in a siege, adding the defeated town to the victorious nation, with no change of mayor.
-  - An occupied town can revolt after 10 days, freeing itself from the occupying nation.
-* Individual soldiers have two extra sources of income.
+* After a siege ends:
+  * Some immunities become active:
+    - The town received siege immunity for x3 times the duration of the siege
+    - The town receives revolt immunity for 0.75 times the duration of the siege immunity
+  * Plunder might be possible:
+    - In Conquest, Liberation, & Suppression sieges, the attacker must win to have this option.
+    - In Revolt sieges, the defender must win to have this option.
+    - Plunder transfers money from the town to its opponent nation.
+    - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
+  * Invasion might be possible:
+    - This option is only available in Conquest and Liberation sieges, if the attacker wins
+    - By invading, a nation becomes the occupier of the town.
+    - An occupied town will be counted as part of the nation for the following purposes:
+      - Nation bonus plots.
+      - /n list ranking.
+      - Dynmap-Towny town colour. 
+  * A town might be immediately released from occupation:
+    - This only occurs if a Revolt or Liberation siege is won by the attackers.
+* Soldiers have two extra sources of income.
   - For each plunder, every soldier in the victorious army will receive a share based on how much they contributed to the siege.
   - If the nation decides to make a military salary payment, every soldier in the nation will receive a share based on their military rank.
 * Peaceful Towns can opt out of war. 
-  - By toggling peaceful, a town receives immunity from siege attacks & taxes. In return, its nation choice is more restricted, and its residents suffer from 'war allergy' if they approach a siege zone.
+  - By toggling peaceful, a town receives immunity from siege attacks. In return, its can get peacefully occupied, and its residents suffer from 'war allergy' if they approach a siege zone.
+* Peaceful Nations can opt out of war. 
+  - By toggling peaceful in all its towns, a nation can go completely peaceful.
 
 ## ACTIONS 
 * **Map Sneak** - As a player, to disappear from the dynmap, for military stealth tactics or even just resource gathering, 'Dual Yield' any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows. This is particularly useful if your server does not allow invisibility potions, or just as a cheaper option.
@@ -48,12 +69,12 @@
     - If a team steals battle control from the opposing team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the number battle points the enemy earned from capping the banner.
 * Win Battle - Be the team with the highest Battle Points when the current battle session ends. The winner gets their Battle Points applied to the Siege Balance (added for attacker; subtracted for defender).
 * Win Siege - When the **Siege Victory Timer** hits 0, if the Siege Balance is negative, the defender wins; if the Siege Balance is positive, the attacker wins.
-* Plunder town - As an attacking king or general, after the siege is won, place a chest in the wilderness close to the town. This action will rob the town of $40/plot. 
-  - The plunder is divided between the bank of the nation siege attacker, and the soldiers who contributed to the attack, at a ratio of 3:1
+* Plunder town - As a nation king or general, after the siege is won, place a chest in the wilderness close to the town. This action will rob the town of $40/plot. 
+  - The plunder is divided between the nation bank, and the soldiers who contributed to the attack, at a ratio of 3:1
   - Soldiers contributions are measured by banner control - a soldier receives exactly one share if they gain banner control at least once during a battle.
-* Capture town - As an attacking king or general, after the siege is won, place a coloured banner in the wilderness close to the town. This action will temporarily capture the town, forcibly adding it to the nation for 10 days. The town will be in an 'occupied' state, in which it cannot surrender, and residents cannot affect Battle Points. It can escape this state later (see the 'revolt' command below).
-* Abandon attack - As an attacking king or general, place an all-white banner in the wilderness close to the town.
-* Surrender town - As the defending mayor, place an all-white banner anywhere in the town.
+* Capture town - As an nation king or general, after the siege is won, place a coloured banner in the wilderness close to the town. This action will invade the town, setting the nation to be its occupier.
+* Abandon attack - As a siege attacker (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close to the town.
+* Surrender town - As a siege defender (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close the the town.
 
 ## COMMANDS
 
@@ -65,25 +86,24 @@
 * Assign Military Ranks:
   - Town - `/t rank add [player name] [rank]` - As a mayor, assign `guard` & `sheriff` ranks. As a sheriff, assign `guard` ranks. Guards, sheriffs, and mayors can gain Battle Points if the town is sieged. Mayors can also execute siege surrenders.
   - Nation - `/n rank add [player name] [rank]` - As a king, assign any nation military rank e.g. `private`, `sergeant`, `lieutenant`, `captain`, `major`, `colonel`, or `general`. As a general, assign any of these except `general`. The king, or any soldier, can gain Battle Points in nation/ally sieges. Kings and generals can also execute siege attacks/abandons/invasions/plunders.
+* Release Town from Occupation - `\sw nation release <townname>` - As a king, release a foreign town from occupation.
 * Pay Soldiers - `/sw nation paysoldiers <amount>` - As a king, make a military salary payment to your soldiers. Each soldier receives a share of the money, based on their military rank.
 * Collect Military Income - `/sw collect` - As a soldier, collect any income due to you from:
   - Plunder
   - Military Salary
-* Revolt - `/n leave` - As a mayor, immediately leave your current nation. This action is considered a 'revolt' (regardless of whether you are occupied or not), and requires that your town does not have an active 'revolt cooldown'. This action will send a global message to let the server know you have revolted against the nation!. If you wish to leave quietly, you must convince the king to remove your town using the relevant nation command.
 * Ruin Town - `/t delete` - As a mayor, deny your town to an invader. Your town will enter a ruined state for 3 days, after which full deletion occurs. In this state, all perm protections are disabled.
   - Reclaim Town - `/t reclaim` - As a resident, if your town falls into ruin, then after 24 hrs. have passed, reclaim it and become mayor.
 * Collect Nation Refund - `/sw collect` - As a king, if your nation gets deleted for any reason, including capture of your last town, you will be refunded(80%) of the initial setup cost. This command collects that refund.
-* Toggle Town Peacefulness - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. The status will be confirmed in 5 days (or 2 if the town is new). 
+* Toggle Town Peacefulness - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. The status will be confirmed in 10 days (or 2 if the town is new). 
   - Advantages:
-    - The town is immune to sieges, taxes, & nationality-spawn-restrictions.
-    - The town gets a public /t spawn (if it didn't have one already).
+    - The town is immune to sieges
   - Disadvantages
     - Residents cannot receive nation-military ranks. 
     - Residents are afflicted by 'war allergy' if they enter a siege zone. 
-    - Nation choice is more restricted, and depends on nearby 'Guardian Towns'. A town qualifies as a Guardian Town if it is a nation member, non-peaceful, open, within 75 townblocks of the peaceful town, and has 30 plots or more. Nation choice works as follows for the peaceful town:
-      - If there are no guardian towns nearby - Town has free choice of nation.
-      - If there are guardian town(s) nearby, and 1 or more are NOT under siege - Town must choose the nation of one of those towns.
-      - If there are guardian town(s) nearby, and all are under siege - Town must be nationless.
+    - The town may get "peacefully occupied", depending on nearby 'Guardian Towns'. A town qualifies as a Guardian Town if it is a nation member, non-peaceful, open, within 75 townblocks of the peaceful town, and has 30 plots or more. Peaceful occupation works as follows:
+      - If there are no guardian towns nearby - Town will not get occupied.
+      - If the largest nearby guardian town is from its home nation - Town will not be occupied
+      - If the largest nearby guardian town is from a different nation - Town will be occupied
 
 (Admin)
 * Reload the SiegeWar config & language files - `/swa reload`.
@@ -118,12 +138,15 @@
      - Create a moderated rule banning fall traps e.g. "no pits more than 5 blocks deep in the siegezone".
      - Enable the `war.siege.switches.trap_warfare_mitigation_enabled` config setting, in combination with a moderated rule banning trap creation *before* placing the siege banner.
 3. Prevent Town-Claim-Surrounding
-   - With siegewar, a town has complete immunity if it gets completely surrounded by the claims of another town.
+   - A town has complete immunity if it gets completely surrounded by the claims of another town.
    - Have rules in place to prevent this before the system is enabled
    - Example: "If you wish to surround a town with another town, the inner one must be peaceful."
-4. Know the basics of the system
+4. Prevent inaccessible attack sieges
+   - For both revolt and liberation sieges, the attacker may be either the town itself, or friendly to the town.
+   - Have rules in place to prevent the attacker starting the siege in an inaccessible place (e.g. in the middle of a walled town)
+5. Know the basics of the system
    - Be familiar with the basic features, actions, and commands of the system, as detailed in the the [User Guide](#features)
-5. Be aware of common issues
+6. Be aware of common issues
    - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
 ### NOTE ON SPECIFIC VALUES SHOWN ON THIS PAGE
