@@ -19,7 +19,7 @@
     - Then Battle Points and Banner Control are wiped, and blocked, for the next 10 minutes (so everybody can take break from fighting).
 * Max siege duration is 3 days 
    - This is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players.
-   - Town structures & stored items remain safe during this time (because town perm protections are unaffected.
+   - Town structures & stored items remain safe during this time (because the only perm affected is PVP).
    - At the end of the max siege duration, if the Siege Balance is positive, the attacker wins the siege; if the Siege Balance is zero or negative, the defender wins the siege.
    - Sieges can also be ended early, if the attacker Abandons, or the defender Surrenders. 
 * After a siege ends:
@@ -43,10 +43,11 @@
 * Soldiers have two extra sources of income.
   - For each plunder, every soldier in the victorious army will receive a share based on how much they contributed to the siege.
   - If the nation decides to make a military salary payment, every soldier in the nation will receive a share based on their military rank.
-* Peaceful Towns can opt out of war. 
-  - By toggling peaceful, a town receives immunity from siege attacks. In return, its can get peacefully occupied, and its residents suffer from 'war allergy' if they approach a siege zone.
-* Peaceful Nations can opt out of war. 
-  - By toggling peaceful in all its towns, a nation can go completely peaceful.
+* Peacefulness:
+  * Peaceful Towns can opt out of war. 
+    - By toggling peaceful, a town receives immunity from siege attacks. In return, its can get peacefully occupied, and its residents suffer from 'war allergy' if they approach a siege zone.
+  * Peaceful Nations can opt out of war. 
+    - By toggling peaceful in all its towns, a nation can go completely peaceful.
 
 ## ACTIONS 
 * **Map Sneak** - As a player, to disappear from the dynmap, for military stealth tactics or even just resource gathering, 'Dual Yield' any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows. This is particularly useful if your server does not allow invisibility potions, or just as a cheaper option.
@@ -101,9 +102,9 @@
     - Residents cannot receive nation-military ranks. 
     - Residents are afflicted by 'war allergy' if they enter a siege zone. 
     - The town may get "peacefully occupied", depending on nearby 'Guardian Towns'. A town qualifies as a Guardian Town if it is a nation member, non-peaceful, open, within 75 townblocks of the peaceful town, and has 30 plots or more. Peaceful occupation works as follows:
-      - If there are no guardian towns nearby - Town will not get occupied.
-      - If the largest nearby guardian town is from its home nation - Town will not be occupied
-      - If the largest nearby guardian town is from a different nation - Town will be occupied
+      - If there are no guardian towns nearby - town will not be occupied.
+      - If the largest nearby guardian town is from its home nation - town will not be occupied
+      - If the largest nearby guardian town is from a different nation - town will be peacefully occupied
 
 (Admin)
 * Reload the SiegeWar config & language files - `/swa reload`.
