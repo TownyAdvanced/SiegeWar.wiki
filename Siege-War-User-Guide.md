@@ -144,7 +144,8 @@
    - Example: "If you wish to surround a town with another town, the inner one must be peaceful."
 4. Prevent inaccessible attack sieges
    - For both revolt and liberation sieges, the attacker may be either the town itself, or friendly to the town.
-   - Have rules in place to prevent the attacker starting the siege in an inaccessible place (e.g. in the middle of a walled town)
+   - Thus the attacker can technically choose a very inaccessible siege location (e.g. in the middle of a walled town).
+   - Have rules in place to prevent this.
 5. Know the basics of the system
    - Be familiar with the basic features, actions, and commands of the system, as detailed in the the [User Guide](#features)
 6. Be aware of common issues
