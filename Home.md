@@ -15,7 +15,7 @@
 - Siege War is completely non-destructive to towns AND nations (out of the box). 
   - Full list of effects:
     - Mid-Siege:
-      - PVP enabled in the town.
+      - PVP is enabled in the town.
       - The town cannot recruit or claim.
       - Only residents can spawn into the town.
     - Post-Siege Capture:
