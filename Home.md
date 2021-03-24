@@ -8,15 +8,15 @@
 - Siege War is a minimally destructive, war-on-demand system, focusing on geo-politics.
 - Siege War allows attacks on towns (whether in-nation or not-in-nation) by nations. These attacks are known as 'Sieges'
 - Siege War is (out-of-the-box), completely non-destructive to towns AND nations:
-  - **Capture**: A town can be captured after being defeated in a siege.
+  - Capture: A town can be captured after being defeated in a siege.
     - It will not be moved from its home nation. 
     - The only effects are:
       - The occupying nation now uses the town to calculate its bonus plots.
       - The `/n list` now counts the town as belonging to the occupying nation.
       - The Towny-Dynmap now displays the town with the occupying nation's colours.
-  - **Plunder**: A town can be plundered after being defeated in a siege.
-    - The victor will take some money. 
-    - However even if the town runs out of money it will not be destroyed, but rather set to a 'bankrupt' state, where the town cannot recruit, claim, or build until the debt is repaid.
+  - Plunder: A town can be plundered after being defeated in a siege.
+    - The plundering nation will steal this money from the town bank. 
+    - However, even if the town runs out of money it will not be destroyed, but rather set to a 'bankrupt' state, where the town cannot recruit, claim, or build until the debt is repaid.
 - Optionally, Siege War can be configured to be more destructive by:
   - Enabling the native Siege War integration with the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin. This integration enables fun exchanges of high-calibre gunfire between siege opponents, while ensuring that town residents still remain fully in control of when in-town explosions are allowed.
   - Disabling the Bankruptcy feature. This will cause towns which cannot afford their plunder costs to fall into a Ruined state, where town structures can be destroyed and items stolen from chests.
