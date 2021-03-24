@@ -18,9 +18,10 @@
       - PVP is enabled in the town.
       - The town cannot recruit or claim.
       - Only residents can spawn into the town.
-    - Post-Siege Capture:
+    - Post-Siege Invasion:
       - Allowed once if a nation has defeated the town.
       - The town will **not** be moved from its home nation. 
+      - Invasion puts the town into an occupied state.  
       - Occupation effects:
         - The occupying nation now uses the town to calculate its bonus plots.
         - The `/n list` now counts the town as belonging to the occupying nation.
