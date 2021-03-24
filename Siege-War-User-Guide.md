@@ -1,7 +1,7 @@
 ## FEATURES 
 * Siege War allows attacks known as "Sieges".
 * A siege starts when a player places a coloured banner (the **Siege Banner**) outside a target town.
-* The type of siege depends on the scenario. There are 4 siege-types:
+* The type of siege depends on the scenario. There are 4 types of sieges:
     - Enemy king outside unoccupied town - **Conquest**.
     - King outside occupied town - **Liberation**.
     - Town mayor outside occupied town - **Revolt**. 
