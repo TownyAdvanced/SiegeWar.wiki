@@ -9,7 +9,7 @@ Index:
    - Enable "bankruptcy" ... ensures towns don't get deleted or ruined if they are plundered.
    - Enable "do_bankrupt_towns_pay_nation_tax" ... ensures town's can't escape occupation simply by going bankrupt  
    - Enable "town_ruins" ... ensures mayors cannot escape occuption via 'delete + refound'.
-   - Setup some town & claim refunds to avoid migrating mayors arranging to have their own towns attacked and plundered just to reclaim the setup costs.
+   - Setup some town & claim refunds, to avoid encouraging migrating mayors to have their own towns attacked and plundered just to reclaim the setup costs.
 3. Stop your server.
 4. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop into your server plugins folder.
 5. Start your server (This will generate the SiegeWar config.yml file).
@@ -73,7 +73,7 @@ Index:
 ### Supporting Plugins
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 
    - If you have the Dynmap plugin deployed on your server, SiegeWar will automatically integrate with it, by showing little "fire" icons on the map, at the position of each siege banner. If the user hovers over, or clicks, one of the icons, informative siege information will be displayed.
-   - If any players are contesting a siege (via banner control or kills), the usual siege map icon turns into a "crossed swords" icon indicating that a battle is taking place.
+   - If any players are contesting a siege (via banner control or kills), the fire icon turns into a "crossed swords" icon indicating that a battle is taking place.
 - [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny/releases)
    - You must have Dynmap-Towny version 0.85+ for this integration to work.
    - If you have TownyDynmap 0.85+ deployed, Siegewar will automatically integrate with it, by:
