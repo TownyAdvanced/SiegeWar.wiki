@@ -69,13 +69,19 @@
     - Multiple players can use the same method to get onto the **Banner Control List**. 
     - Your team will automatically gets 30 Battle Points every minute for each player on the list. 
     - If a team steals battle control from the opposing team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the number battle points the enemy earned from capping the banner.
-* Win Battle - Be the team with the highest Battle Points when the current battle session ends. The winner gets their Battle Points applied to the Siege Balance (added for attacker; subtracted for defender).
-* Win Siege - When the **Siege Victory Timer** hits 0, if the Siege Balance is negative, the defender wins; if the Siege Balance is positive, the attacker wins.
-* Plunder town - As a nation king or general, after the siege is won, place a chest in the wilderness close to the town. This action will rob the town of $40/plot. 
+* Win Battle - Be the team with the highest Battle Points when the current battle session ends. 
+   - The winner gets their Battle Points applied to the Siege Balance (added for attacker; subtracted for defender).
+   - The loser's Battle Points are lost.
+* Win Siege - When the **Siege Victory Timer** hits 0:
+  - If the Siege Balance is negative, the defender wins.
+  - If the Siege Balance is positive, the attacker wins.
+* Plunder town - As a nation king or general, after the siege is won, place a chest in the wilderness close to the town.
+  - This action will rob the town of $40/plot. 
   - The plunder is divided between the nation bank, and the soldiers who contributed to the attack, at a ratio of 3:1
   - Soldiers contributions are measured by banner control - a soldier receives exactly one share if they gain banner control at least once during a battle.
-* Invade town - As a siege-winning king/general, place a coloured banner in the wilderness close to the town. This action will invade the town, setting the nation to be its occupier.
-  - The town remains a full part of the home nation, with the exception of the following areas, where it is counted as part of the occupying nation:       
+* Invade town - As a siege-winning king/general, place a coloured banner in the wilderness close to the town. 
+  - This action will invade the town, setting the nation to be its occupier.
+  - The town remains as a full part of the home nation, with the exception of the following areas, where it is counted as part of the occupying nation:       
     - bonus plots contributions
     - /n list rankings
     - dynmap town colour
