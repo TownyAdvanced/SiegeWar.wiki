@@ -14,9 +14,10 @@
 * Sieges last 3 days (max)
    - This duration is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players.
    - Town structures & stored items remain safe during this time (because the only perm affected is PVP).
-   - At the end of the max siege duration, if the Siege Balance is positive, the attacker wins the siege; if the Siege Balance is zero or negative, the defender wins the siege.
    - Sieges can also be ended early, if the attacker Abandons, or the defender Surrenders. 
-* After a siege ends:
+* Winning a Siege:
+   - At the end of the siege, if the Siege Balance is positive, the attacker wins the siege; if the Siege Balance is zero or negative, the defender wins the siege.
+* Post-Siege Effects:
   * Some immunities become active:
     - The town received siege immunity for x3 times the duration of the siege
     - The town receives revolt immunity for 0.75 times the duration of the siege immunity
