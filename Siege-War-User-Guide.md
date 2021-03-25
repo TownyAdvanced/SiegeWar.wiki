@@ -101,10 +101,18 @@
   - Disadvantages:
     - Residents cannot receive nation-military ranks. 
     - Residents are afflicted by 'war allergy' if they enter a siege zone. 
-    - The town may get "peacefully occupied", depending on nearby 'Guardian Towns'. A town qualifies as a Guardian Town if it is a nation member, non-peaceful, open, within 75 townblocks of the peaceful town, and has 30 plots or more. Peaceful occupation works as follows:
+    - The town may get "peacefully occupied", depending on nearby 'Guardian Towns'. 
+    - A town qualifies as a Guardian Town if it:
+      - Is not peaceful.
+      - Is not occupied.
+      - Is open.
+      - Is a nation member.
+      - Is within 75 townblocks of the peaceful town.
+      - Has 30 plots or more. 
+    - Peaceful occupation works as follows:
       - If there are no guardian towns nearby - town will not be occupied.
-      - If the largest nearby guardian town is from its home nation - town will not be occupied
-      - If the largest nearby guardian town is from a different nation - town will be peacefully occupied
+      - If the largest unsieged nearby guardian town is from its home nation - town will not be occupied.
+      - If the largest unsieged nearby guardian town is from a different nation - town will be peacefully occupied.
    - Warning:
      - When a town returns from peacefulness, any occupier it had prior to the peacefulness is restored.
      - Thus the feature cannot be used to 'wash away' occupation without a fight (via going peaceful then back).
