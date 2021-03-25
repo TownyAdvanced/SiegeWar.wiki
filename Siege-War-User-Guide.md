@@ -1,11 +1,7 @@
 ## FEATURES 
 * Siege War allows attacks known as "Sieges".
-* A siege starts when a player places a coloured banner (the **Siege Banner**) outside a target town.
-* The type of siege depends on the scenario. There are 4 types of sieges:
-    - Enemy king outside unoccupied town - **Conquest**.
-    - King outside occupied town - **Liberation**.
-    - Town mayor outside occupied town - **Revolt**. 
-    - King outside a town the nation occupies - **Suppression**. 
+* A siege starts when a player places a coloured banner (the **Siege Banner**) outside a town.
+* The type of siege depends on the scenario. There are 4 types of sieges: **Conquest**, **Liberation**, **Revolt**, and **Suppression**. 
 * Players win sieges by winning **Battles**.
   * For a Battle to start, a **Battle Session** must be active. Battle sessions start at 10 minutes past the hour, and last 50 minutes.
   * Once players start to contest a siege, a Battle starts.
