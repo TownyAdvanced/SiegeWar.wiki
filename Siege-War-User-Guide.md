@@ -5,7 +5,7 @@
    * Sieges last 3 days (max)
      - This duration is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players.
      - Town structures & stored items remain safe during this time (because the only perm affected is PVP).
-     - Sieges can also be ended early, if the attacker Abandons, or the defender Surrenders. 
+     - Sieges can be ended early, if the attacker Abandons, or the defender Surrenders. 
 * Battles
   * Players win sieges by winning **Battles**.
   * For a Battle to start, a **Battle Session** must be active. Battle sessions start at 10 minutes past the hour, and last 50 minutes.
