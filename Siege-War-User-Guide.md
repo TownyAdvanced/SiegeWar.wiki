@@ -11,8 +11,8 @@
     - The team with the highest Battle Points wins the Battle
     - Then their Battle Points are applied to the **Siege Balance** (added for attacker; subtracted for defender).
     - Then Battle Points and Banner Control are wiped, and blocked, for the next 10 minutes (so everybody can take break from fighting).
-* Max siege duration is 3 days 
-   - This is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players.
+* Sieges last 3 days (max)
+   - This duration is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players.
    - Town structures & stored items remain safe during this time (because the only perm affected is PVP).
    - At the end of the max siege duration, if the Siege Balance is positive, the attacker wins the siege; if the Siege Balance is zero or negative, the defender wins the siege.
    - Sieges can also be ended early, if the attacker Abandons, or the defender Surrenders. 
