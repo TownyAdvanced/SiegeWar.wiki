@@ -123,6 +123,8 @@
 * Set Siege Balance - `/swa siege [town name] setbalance [balance]`.
 * Set the siege plundered flag - `/swa siege[town name] setplundered [true/false]`.
 * Set the siege captured flag - `/swa town [town name] setcaptured [true/false]`.
+* Set a town occupier - `swa town [town name] setoccupier [nation name]`.
+* Remove a town occupier - `swa town [town name] removeoccupier`.
 
 ## ADMIN GUIDE
 1. Follow the Installation Guide
