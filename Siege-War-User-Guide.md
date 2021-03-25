@@ -74,7 +74,11 @@
 * Plunder town - As a nation king or general, after the siege is won, place a chest in the wilderness close to the town. This action will rob the town of $40/plot. 
   - The plunder is divided between the nation bank, and the soldiers who contributed to the attack, at a ratio of 3:1
   - Soldiers contributions are measured by banner control - a soldier receives exactly one share if they gain banner control at least once during a battle.
-* Capture town - As an nation king or general, after the siege is won, place a coloured banner in the wilderness close to the town. This action will invade the town, setting the nation to be its occupier.
+* Invade town - As a siege-winning king/general, place a coloured banner in the wilderness close to the town. This action will invade the town, setting the nation to be its occupier.
+  - The town remains a full part of the home nation, with the exception of the following areas, where it is counted as part of the occupying nation:       
+    - bonus plots contributions
+    - /n list rankings
+    - dynmap town colour
 * Abandon attack - As a siege attacker (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close to the town.
 * Surrender town - As a siege defender (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close the the town.
 
