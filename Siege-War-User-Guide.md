@@ -77,9 +77,7 @@
 * Abandon attack - As a siege attacker (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close to the town.
 * Surrender town - As a siege defender (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close the the town.
 
-## COMMANDS
-
-(Player Commands)
+## PLAYER COMMANDS
 * View Information:
   - Siege - `/sw hud [town name]` - Toggle a convenient HUD on/off, to monitor the progress of a particular siege.
   - Town - `/t` or `/t here` or `/t [town name]` - Check if the given town is under siege, and view detailed information about the siege (if any).
@@ -117,7 +115,7 @@
      - When a town returns from peacefulness, any occupier it had prior to the peacefulness is restored.
      - Thus the feature cannot be used to 'wash away' occupation without a fight (i.e. by toggling peaceful then non-peaceful).
 
-(Admin Commands)
+## ADMIN COMMANDS
 * Reload the SiegeWar config & language files - `/swa reload`.
 * Set siege immunities - `/swa immuity [alltowns/nation/town] ...`
 * End a siege (Siege ends, and winner is decided by current Siege Balance) - `/swa siege [town name] end`.
