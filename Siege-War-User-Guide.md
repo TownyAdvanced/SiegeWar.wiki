@@ -1,7 +1,13 @@
 ## FEATURES 
-* Siege War allows attacks known as "Sieges".
-* A siege starts when a player places a coloured banner (the **Siege Banner**) outside a town.
-* Players win sieges by winning **Battles**.
+* Sieges
+  * Siege War allows attacks known as "Sieges".
+  * A siege starts when a player places a coloured banner (the **Siege Banner**) outside a town.
+   * Sieges last 3 days (max)
+     - This duration is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players.
+     - Town structures & stored items remain safe during this time (because the only perm affected is PVP).
+     - Sieges can also be ended early, if the attacker Abandons, or the defender Surrenders. 
+* Battles
+  * Players win sieges by winning **Battles**.
   * For a Battle to start, a **Battle Session** must be active. Battle sessions start at 10 minutes past the hour, and last 50 minutes.
   * Once players start to contest a siege, a Battle starts.
   * Players gain **Battle Points** by holding the ground within 16 blocks of the Siege Banner (the **Timed Point Zone**), and/or by killing enemy soldiers within 150 blocks of the Siege Banner (the **Siege Zone**).
@@ -11,31 +17,28 @@
     - The team with the highest Battle Points wins the Battle
     - Then their Battle Points are applied to the **Siege Balance** (added for attacker; subtracted for defender).
     - Then Battle Points and Banner Control are wiped, and blocked, for the next 10 minutes (so everybody can take break from fighting).
-* Sieges last 3 days (max)
-   - This duration is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players.
-   - Town structures & stored items remain safe during this time (because the only perm affected is PVP).
-   - Sieges can also be ended early, if the attacker Abandons, or the defender Surrenders. 
-* Winning a Siege:
-   - At the end of the siege, if the Siege Balance is positive, the attacker wins the siege; if the Siege Balance is zero or negative, the defender wins the siege.
-* Post-Siege Effects:
-  * Some immunities become active:
-    - The town received siege immunity for x3 times the duration of the siege
-    - The town receives revolt immunity for 0.75 times the duration of the siege immunity
-  * Plunder might be possible:
-    - In Conquest, Liberation, & Suppression sieges, the attacker must win to have this option.
-    - In Revolt sieges, the defender must win to have this option.
-    - Plunder transfers money from the town to its opponent nation.
-    - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
-  * Invasion might be possible:
-    - This option is only available in Conquest and Liberation sieges, if the attacker wins
-    - By invading, a nation becomes the occupier of the town.
-    - An occupied town will be counted as part of the nation for the following purposes:
-      - Nation bonus plots.
-      - /n list ranking.
-      - Dynmap-Towny town colour. 
-  * A town might be immediately released from occupation:
-    - This only occurs if a Revolt or Liberation siege is won by the attackers.
-* Soldiers have two extra sources of income.
+* Determining the siege winner
+   - The siege winner is determined when the siege ends.
+   - If the Siege Balance is positive, the attacker wins the siege.
+   - If the Siege Balance is zero or negative, the defender wins the siege.
+* Invasion & Plunder
+   - If a nation wins a siege, invasion and/or plunder might be possible.
+   - Plunder:
+     - In Conquest, Liberation, & Suppression sieges, the attacker must win to have this option.
+     - In Revolt sieges, the defender must win to have this option.
+     - Plunder transfers money from the town to its opponent nation.
+     - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
+   - Invasion:
+     - This option is only available in Conquest and Liberation sieges, if the attacker wins
+     - By invading, a nation becomes the occupier of the town.
+     - The town remains as a full part of the home nation, with the exception of the following areas, where it is counted as part of the occupying nation:       
+       - bonus plots contributions
+       - /n list rankings
+       - dynmap town colour
+* Post-Siege Immunities:
+  - The town received siege immunity for x3 times the duration of the siege
+  - The town receives revolt immunity for 0.75 times the duration of the siege immunity
+* Soldier Income Sources:
   - For each plunder, every soldier in the victorious army will receive a share based on how much they contributed to the siege.
   - If the nation decides to make a military salary payment, every soldier in the nation will receive a share based on their military rank.
 * Peacefulness:
