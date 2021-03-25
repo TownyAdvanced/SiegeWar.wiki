@@ -50,10 +50,15 @@
     - By toggling peaceful in all its towns, a nation can go completely peaceful.
 
 ## ACTIONS 
-* **Map Sneak** - As a player, to disappear from the dynmap, for military stealth tactics or even just resource gathering, 'Dual Yield' any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows. This is particularly useful if your server does not allow invisibility potions, or just as a cheaper option.
-* Attack town - As a king or general, place a coloured banner in the wilderness close to a town. 
-  - This action will initiate a new siege on the town. 
-  - $20/plot will be deposited into a **War Chest**, which will be automatically recovered by the siege winner. 
+* **Map Sneak** - To disappear from the dynmap, for military stealth tactics or even just resource gathering, 'Dual Yield' any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows. This is particularly useful if your server does not allow invisibility potions, or just as a cheaper option.
+* Start Siege - Place a coloured banner in the wilderness close to a town. 
+  - This action will initiate a new siege on the town.
+  - The type of siege depends on the scenario:
+    - Enemy king outside unoccupied town - **Conquest**.
+    - King outside occupied town - **Liberation**.
+    - Town mayor outside occupied town - **Revolt**. 
+    - King outside a town the nation occupies - **Suppression**.  
+  - In all sieges except Revolt, the attacker deposits $20/plot into a **War Chest**, which will be automatically recovered by the siege winner. 
   - Each nation can have a maximum of 3 attack sieges at any one time.
   - New towns, recently besieged towns, and Peaceful Towns cannot be attacked.
   - While under siege, a town has PVP forced-on, cannot recruit new residents, cannot claim/unclaim land, and only residents can spawn there.
