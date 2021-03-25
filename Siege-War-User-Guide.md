@@ -162,5 +162,5 @@
 6. Be aware of common issues
    - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
-### NOTE ON SPECIFIC VALUES SHOWN ON THIS PAGE
-- Any specific values shown on this page (e.g. 30%, 2, 500)  are just defaults - Almost all values can be modified in the config.yml file, to suit individual servers.
+### NOTE ON VALUES SHOWN IN THIS GUIDE
+- Any specific values shown on this page (e.g. 30%, 2, 70)  are just defaults - Almost all values can be modified in the config.yml file, to suit individual servers.
