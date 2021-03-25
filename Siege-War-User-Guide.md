@@ -22,8 +22,8 @@
    - If the Siege Balance is positive, the attacker wins the siege.
    - If the Siege Balance is zero or negative, the defender wins the siege.
 * Invasion & Plunder
-   - If a nation wins a siege, it might be possible to Plunder and/or Invade.
-   - Invasion:
+   - If a nation wins a siege, it might be possible to Invade and/or Plunder.
+   - Invade:
      - This option is available in Conquest and Liberation sieges, if the attacker wins
      - By invading, a nation becomes the occupier of the town.
      - The town remains as a full part of the home nation, with the exception of the following areas, where it is counted as part of the occupying nation:       
