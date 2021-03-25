@@ -1,6 +1,6 @@
 ## FEATURES 
 * Sieges
-  * Siege War allows attacks known as "Sieges".
+  * Siege War allows attacks known as **Sieges**.
   * A siege starts when a player places a coloured banner (the **Siege Banner**) outside a town.
    * Sieges last 3 days (max)
      - This duration is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players.
