@@ -22,19 +22,19 @@
    - If the Siege Balance is positive, the attacker wins the siege.
    - If the Siege Balance is zero or negative, the defender wins the siege.
 * Invasion & Plunder
-   - If a nation wins a siege, invasion and/or plunder might be possible.
-   - Plunder:
-     - In Conquest, Liberation, & Suppression sieges, the attacker must win to have this option.
-     - In Revolt sieges, the defender must win to have this option.
-     - Plunder transfers money from the town to its opponent nation.
-     - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
+   - If a nation wins a siege, it might be possible to Plunder and/or Invade.
    - Invasion:
-     - This option is only available in Conquest and Liberation sieges, if the attacker wins
+     - This option is available in Conquest and Liberation sieges, if the attacker wins
      - By invading, a nation becomes the occupier of the town.
      - The town remains as a full part of the home nation, with the exception of the following areas, where it is counted as part of the occupying nation:       
        - bonus plots contributions
        - /n list rankings
        - dynmap town colour
+   - Plunder:
+     - This option is available in Conquest, Liberation, & Suppression sieges, if the attacker wins.
+     - This option is available in Revolt siege, if the defender wins.
+     - Plunder transfers money from the town to its opponent nation.
+     - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
 * Post-Siege Immunities:
   - The town received siege immunity for x3 times the duration of the siege
   - The town receives revolt immunity for 0.75 times the duration of the siege immunity
@@ -83,10 +83,6 @@
   - Soldiers contributions are measured by banner control - a soldier receives exactly one share if they gain banner control at least once during a battle.
 * Invade town - As a siege-winning king/general, place a coloured banner in the wilderness close to the town. 
   - This action will invade the town, setting the nation to be its occupier.
-  - The town remains as a full part of the home nation, with the exception of the following areas, where it is counted as part of the occupying nation:       
-    - bonus plots contributions
-    - /n list rankings
-    - dynmap town colour
 * Abandon attack - As a siege attacker (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close to the town.
 * Surrender town - As a siege defender (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close the the town.
 
