@@ -101,7 +101,7 @@
   - Disadvantages:
     - Residents cannot receive nation-military ranks. 
     - Residents are afflicted by 'war allergy' if they enter a siege zone. 
-    - The town may get **peacefully occupied**, depending on nearby 'Guardian Towns'. 
+    - The town may get **peacefully occupied**, depending on nearby **Guardian Towns**. 
       - A town qualifies as a Guardian Town if it:
         - Is not peaceful.
         - Is not occupied.
@@ -113,9 +113,9 @@
         - If there are no guardian towns nearby - town will not be occupied.
         - If the largest unsieged nearby guardian town is from its home nation - town will not be occupied.
         - If the largest unsieged nearby guardian town is from a different nation - town will be peacefully occupied.
-   - Warning:
+   - NOTE:
      - When a town returns from peacefulness, any occupier it had prior to the peacefulness is restored.
-     - Thus the feature cannot be used to 'wash away' occupation without a fight (via going peaceful then back).
+     - Thus the feature cannot be used to 'wash away' occupation without a fight (i.e. by toggling peaceful then non-peaceful).
 
 (Admin)
 * Reload the SiegeWar config & language files - `/swa reload`.
