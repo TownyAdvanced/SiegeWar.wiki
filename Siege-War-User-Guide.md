@@ -101,7 +101,7 @@
   - Disadvantages:
     - Residents cannot receive nation-military ranks. 
     - Residents are afflicted by 'war allergy' if they enter a siege zone. 
-    - The town may get "peacefully occupied", depending on nearby 'Guardian Towns'. 
+    - The town may get **peacefully occupied**, depending on nearby 'Guardian Towns'. 
       - A town qualifies as a Guardian Town if it:
         - Is not peaceful.
         - Is not occupied.
