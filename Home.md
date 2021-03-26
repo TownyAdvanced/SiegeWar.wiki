@@ -26,6 +26,7 @@
         - The occupying nation now uses the town to calculate its bonus plots.
         - The `/n list` now counts the town as belonging to the occupying nation.
         - The Towny-Dynmap now displays the town with the occupying nation's colours.
+        - If the town is a guardian town, it is counted as belonging to the occupying nation.
     - Post-Siege Plunder:
       - Allowed once if a nation has defeated the town.
       - The plundering nation will steal this money from the town bank. 
