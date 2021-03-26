@@ -45,7 +45,7 @@
 * Peacefulness:
   * Peaceful Towns can opt out of war. 
     - By toggling peaceful, a town receives immunity from siege attacks. 
-    - In return, its can get peacefully occupied, and its residents suffer from **war sickness** if they approach a siege zone.
+    - In return, its can get **peacefully occupied**, and its residents suffer from **war sickness** if they approach a siege zone.
   * Peaceful Nations can opt out of war. 
     - By toggling peaceful in all its towns, a nation can go completely peaceful.
 
@@ -108,13 +108,12 @@
   - Advantages:
     - The town is immune to sieges
   - Disadvantages:
-    - Residents cannot receive nation-military ranks. 
     - Residents are afflicted by war sickness if they enter a siege zone. 
-    - The town may get **peacefully occupied**, depending on nearby **Guardian Towns**. 
+    - Residents cannot receive nation-military ranks. 
+    - The town may get peacefully occupied, depending on nearby **Guardian Towns**. 
       - A town qualifies as a Guardian Town if it:
         - Is not peaceful.
-        - Is open.
-        - Is a nation member.
+        - Has a home nation OR occupier nation.
         - Is within 75 townblocks of the peaceful town.
         - Has 30 plots or more. 
       - Peaceful occupation works as follows:
