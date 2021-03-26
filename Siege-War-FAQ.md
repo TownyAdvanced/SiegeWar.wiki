@@ -5,13 +5,13 @@ Should I leave the "Keep Inventory with Degrade on Siege Death" feature enabled 
 
 A.
 Yes, it is enabled out-of-the-box, and recommended, for 3 reasons:
- - Server Balance
+ 1. Server Balance
    - On a Towny server, dropping a God-Set during a war, is not the same as dropping it on a Survival server.
    - This is because that God-Set is taken by a geopolitical enemy, not by some random passer-by.
    - Thus, strong nations can "snowball", while weak ones get left in the dust.
    - This is a well recognized effect on Factions servers, leading to the inevitability of one nation becoming the "winner", 
       and every else "vibing until a reset".
- - Player Happiness from Siege Costs/Benefits
+ 2. Player Happiness from Siege Costs/Benefits
    - Feature enabled:
      - Strong players/nations are moderately happy. They get regular public victory announcements, plus plunder at the end of attack-sieges.
      - Weak players/nations are moderately happy. They get regularly defeated in battles, but they get to keep their prized God-Sets, allowing them a chance to continue competing in sieges and geopolitics.
@@ -19,7 +19,7 @@ Yes, it is enabled out-of-the-box, and recommended, for 3 reasons:
      - Strong players/nations are very happy. They get regular influxes of God-Sets from defeated opponents. snowballing their nations to complete dominance.
      - Weak players/nations are very unhappy. They constantly lose God-Sets to snowballed opposition, ultimately losing all ability to compete in sieges or geopolitics. Be wary of self-serving assertions from dedicated players who may insist that casual players can quickly and easily replace their God-Sets. This is rarely the case. If you are unsure, survey your casual players on the matter.
    - Key Point: **You cannot make one group *very* happy without making the other group *very* unhappy**. It is recommended to strike a balance and keep both groups moderately happy, by using the default settings.
- - Total Daily Combat Duration
+ 3. Total Daily Combat Duration
    - If inventory were to be kept with a very low degradation rate, combat might last on and off the whole day.
      - For example, if the degradation rate were 10%, each player could die 9 times before they had to take a break and go find another God Set.
      - Thus the default degradation rate is 20%, allowing each player to die just 4 times before having to take a break.
