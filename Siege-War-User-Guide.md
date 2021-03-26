@@ -30,6 +30,7 @@
        - bonus plots contributions
        - /n list rankings
        - dynmap town colour
+       - guardian town effects
    - Plunder:
      - This option is available in Conquest, Liberation, & Suppression sieges, if the attacker wins.
      - This option is available in Revolt siege, if the defender wins.
@@ -111,7 +112,6 @@
     - The town may get **peacefully occupied**, depending on nearby **Guardian Towns**. 
       - A town qualifies as a Guardian Town if it:
         - Is not peaceful.
-        - Is not occupied.
         - Is open.
         - Is a nation member.
         - Is within 75 townblocks of the peaceful town.
