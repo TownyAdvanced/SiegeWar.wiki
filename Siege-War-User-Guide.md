@@ -44,7 +44,8 @@
   - If the nation decides to make a military salary payment, every soldier in the nation will receive a share based on their military rank.
 * Peacefulness:
   * Peaceful Towns can opt out of war. 
-    - By toggling peaceful, a town receives immunity from siege attacks. In return, its can get peacefully occupied, and its residents suffer from 'war allergy' if they approach a siege zone.
+    - By toggling peaceful, a town receives immunity from siege attacks. 
+    - In return, its can get peacefully occupied, and its residents suffer from **war sickness** if they approach a siege zone.
   * Peaceful Nations can opt out of war. 
     - By toggling peaceful in all its towns, a nation can go completely peaceful.
 
@@ -108,7 +109,7 @@
     - The town is immune to sieges
   - Disadvantages:
     - Residents cannot receive nation-military ranks. 
-    - Residents are afflicted by 'war allergy' if they enter a siege zone. 
+    - Residents are afflicted by war sickness if they enter a siege zone. 
     - The town may get **peacefully occupied**, depending on nearby **Guardian Towns**. 
       - A town qualifies as a Guardian Town if it:
         - Is not peaceful.
