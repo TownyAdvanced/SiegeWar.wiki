@@ -117,9 +117,10 @@
         - Is within 75 townblocks of the peaceful town.
         - Has 30 plots or more. 
       - Peaceful occupation works as follows:
-        - If there are no guardian towns nearby - town will not be occupied.
-        - If the largest unsieged nearby guardian town is from its home nation - town will not be occupied.
-        - If the largest unsieged nearby guardian town is from a different nation - town will be peacefully occupied.
+        - If there are no unsieged guardian towns nearby - town will not be occupied.
+        - If the largest unsieged nearby guardian town is unoccupied & from its home nation - town will not be occupied.
+        - If the largest unsieged nearby guardian town is unoccupied &  belonging to a foreign nation - town be peacefully occupied by that nation.
+        - If the largest unsieged nearby guardian town is occupied - town be peacefully occupied by the occupier nation.
    - NOTE:
      - When a town returns from peacefulness, any occupier it had prior to the peacefulness is restored.
      - Thus the feature cannot be used to 'wash away' occupation without a fight (i.e. by toggling peaceful then non-peaceful).
