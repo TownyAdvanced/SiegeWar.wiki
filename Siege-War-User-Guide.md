@@ -2,10 +2,16 @@
 * Sieges
   * Siege War allows attacks known as **Sieges**.
   * A siege starts when a player places a coloured banner (the **Siege Banner**) outside a town.
-   * Sieges last 3 days (max)
-     - This duration is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players.
-     - Town structures & stored items remain safe during this time (because the only perm affected is PVP).
-     - Sieges can be ended early, if the attacker Abandons, or the defender Surrenders. 
+  * Sieges last 3 days (max)
+    - This duration is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players.
+  * During a siege:
+    - Town structures & stored items remain safe (because the only perm which changes is PVP).
+    - The town is subject to negative affects. If a nation town was attacked, each home town in the nation is also subject to these effects:
+       - PVP forced on.
+       - No claiming/unclaiming.
+       - No recruiting.
+       - Only residents can spawn/teleport into the town.
+  * Sieges can be ended early, if the attacker Abandons, or the defender Surrenders. 
 * Battles
   * Players win sieges by winning **Battles**.
   * For a Battle to start, a **Battle Session** must be active. Battle sessions start at 10 minutes past the hour, and last 50 minutes.
