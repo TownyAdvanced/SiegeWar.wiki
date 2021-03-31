@@ -14,7 +14,7 @@
     - Suppression - _Nation attacks a town it occupies, to suppress rebel activity in the town._
 - Siege War, out-of-the-box, is completely non-destructive to towns & nations. 
   - Full list of effects:
-    - Mid-Siege Restrictions:
+    - Mid-Siege Debuffs:
       - PVP is enabled in the town.
       - The town cannot recruit or claim.
       - Only residents can spawn into the town.
