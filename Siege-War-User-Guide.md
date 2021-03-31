@@ -120,14 +120,16 @@
     - The town may get peacefully occupied, depending on nearby **Guardian Towns**. 
       - A town qualifies as a Guardian Town if it:
         - Is not peaceful.
+        - Is not sieged.
         - Has a home nation OR occupier nation.
         - Is within 75 townblocks of the peaceful town.
         - Has 30 plots or more. 
       - Peaceful occupation works as follows:
-        - If there are no unsieged guardian towns nearby - town will not be occupied.
-        - If the largest unsieged nearby guardian town is unoccupied & from its home nation - town will not be occupied.
-        - If the largest unsieged nearby guardian town is unoccupied &  belonging to a foreign nation - town be peacefully occupied by that nation.
-        - If the largest unsieged nearby guardian town is occupied - town be peacefully occupied by the occupier nation.
+        - If there are no guardian towns nearby - town will not be occupied.
+        - If there are guardian towns, nearby, the nation (or occupier if applicable) of the largest such town is considered the 'prevailing nation'.
+        - If the town is nationless, it will be occupied by the prevailing nation.
+        - If the prevailing nation is its home nation - town will not be occupied.
+        - If the prevailing nation is an enemy foreign nation - town will be peacefully occupied by that nation.
    - NOTE:
      - When a town returns from peacefulness, any occupier it had prior to the peacefulness is restored.
      - Thus the feature cannot be used to 'wash away' occupation without a fight (i.e. by toggling peaceful then non-peaceful).
