@@ -126,10 +126,10 @@
         - Has 30 plots or more. 
       - Peaceful occupation works as follows:
         - If there are no guardian towns nearby - town will not be occupied.
-        - If there are guardian towns, nearby, the nation (or occupier if applicable) of the largest such town is considered the 'prevailing nation'.
-        - If the town is nationless, it will be occupied by the prevailing nation.
-        - If the prevailing nation is its home nation - town will not be occupied.
-        - If the prevailing nation is an enemy foreign nation - town will be peacefully occupied by that nation.
+        - If there are guardian towns nearby, the nation (or occupier if applicable) of the largest such town is known as the 'prevailing nation'.
+        - If the town is nationless, the peaceful town will be occupied by the prevailing nation.
+        - If the prevailing nation is its home nation - the peaceful town will not be occupied.
+        - If the prevailing nation is an enemy foreign nation - the peaceful town will be peacefully occupied by the prevailing nation.
    - NOTE:
      - When a town returns from peacefulness, any occupier it had prior to the peacefulness is restored.
      - Thus the feature cannot be used to 'wash away' occupation without a fight (i.e. by toggling peaceful then non-peaceful).
