@@ -12,26 +12,11 @@
     - Liberation - _Nation attacks occupied town, to free town from occupation._
     - Revolt - _Town revolts against its occupier, to free town from occupation._
     - Suppression - _Nation attacks a town it occupies, to suppress rebel activity in the town._
-- Siege War, out-of-the-box, is completely non-destructive to towns & nations. 
-  - Full list of effects:
-    - Mid-Siege Debuffs:
-      - PVP is enabled in the town.
-      - The town cannot recruit or claim.
-      - Only residents can spawn into the town.
-    - Post-Siege Invasion:
-      - Allowed once if a nation has defeated the town.
-      - The town will **not** be moved from its home nation. 
-      - Invasion puts the town into an occupied state.  
-      - Occupation effects:
-        - The occupying nation now uses the town to calculate its bonus plots.
-        - The `/n list` now counts the town as belonging to the occupying nation.
-        - The Towny-Dynmap now displays the town with the occupying nation's colours.
-        - If the town is a guardian town, it is counted as belonging to the occupying nation.
-    - Post-Siege Plunder:
-      - Allowed once if a nation has defeated the town.
-      - The plundering nation will steal this money from the town bank. 
-      - However, even if the town runs out of money it will not be destroyed, but rather set to a 'bankrupt' state, where the town cannot recruit, claim, or build until the debt is repaid.
-- Optionally, Siege War can be configured to be more destructive by:
+- Siege War is completely non-destructive to towns & nations (unless the server deliberately changes settings):
+  - Towny perm protections do not change (with the exception of PVP being forced on during a siege).
+  - Towns do not get destroyed.
+  - Nations do not get destroyed.
+- Siege War can, optionally, be configured to be more destructive by:
   - Enabling the native Siege War integration with the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin. This integration enables fun exchanges of high-calibre gunfire between siege opponents, while ensuring that town residents still remain fully in control of when in-town explosions are allowed.
   - Disabling the Bankruptcy feature. This will cause towns which cannot afford their plunder costs to fall into a Ruined state, where town structures can be destroyed and items stolen from chests.
 - Siege War also comes with a 'Peacefulness' mechanic for towns which want to live in peace. This feature allows a town to become immune to sieges and taxes, in return for giving up some control over its nation choice, and causing its residents to experience 'War Allergy' if they approach a Siege Zone.
