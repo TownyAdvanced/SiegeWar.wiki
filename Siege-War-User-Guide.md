@@ -126,7 +126,7 @@
         - Has 30 plots or more. 
       - Peaceful occupation works as follows:
         - If there are no guardian towns nearby - town will not be occupied.
-        - If there are guardian towns nearby, the nation (or occupier if applicable) of the largest such town is known as the 'prevailing nation'.
+        - If there are guardian towns nearby, the nation (or occupier if applicable) of the largest such town is known as the **prevailing nation** in that local area.
         - If the town is nationless, the peaceful town will be occupied by the prevailing nation.
         - If the prevailing nation is its home nation - the peaceful town will not be occupied.
         - If the prevailing nation is an enemy foreign nation - the peaceful town will be peacefully occupied by the prevailing nation.
