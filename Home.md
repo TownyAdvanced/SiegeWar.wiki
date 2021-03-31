@@ -12,7 +12,7 @@
     - Liberation - _Nation attacks occupied town, to free town from occupation._
     - Revolt - _Town revolts against its occupier, to free town from occupation._
     - Suppression - _Nation attacks a town it occupies, to suppress rebel activity in the town._
-- Siege War is completely non-destructive to towns **and** nations (out of the box). 
+- Siege War, out-of-the-box, is completely non-destructive to towns **and** nations. 
   - Full list of effects:
     - Mid-Siege:
       - PVP is enabled in the town.
