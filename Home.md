@@ -19,7 +19,7 @@
 - Siege War can, optionally, be configured to be more destructive by:
   - Enabling the native Siege War integration with the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin. This integration enables fun exchanges of high-calibre gunfire between siege opponents, while ensuring that town residents still remain fully in control of when in-town explosions are allowed.
   - Disabling the Bankruptcy feature. This will cause towns which cannot afford their plunder costs to fall into a Ruined state, where town structures can be destroyed and items stolen from chests.
-- Siege War also comes with a 'Peacefulness' mechanic for towns which want to live in peace. This feature allows a town to become immune to sieges and taxes, in return for giving up some control over its nation choice, and causing its residents to experience 'War Allergy' if they approach a Siege Zone.
+- Siege War also comes with a 'Peacefulness' mechanic for towns and nations which want to live in peace. This feature allows a town and/or nation to become immune to siege attacks. In return, the town will be peacefully occupied automatically in some scenarios, and its residents experience "war sickness" if they approach siege zones.
 - Siege War facilitates on-demand attacks, but also gives defending players enough time to respond effectively (particularly casual and cross-timezone players). Thus, unless the defender surrenders or the attacker abandons, sieges last a moderate duration, typically 3 days.
 
 ***CORE MECHANICS***
