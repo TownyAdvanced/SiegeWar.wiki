@@ -7,10 +7,10 @@
   * During a siege:
     - Town structures & stored items remain safe (because the only perm which changes is PVP).
     - The town is subject to negative affects. If a nation town was attacked, each home town in the nation is also subject to these effects:
-       - PVP forced on.
        - No claiming/unclaiming.
        - No recruiting.
        - Only residents can spawn/teleport into the town.
+       - PVP forced on. (the town is exempt from this one if it is peaceful)
   * Sieges can be ended early, if the attacker Abandons, or the defender Surrenders. 
 * Battles
   * Players win sieges by winning **Battles**.
