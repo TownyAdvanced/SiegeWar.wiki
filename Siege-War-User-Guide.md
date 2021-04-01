@@ -10,7 +10,7 @@
        - No claiming/unclaiming.
        - No recruiting.
        - Only residents can spawn/teleport into the town.
-       - PVP forced on. (the town is exempt from this one if it is peaceful)
+       - PVP forced on. (_the town is exempt from this one if peaceful_)
   * Sieges can be ended early, if the attacker Abandons, or the defender Surrenders. 
 * Battles
   * Players win sieges by winning **Battles**.
