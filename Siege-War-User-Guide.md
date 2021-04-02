@@ -52,7 +52,7 @@
 * Post-Siege Immunities:
   - The besieged town receives siege immunity, for x3 times the duration of the siege
   - If a nation town was attacked, all home towns of that nation receive siege immunity, equal to 50% of the above. 
-  - The besieged town receives revolt immunity for 0.75 times the duration of the siege immunity
+  - The besieged town receives revolt immunity for 75% the duration of the siege immunity
 * Soldier Income Sources:
   - For each plunder, every soldier in the victorious army will receive a share based on how much they contributed to the siege.
   - If the nation decides to make a military salary payment, every soldier in the nation will receive a share based on their military rank.
