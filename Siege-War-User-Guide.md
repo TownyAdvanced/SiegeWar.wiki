@@ -59,7 +59,7 @@
 * Peacefulness:
   * Peaceful Towns can opt out of war. 
     - By toggling peaceful, a town receives immunity from siege attacks. 
-    - In return, its can get **peacefully occupied**, and its residents suffer from **war sickness** if they approach a siege zone.
+    - In return, the town can get **peacefully occupied**, and its residents suffer from **war sickness** if they approach any siege zone.
   * Peaceful Nations can opt out of war. 
     - By toggling peaceful in all its towns, a nation can go completely peaceful.
 
