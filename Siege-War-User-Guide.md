@@ -16,8 +16,8 @@
        - Nation Towns:
          - No claiming/unclaiming.
          - No recruiting.
-         - TP block (will be removed in 0.4.0)
-         - PVP forced on. (will be removed for peaceful towns in 0.4.0)
+         - TP block (will be removed in 0.3.6)
+         - PVP forced on. (will be removed for peaceful towns in 0.3.6)
   * Sieges can be ended early, if the attacker Abandons, or the defender Surrenders. 
 * Battles
   * Players win sieges by winning **Battles**.
