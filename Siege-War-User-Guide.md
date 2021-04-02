@@ -6,11 +6,18 @@
     - This duration is important to allow players enough time to respond to siege attacks, especially casual & cross-timezone players.
   * During a siege:
     - Town structures & stored items remain safe (because the only perm which changes is PVP).
-    - The town is subject to negative affects. If a nation town was attacked, each home town in the nation is also subject to these effects:
+    - The town is subject to negative affects.
        - No claiming/unclaiming.
        - No recruiting.
        - Only residents can spawn/teleport into the town.
-       - PVP forced on. (_the town is exempt from this one if peaceful_)
+       - PVP forced on.
+    - If a nation town is attacked, the nation itself is subject to a few (but not all) of these effects:
+       - Nation: Cannot add new towns
+       - Nation Towns:
+         - No claiming/unclaiming.
+         - No recruiting.
+         - TP block (this will be removed in 0.4.0)
+         - PVP forced on. (_in 0.4.0 peaceful towns are exempt_)
   * Sieges can be ended early, if the attacker Abandons, or the defender Surrenders. 
 * Battles
   * Players win sieges by winning **Battles**.
