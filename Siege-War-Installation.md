@@ -8,7 +8,6 @@ Index:
 2. Open the Towny config.yml file, and make the following changes:
    - Enable "bankruptcy" ... ensures towns don't get deleted or ruined if they are plundered.
    - Enable "town_ruins" ... ensures mayors cannot escape occuption via 'delete + refound'.
-   - Setup some town & claim refunds, to avoid encouraging migrating mayors to have their own towns attacked and plundered just to reclaim the setup costs.
 3. Stop your server.
 4. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop into your server plugins folder.
 5. Start your server (This will generate the SiegeWar config.yml file).
