@@ -122,21 +122,21 @@
   - Advantages:
     - The town is immune to sieges
   - Disadvantages:
-    - Residents are afflicted by war sickness if they enter a siege zone. 
     - Residents cannot receive nation-military ranks. 
-    - The town may get peacefully occupied, using the following rules:
-      - Multiple towns in the game-world can serve as **Guardian Towns**. 
-      - A town qualifies as a Guardian Town if it:
-        - Is not peaceful.
-        - Is not sieged.
-        - Has a home nation OR occupier nation.
-        - Is within 75 townblocks of the peaceful town.
-        - Has 30 plots or more. 
-      - At any gameworld location, the nation of the largest guardian town with an influence is known as the **prevailing nation**. 
-      - If there is no prevailing nation - the town will not be occupied.
-      - If the town is nationless - the town will be peacefully occupied by the prevailing nation.
-      - If the prevailing nation is the town's home nation - the town will not be occupied.
-      - If the prevailing nation is an enemy of the town's home nation - the town will be peacefully occupied.
+    - Residents are afflicted by war sickness if they enter a siege zone. 
+    - The town might get **peacefully occupied**, using the following rules:
+      - Multiple towns in the game-world can serve as **Guardian Towns**. Requirements:
+        - Not peaceful.
+        - Not sieged.
+        - In a home nation OR occupied.
+        - Within 75 townblocks of the peaceful town.
+        - Having 30 townblocks or more. 
+      - At any location, the nation of the largest guardian town within range is known as the **prevailing nation**. 
+      - Scenarios:
+        - No prevailing nation: Peaceful town not occupied.
+        - Prevailing nation is peaceful town's home nation: Peaceful town not occupied.
+        - Prevailing nation is enemy of peaceful town's home nation: Peaceful town occupied by prevailing nation.
+        - Town is nationless: Peaceful town occupied by prevailing nation.
 * Make a Town Not-Peaceful - `/t toggle peaceful` - As a mayor, declare your town to be not-peaceful. The status will be confirmed in 5 days (or 2 if the town is new). 
   - This command will remove peacefulness & all its effects
   - Note 1 - Changing to non-peaceful will not remove any current occupation
