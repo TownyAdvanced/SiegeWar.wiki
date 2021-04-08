@@ -141,7 +141,6 @@
   - This command will remove peacefulness & all its effects
   - Note 1 - Changing to non-peaceful will not remove any current occupation
   - Note 2 - When a town changes to non-peaceful, any occupier it had prior to the peacefulness is restored.
-    Thus the feature cannot be used to 'wash away' occupation without a fight (i.e. by toggling peaceful then non-peaceful).
 
 ## ADMIN COMMANDS
 * Reload the SiegeWar config & language files - `/swa reload`.
