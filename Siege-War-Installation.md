@@ -7,7 +7,6 @@ Index:
 1. Ensure your server is running Towny 0.96.7.9 or newer.
 2. Open the Towny config.yml file, and make the following changes:
    - Enable "bankruptcy" ... ensures towns don't get deleted or ruined if they are plundered.
-   - Enable "do_bankrupt_towns_pay_nation_tax" ... ensures town's can't escape occupation simply by going bankrupt  
    - Enable "town_ruins" ... ensures mayors cannot escape occuption via 'delete + refound'.
    - Setup some town & claim refunds, to avoid encouraging migrating mayors to have their own towns attacked and plundered just to reclaim the setup costs.
 3. Stop your server.
