@@ -110,21 +110,22 @@
 * Assign Military Ranks:
   - Town - `/t rank add [player name] [rank]` - As a mayor, assign `guard` & `sheriff` ranks. As a sheriff, assign `guard` ranks. Guards, sheriffs, and mayors can gain Battle Points if the town is sieged. Mayors can also execute siege surrenders.
   - Nation - `/n rank add [player name] [rank]` - As a king, assign any nation military rank e.g. `private`, `sergeant`, `lieutenant`, `captain`, `major`, `colonel`, or `general`. As a general, assign any of these except `general`. The king, or any soldier, can gain Battle Points in nation/ally sieges. Kings and generals can also execute siege attacks/abandons/invasions/plunders.
-* Release Town from Occupation - `\sw nation release <townname>` - As a king, release a foreign town from occupation.
+* Release a Town from Occupation - `\sw nation release <townname>` - As a king, release a foreign town from occupation.
 * Pay Soldiers - `/sw nation paysoldiers <amount>` - As a king, make a military salary payment to your soldiers. Each soldier receives a share of the money, based on their military rank.
 * Collect Military Income - `/sw collect` - As a soldier, collect any income due to you from:
   - Plunder
   - Military Salary
-* Ruin Town - `/t delete` - As a mayor, deny your town to an invader. Your town will enter a ruined state for 3 days, after which full deletion occurs. In this state, all perm protections are disabled.
+* Ruin a Town - `/t delete` - As a mayor, deny your town to an invader. Your town will enter a ruined state for 3 days, after which full deletion occurs. In this state, all perm protections are disabled.
   - Reclaim Town - `/t reclaim` - As a resident, if your town falls into ruin, then after 24 hrs. have passed, reclaim it and become mayor.
 * Collect Nation Refund - `/sw collect` - As a king, if your nation gets deleted for any reason, including capture of your last town, you will be refunded(80%) of the initial setup cost. This command collects that refund.
-* Toggle Town Peacefulness - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. The status will be confirmed in 10 days (or 2 if the town is new). 
+* Make a Town Peaceful - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. The status will be confirmed in 5 days (or 2 if the town is new). 
   - Advantages:
     - The town is immune to sieges
   - Disadvantages:
     - Residents are afflicted by war sickness if they enter a siege zone. 
     - Residents cannot receive nation-military ranks. 
-    - The town may get peacefully occupied, depending on nearby **Guardian Towns**. 
+    - The town may get peacefully occupied, using the following rules:
+      - Multiple towns in the game-world can serve as **Guardian Towns**. 
       - A town qualifies as a Guardian Town if it:
         - Is not peaceful.
         - Is not sieged.
@@ -132,15 +133,15 @@
         - Is within 75 townblocks of the peaceful town.
         - Has 30 plots or more. 
       - At any gameworld location, the nation of the largest guardian town with an influence is known as the **prevailing nation**. 
-        - This is the nation which will become the occupier, if applicable.
-      - Peaceful occupation works as follows:
-        - If there is no prevailing nation - the town will not be occupied.
-        - If the town is nationless - the town will be peacefully occupied.
-        - If the prevailing nation is the town's home nation - the town will not be occupied.
-        - If the prevailing nation is an enemy of the peaceful town's home nation - the town will be peacefully occupied.
-   - NOTE:
-     - When a town returns from peacefulness, any occupier it had prior to the peacefulness is restored.
-     - Thus the feature cannot be used to 'wash away' occupation without a fight (i.e. by toggling peaceful then non-peaceful).
+      - If there is no prevailing nation - the town will not be occupied.
+      - If the town is nationless - the town will be peacefully occupied by the prevailing nation.
+      - If the prevailing nation is the town's home nation - the town will not be occupied.
+      - If the prevailing nation is an enemy of the town's home nation - the town will be peacefully occupied.
+* Make a Town Not-Peaceful - `/t toggle peaceful` - As a mayor, declare your town to be not-peaceful. The status will be confirmed in 5 days (or 2 if the town is new). 
+  - This command will remove peacefulness & all its effects
+  - Note 1 - Changing to non-peaceful will not remove any current occupation
+  - Note 2 - When a town changes to non-peaceful, any occupier it had prior to the peacefulness is restored.
+    Thus the feature cannot be used to 'wash away' occupation without a fight (i.e. by toggling peaceful then non-peaceful).
 
 ## ADMIN COMMANDS
 * Reload the SiegeWar config & language files - `/swa reload`.
