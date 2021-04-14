@@ -7,7 +7,8 @@ Index:
 1. Ensure your server is running Towny 0.96.7.9 or newer.
 2. Open the Towny config.yml file, and make the following changes:
    - Enable "bankruptcy" ... ensures towns don't get deleted or ruined if they are plundered.
-   - Enable "town_ruins" ... ensures mayors cannot escape occuption via 'delete + refound'.
+   - Enable "town_ruins" ... ensures mayors cannot escape occupation via 'delete + refound'.
+   - Set "town_ruins.min_duration_hours" to 24 hours ... anything very low like 4 hours will not work.
 3. Stop your server.
 4. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop into your server plugins folder.
 5. Start your server (This will generate the SiegeWar config.yml file).
