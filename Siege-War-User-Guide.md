@@ -13,8 +13,8 @@
        - PVP forced on.
   * Sieges can be ended early, if the attacker Abandons, or the defender Surrenders. 
   * When the siege ends, the winner is determined as follows:
-    - If the **Siege Balance** number is positive (e.g. 60, 5000, 300), the attacker wins the siege.
-    - If the Siege Balance number is zero or negative (e.g. -40, -789, -8100), the defender wins the siege.
+    - If the **Siege Balance** is positive (e.g. 60, 5000, 300), the attacker wins the siege.
+    - If the Siege Balance is zero or negative (e.g. -40, -789, -8100), the defender wins the siege.
 * Battles
   * Players win sieges by winning **Battles**.
   * For a Battle to start, a **Battle Session** must be active. Battle sessions start at 10 minutes past the hour, and last 50 minutes.
