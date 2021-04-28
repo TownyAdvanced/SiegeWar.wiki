@@ -69,7 +69,7 @@
   - Each nation can have a maximum of 3 attack sieges at any one time.
   - New towns, recently besieged towns, and Peaceful Towns cannot be attacked.
   - While under siege, a town has PVP forced-on, cannot recruit new residents, cannot claim/unclaim land, and only residents can spawn there.
-* Get Battle Points: 
+* Gain Battle Points: 
   - Enemy Deaths 
     - As an attacker or defender, kill enemy players of military rank within the siege zone (150 block radius around the siege-banner). 
     - Each death gives 150 Battle Points.
