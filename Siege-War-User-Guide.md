@@ -12,6 +12,9 @@
        - Only residents can spawn/teleport into the town.
        - PVP forced on.
   * Sieges can be ended early, if the attacker Abandons, or the defender Surrenders. 
+  * When the siege ends, the winner determines as follows:
+   - If the **Siege Balance** number is positive (e.g. 60, 5000, 300), the attacker wins the siege.
+   - If the Siege Balance number is zero or negative (e.g. -40, -789, -8100), the defender wins the siege.
 * Battles
   * Players win sieges by winning **Battles**.
   * For a Battle to start, a **Battle Session** must be active. Battle sessions start at 10 minutes past the hour, and last 50 minutes.
@@ -21,12 +24,9 @@
     - If a soldier dies in the Siege Zone, their items are kept but weapon/armour/tool durability is degraded by 20%. 
   * When a Battle Session Ends:
     - The team with the highest Battle Points wins the Battle
-    - Then their Battle Points are applied to the **Siege Balance** (added for attacker; subtracted for defender).
+    - Then their Battle Points are applied to the Siege Balance (added for attacker; subtracted for defender).
     - Then Battle Points and Banner Control are wiped, and blocked, for the next 10 minutes (so everybody can take break from fighting).
-* Determining the siege winner
-   - The siege winner is determined when the siege ends.
-   - If the Siege Balance is positive, the attacker wins the siege.
-   - If the Siege Balance is zero or negative, the defender wins the siege.
+
 * Invasion & Plunder
    - If a nation wins a siege, it might be possible to Invade and/or Plunder.
    - Invasion:
