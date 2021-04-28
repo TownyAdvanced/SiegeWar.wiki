@@ -26,33 +26,34 @@
     - The team with the highest Battle Points wins the Battle
     - Then their Battle Points are applied to the Siege Balance (added for attacker; subtracted for defender).
     - Then Battle Points and Banner Control are wiped, and blocked, for the next 10 minutes (so everybody can take break from fighting).
-
-* Invasion & Plunder
-   - If a nation wins a siege, it might be possible to Invade and/or Plunder.
-   - Invasion:
-     - This option is available in Conquest and Liberation sieges, if the attacker wins
-     - By invading, a nation becomes the occupier of the town.
-     - The town remains as a full part of the home nation, with the exception of the following areas, where it is counted as part of the occupying nation:       
-       - bonus plots contributions
-       - /n list rankings
-       - dynmap town colour
-       - guardian town effects
-   - Plunder:
-     - This option is available in Conquest, Liberation, & Suppression sieges, if the attacker wins.
-     - This option is available in Revolt siege, if the defender wins.
-     - Plunder transfers money from the town to its opponent nation.
-     - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
-* Post-Siege Immunities:
-  - The besieged town receives siege immunity, for x3 times the duration of the siege
-  - The besieged town receives revolt immunity for 75% the duration of the siege immunity
-* Soldier Income Sources:
-  - For each plunder, every soldier in the victorious army will receive a share based on how much they contributed to the siege.
+* Invading
+   - If a nation wins a siege, it might be possible to Invade.
+   - This option is available in Conquest and Liberation sieges, if the attacker wins
+   - By invading, a nation becomes the occupier of the town.
+   - The town remains as a full part of the home nation, with the exception of the following areas, where it is counted as part of the occupying nation:       
+     - bonus plots contributions
+     - /n list rankings
+     - dynmap town colour
+     - guardian town effects
+* Plundering
+   - If a nation wins a siege, it might be possible to Plunder.
+   - This option is available in Conquest, Liberation, & Suppression sieges, if the attacker wins.
+   - This option is available in Revolt siege, if the defender wins.
+   - Plunder transfers money from the town to its opponent nation.
+   - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
+* Soldier Income:
+  - At the end of a siege, if the town is plundered, every soldier in the victorious army receives a share based on how much they contributed to the siege.
   - If the nation decides to make a military salary payment, every soldier in the nation will receive a share based on their military rank.
+* Siege Immunity:
+  - At the end of a siege, the besieged town receives siege immunity, for x3 times the duration of the siege.
+    - This immunity protects the town from further attacks.
+  - The besieged town also receives revolt immunity for 75% the duration of the siege immunity.
+    - This immunity prevents the town from revolting.
 * Peacefulness:
   * Peaceful Towns can opt out of war. 
     - By toggling peaceful, a town receives immunity from siege attacks. 
     - In return, the town can get **peacefully occupied**, and its residents suffer from **war sickness** if they approach any siege zone.
-  * Peaceful Nations can opt out of war. 
+  * Peaceful Nations can also opt out of war. 
     - By toggling peaceful in all its towns, a nation can go completely peaceful.
 
 ## ACTIONS 
