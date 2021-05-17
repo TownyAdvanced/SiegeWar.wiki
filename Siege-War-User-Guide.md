@@ -111,7 +111,7 @@
 * Ruin a Town - `/t delete` - As a mayor, deny your town to an invader. Your town will enter a ruined state for 3 days, after which full deletion occurs. In this state, all perm protections are disabled.
   - Reclaim Town - `/t reclaim` - As a resident, if your town falls into ruin, then after 24 hrs. have passed, reclaim it and become mayor.
 * Collect Nation Refund - `/sw collect` - As a king, if your nation gets deleted for any reason, including capture of your last town, you will be refunded(80%) of the initial setup cost. This command collects that refund.
-* Make Town Peaceful - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. 
+* Make Town Peaceful - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. This status will give your town complete immunity to siege attack, in exchange for a number of disadvantages.
   - Confirmation Time:
     - The status will be confirmed in 5 days (or 2 if the town is new). 
   - Advantages:
@@ -121,26 +121,24 @@
     - Residents cannot receive nation-military ranks. 
     - Residents are afflicted by war sickness if they enter a siege zone. 
     - The town might get **peacefully occupied**, using the following rules:
-      - Multiple towns in the game-world can serve as **Guardian Towns**. 
-        - Requirements:
-          - Not peaceful.
-          - In a home nation OR occupied.
-          - Within 75 townblocks of the peaceful town.
-          - Having 30 townblocks or more. 
-      - At any location, the nation of the largest guardian town within range is known as the **prevailing nation**. 
-      - Scenarios:
-        - No prevailing nation: Peaceful town not occupied.
-        - Prevailing nation is peaceful town's natural nation: Peaceful town not occupied.
-        - Prevailing nation is not an enemy of the peaceful town's natural nation: Peaceful town not occupied.
-        - Prevailing nation is an enemy of the peaceful town's natural nation: Peaceful town occupied by prevailing nation.
-        - Town is nationless: Peaceful town occupied by prevailing nation.
+      - For each peaceful town, every **guardian town** within 75 townblocks exerts a **power-influence** on the peaceful town.
+	    - A guardian town is defined as a non-peaceful nation town of size 30 townblocks (configurable) or more.
+	    - An occupied guardian town exerts influence for its occupier, not for its home nation.
+	    - The strength of influence from any guardian town equals its number of townblocks.
+      - If the peaceful town has a nation,
+	    - The influences of the home nation & foreign enemy nations are greatly amplified,
+	      such that they will always be stronger than the influences of foreign non-enemy nations.
+      - Possible Outcomes:
+	    - A. If there are zero power-influences on the peaceful town, the town will become unoccupied.
+	    - B. If the strongest power-influence belongs to the peaceful town's home nation, the town will become unoccupied.
+	    - C. If the strongest power-influence belongs to a foreign nation, the town will get peacefully occupied by that nation.
 * Make Town Not-Peaceful - `/t toggle peaceful` - As a mayor, declare your town to be not-peaceful. 
   - Confirmation Time:
     - The status will be confirmed in 5 days (or 2 if the town is new). 
   - Effects:
     - Peacefulness & all its effects will be removed.
     - Occupation will NOT be removed.
-    - Any occupier the town had had, prior to turning peaceful, will be restored.
+    - Any occupier the town had, prior to turning peaceful, will be restored.
 
 ## ADMIN COMMANDS
 * Reload the SiegeWar config & language files - `/swa reload`.
