@@ -17,7 +17,10 @@
     - If the Siege Balance is zero or negative (e.g. -40, -789, -8100), the defender wins the siege.
 * Battles
   * Players win sieges by winning **Battles**.
-  * For a Battle to start, a **Battle Session** must be active. Battle sessions start at 10 minutes past the hour, and last 50 minutes.
+  * For a Battle to start, a **Battle Session** must be active. 
+    - Battle Sessions start on weekdays at 19:10 and 21:10 UTC.
+    - Battle Sessions start on weekends at 12:10, 14:10, 16:10, 18:10, and 20:10 UTC.
+    - Battle Sessions last 50 minutes.
   * Once players start to contest a siege, a Battle starts.
   * Players gain **Battle Points** by holding the ground within 16 blocks of the Siege Banner (the **Timed Point Zone**), and/or by killing enemy soldiers within 150 blocks of the Siege Banner (the **Siege Zone**).
     - Allied nations can fully contribute to each other's sieges.
