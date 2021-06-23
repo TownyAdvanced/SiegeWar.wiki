@@ -67,7 +67,7 @@ Index:
 > 
 8. Run `/ta reload townyperms` to reload the townyperms.
 9. If you changed the "worlds" list in the SiegeWar config file, run `swa reload`.
-10. That's it. F.Y.I. SiegeWar has no added database, all data is stored in the existing Towny town/nation files.
+10. That's it. F.Y.I. SiegeWar has no added database, all data is stored in the existing Towny resident/town/nation files.
 
 ### Supporting Plugins
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 
