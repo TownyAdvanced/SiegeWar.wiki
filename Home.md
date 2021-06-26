@@ -23,7 +23,7 @@
 - Siege War facilitates on-demand attacks, but also gives defending players enough time to respond effectively (particularly casual and cross-timezone players). Thus, unless the defender surrenders or the attacker abandons, sieges last a moderate duration, typically 3 days.
 
 ***CORE MECHANICS***
-- Wait for a Battle Session to start: Battle sessions usually start at the same time every hour, and last 50 minutes.
+- Wait for a new Battle Session to start: A new battle sessions starts a few times each day (server decides the times), and lasts 50 minutes.
 - Start a Siege: Place a coloured banner next to an enemy town. This is called the Siege Banner.
 - Start a Battle: Move close to the Siege Banner. A Battle will start.
 - Get Banner Control: Stand in the wilderness area close to the Siege Banner for 7 minutes. This will give you Banner Control, which provides a small number of Battle Points every few seconds.
