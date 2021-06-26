@@ -25,7 +25,6 @@
 ***CORE MECHANICS***
 - Wait for a new Battle Session to start: A new battle sessions starts a few times each day (server decides the exact times). Each one lasts 50 minutes.
 - Start a Siege: Place a coloured banner next to an enemy town. This is called the Siege Banner.
-- Start a Battle: Move close to the Siege Banner. A Battle will start.
 - Get Banner Control: Stand in the wilderness area close to the Siege Banner for 7 minutes. This will give you Banner Control, which provides a small number of Battle Points every few seconds.
 - Kill Enemy: Kill enemy players in a wide radius around the the Siege Banner. Each kill will give you a large number of Battle Points.
 - Win Battle: When the current Battle Session ends, the team with the most Battle Points wins the Battle. The winner's Battle Points are then applied to the Siege Balance (added for attacker wins; subtracted for defender wins).
