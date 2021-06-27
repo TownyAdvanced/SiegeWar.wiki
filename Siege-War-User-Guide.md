@@ -79,7 +79,6 @@
   - **Banner Control** 
     - As a military-ranked attacked or defender, gain banner control for your side by remaining alive and within the timed point zone (16 block radius around the siege-banner) for 7 minutes. 
     - This is a **Banner Control Session**. 
-    - All enemy players must be cleared from the area for the session to succeed. 
     - Multiple players can use the same method to get onto the **Banner Control List**. 
     - Your team will automatically gets 30 Battle Points every minute for each player on the list. 
     - If a team steals battle control from the opposing team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the number battle points the enemy earned from capping the banner.
