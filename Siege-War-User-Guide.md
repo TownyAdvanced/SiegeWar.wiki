@@ -28,6 +28,7 @@
   * When a Battle Session Ends:
     - The team with the highest Battle Points wins the Battle
     - Then their Battle Points are applied to the Siege Balance (added for attacker; subtracted for defender).
+    - Optionally, the winning side can have their points lowered by the defender's points, leading to a slower point progression which doesn't discount the losing side's efforts during the session.
     - Then Battle Points and Banner Control are wiped, and blocked, for the next 10 minutes (so everybody can take break from fighting).
 * Invading
    - If a nation wins a siege, it might be possible to Invade.
