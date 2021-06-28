@@ -173,5 +173,5 @@ number battle points the enemy earned from capping the banner.
 6. Be aware of common issues
    - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
-### NOTE ON VALUES SHOWN IN THIS GUIDE
-- Any specific values shown on this page (e.g. 30%, 2, 70)  are just defaults - Almost all values can be modified in the config.yml file, to suit individual servers.
+### NOTE ON SPECIFIC VALUES IN THIS GUIDE
+- Any specific values on this page (e.g. 30%, 2, 70)  are just defaults - Almost all values can be modified in the SiegeWar config.yml file, to suit individual servers.
