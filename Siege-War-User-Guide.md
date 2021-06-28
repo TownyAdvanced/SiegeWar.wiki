@@ -61,7 +61,7 @@
     - By toggling peaceful in all its towns, a nation can go completely peaceful.
 
 ## ACTIONS 
-* **Map Sneak** - To disappear from the dynmap, for military stealth tactics or even just resource gathering, 'Dual Yield' any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows. This is particularly useful if your server does not allow invisibility potions, or just as a cheaper option.
+* **Map Sneak** - To disappear from the dynmap, for military stealth tactics or even just resource gathering, 'Dual Yield' any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows.
 * Start Siege - Place a coloured banner in the wilderness close to a town. 
   - This action will start a new siege at the town.
   - The type of siege depends on the scenario:
