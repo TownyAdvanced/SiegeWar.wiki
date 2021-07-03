@@ -1,4 +1,4 @@
-## ACTIONS 
+## PLAYER ACTIONS 
 * Start **Siege**: 
   - Place a coloured banner in the wilderness close to a town. 
     - This action will start a new siege at the town.
