@@ -77,8 +77,8 @@ Index:
    - You must have Dynmap-Towny version 0.85+ for this integration to work.
    - If you have TownyDynmap 0.85+ deployed, Siegewar will automatically integrate with it, by:
      - Changing the map-colour of towns to be the occupier's nation map colour.
-   - SiegeWar can also display the occupier on the Town popup. 
-     - To enable this feature, add the following to your Towny Dynmap town popup template:
+   - SiegeWar can also display the town occupier on the Town popup. 
+     - To enable this feature, edit your dynmap-towny config.yml, and add the following to the "infowindow" section:
      - `<br/><span style="font-weight:bold;">Occupier&colon; %occupier%</span>`
 - [Cannons](https://www.spigotmc.org/resources/cannons.56764/)
   - If you have the Cannons plugin deployed on your server, SiegeWar will automatically integrate with it as follows:
