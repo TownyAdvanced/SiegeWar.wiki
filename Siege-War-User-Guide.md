@@ -74,6 +74,7 @@ number battle points the enemy earned from capping the banner.
     - The full gameplay implications of this effect are described [here](https://github.com/TownyAdvanced/SiegeWar/pull/302).
   - `With Release 0.4.0`
      - To disappear from the dynmap, dual-yield any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows.
+  - Players attempting to gain banner control will not get map-hidden.
 
 ## PLAYER COMMANDS
 * View Information:
