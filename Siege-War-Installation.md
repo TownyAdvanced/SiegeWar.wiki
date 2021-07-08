@@ -73,6 +73,11 @@ Index:
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 
    - If you have the Dynmap plugin deployed on your server, SiegeWar will automatically integrate with it, by showing little "fire" icons on the map, at the position of each siege banner. If the user hovers over, or clicks, one of the icons, informative siege information will be displayed.
    - If any players are contesting a siege (via banner control or kills), the fire icon turns into a "crossed swords" icon indicating that a battle is taking place.
+   - To avoid needlessly hiding players in safe areas, edit the 'configuration.txt' file, and disable all native-dynmap features, as follows:
+     - `hideifshadow` ... comment this out
+     - `hideifundercover` ... comment this out
+     - `hideifsneaking` ... set this to false
+     - `hide-if-invisibility-potion` ... set this to false
 - [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny/releases)
    - You must have Dynmap-Towny version 0.85+ for this integration to work.
    - If you have TownyDynmap 0.85+ deployed, Siegewar will automatically integrate with it, by:
