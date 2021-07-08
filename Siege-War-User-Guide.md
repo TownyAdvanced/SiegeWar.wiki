@@ -68,8 +68,12 @@ number battle points the enemy earned from capping the banner.
   - As a siege attacker (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close to the town.
 * Surrender town: 
   - As a siege defender (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close the the town.
-- **Map Sneak**: 
-  - To disappear from the dynmap, for military stealth tactics or even just resource gathering, dual-yield any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows.
+- **Map Hide**:
+  - `With Pre-Release 0.4.1+`
+    - You will automatically disappear from the dynmap once you enter the wilderness or a besieged town.
+    - The full gameplay implications of this effect are described [here](https://github.com/TownyAdvanced/SiegeWar/pull/302).
+  - `With Release 0.4.0`
+     - To disappear from the dynmap, dual-yield any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows.
 
 ## PLAYER COMMANDS
 * View Information:
