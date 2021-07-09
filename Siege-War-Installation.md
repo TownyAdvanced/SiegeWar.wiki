@@ -74,7 +74,7 @@ Index:
      - `hide-if-invisibility-potion` ... set this to false
 11. If you have the [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny/releases) plugin installed, first ensure you have version 0.85, then edit the config.yml file as follows, to display the occupier of each town on the Town popup. 
      - Add the following to the `infowindow` section:`<br/><span style="font-weight:bold;">Occupier&colon; %occupier%</span>`
-12. That's the basics. F.Y.I. SiegeWar has no added database, all data is stored in the existing Towny resident/town/nation files.
+12. That's the basics. F.Y.I. SiegeWar has no added database, all data is stored in the Towny resident/town/nation files.
 
 ### Supporting Plugins
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 
