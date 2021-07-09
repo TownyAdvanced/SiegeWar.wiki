@@ -11,22 +11,12 @@ Index:
    - Set `town_ruins.min_duration_hours` to 24 hours ... anything very low like 4 hours will not work.
 3. Make the following changes in your Towny townyperms.yml file:
 >
-> To the town mayor and town assistant rank add: `- siegewar.town.siege.*`
-> 
-> To the town sheriff rank add:
->``` 
->            - siegewar.town.siege.battle.points
->            - towny.command.town.rank.guard
->```
->
 > Create the following town rank:
 > ```
 >        guard:
 >            - siegewar.town.siege.battle.points
 > ```
-> 
-> To the nation king and nation assistant rank add: `- siegewar.nation.siege.*` and `siegewar.command.siegewar.nation.*`
-> 
+>
 > Create the following nation ranks:
 > ```
 >        private:
@@ -58,23 +48,48 @@ Index:
 >            - towny.command.nation.rank.colonel 
 >```
 >
-> For your server staff add: `- siegewar.immune.to.war.nausea` and `- towny.admin.spawn` 
+> Add this to the existing town mayor and town assistant ranks:
+>``` 
+>            - siegewar.town.siege.*
+>```
 > 
-4. If you have the [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) plugin installed, edit the 'configuration.txt' file as follows, to avoid unnecessarily hiding players in safe areas:
+> Add these to To the existing town sheriff rank:
+>``` 
+>            - siegewar.town.siege.battle.points
+>            - towny.command.town.rank.guard
+>```
+>
+> Add these to the existing nation king and nation assistant ranks:
+>``` 
+>            - siegewar.nation.siege.*
+>            - siegewar.command.siegewar.nation.*
+>```
+>
+> Add these for your server staff:
+>``` 
+>            - siegewar.immune.to.war.nausea
+>            - towny.admin.spawn
+>```
+>
+> If you have the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin installed and wish to use the integration, add this to the existing town mayor rank (and possibly sheriff/guard ranks): 
+>``` 
+>            - siegewar.town.siege.startcannonsession
+>```
+>
+4. If you have the [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) plugin installed, make the following changes in the 'configuration.txt' file as follows, to avoid unnecessarily hiding players in safe areas:
      - `hideifshadow` ... comment this out
      - `hideifundercover` ... comment this out
      - `hideifsneaking` ... set this to false
      - `hide-if-invisibility-potion` ... set this to false
-4. If you have the [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny/releases) plugin installed, first ensure you have version 0.85, then make the following changes in your DynmapTowny config file, to display the occupier of each town on the Town popup. 
-     - Add the following to the `infowindow` section:`<br/><span style="font-weight:bold;">Occupier&colon; %occupier%</span>`
-5. If you have the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin installed, make the following changes in your Towny townyperms.yml file:
-   - Add this following permission node for mayors (and sheriffs/guards for extra explosiveness): `siegewar.town.siege.startcannonsession`
+5. If you have the [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny/releases) plugin installed:
+     - Ensure you have version 0.85.
+     - Add the following text to the 'infowindow' section of your DynmapTowny config file, to show Town occupation on the dynmap:
+       > `<br/><span style="font-weight:bold;">Occupier&colon; %occupier%</span>`
 6. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
 7. Stop your server.
-8. Start your server (This will automatically generate the SiegeWar config.yml file).
-9. Review your SiegeWar config.yml file, to ensure the `worlds` list matches the server gameworlds where you want the system to be active.
-11. If you changed the `worlds` list in the SiegeWar config.yml, run `swa reload`.
-12. That's the basics. FYI all SiegeWar data is stored in the Towny resident/town/nation files.
+8. Start your server.
+9. Review the newly generated SiegeWar config.yml file, and ensure the `worlds` list matches the server worlds where you want the system to be active.
+10. If you changed the `worlds` list in the SiegeWar config.yml, run `swa reload`.
 
 ### Supporting Plugins
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 
