@@ -74,7 +74,7 @@ Index:
      - `hide-if-invisibility-potion` ... set this to false
 11. If you have the [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny/releases) plugin installed, first ensure you have version 0.85, then edit the config.yml file as follows, to display the occupier of each town on the Town popup. 
      - Add the following to the `infowindow` section:`<br/><span style="font-weight:bold;">Occupier&colon; %occupier%</span>`
-12. That's the basics. F.Y.I. SiegeWar has no added database, all data is stored in the Towny resident/town/nation files.
+12. If you have the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin installed, edit townyperms.yml, and the following following permission node for mayors (and sheriffs/guards for extra explosiveness): `siegewar.town.siege.startcannonsession`
 
 ### Supporting Plugins
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 
@@ -85,16 +85,14 @@ Index:
    - If you have TownyDynmap 0.85+ deployed, Siegewar will automatically integrate with it, by:
      - Changing the map-colour of towns to be the occupier's nation map colour.
 - [Cannons](https://www.spigotmc.org/resources/cannons.56764/)
-  - If you have the Cannons plugin deployed on your server, SiegeWar will automatically integrate with it as follows:
+  - If you have the Cannons plugin deployed on your server, and the Cannons integration set to enabled in the SiegeWar config.yml, SiegeWar will automatically integrate with the Cannons plugin as follows:
     - While a town is not under siege:
       - Normal Towny mechanics apply.
     - While a town is under siege: 
       - Town cannons cannot be fired unless there is a 'Cannon Session' in effect.
-      - A Cannon Session starts/refreshes when a town resident with the `siegewar.town.siege.startcannonsession` fires a town cannon.
-      - The mayor has the permission automatically. Typically a server might give it to the sheriff also (plus guards if the server wants to live more dangerously).
-      - While a Cannon Session is in effect, town cannons can be fired, and any Towny explosion protections are ignored.
+      - A Cannon Session starts/refreshes when a town resident with the `siegewar.town.siege.startcannonsession` permission fires a town cannon.
+      - While a Cannon Session is in effect, all town cannons can be fired, and all Towny explosion protections for the town are ignored.
       - The cannon session last 3 minutes by default.
-  - This integration is disabled by default, but can be enabled by SiegeWar admins using the SiegeWar config.yml.
 - Knockback Nerfing 
   - To prevent extensive trap-warfare, add nerfing of knockback effects, so players cannot be easily knocked into traps.
 - Respawn protection 
