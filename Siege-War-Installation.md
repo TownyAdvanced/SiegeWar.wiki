@@ -77,10 +77,10 @@ Index:
 >```
 >
 4. If you have the [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) plugin installed, make the following changes in the 'configuration.txt' file as follows, to avoid unnecessarily hiding players in safe areas:
-     - `hideifshadow` ... comment this out
-     - `hideifundercover` ... comment this out
-     - `hideifsneaking` ... set this to false
-     - `hide-if-invisibility-potion` ... set this to false
+     - `hideifshadow` ... comment this out.
+     - `hideifundercover` ... comment this out.
+     - `hideifsneaking` ... set this to false.
+     - `hide-if-invisibility-potion` ... set this to false.
 5. If you have the [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny/releases) plugin installed:
      - Ensure you have version 0.85.
      - Add the following text to the 'infowindow' section of your DynmapTowny config file, to show Town occupation on the dynmap:
