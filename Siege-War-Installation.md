@@ -101,4 +101,5 @@ Index:
   - To prevent players being 'spawn killed' during sieges, add some respawn protection (e.g. temporary damage immunity after respawn).
 - TNT & TNT Minecart Nerfing 
   - TNT & TNT Minecarts can unbalance sieges by allowing either side to drop bombs onto the enemy from a great height. 
-  - TNT usage can be disabled via the siegezone restricted blocks config, but another plugin must be used to restrict TNT-Minecarts (which could otherwise be constructed within the town and rolled out onto attackers).
+  - TNT usage can be disabled via the SiegeWar config for siegezone-restricted-blocks.
+  - TNT-Minecart usage must be disabled by a different setting or plugin (otherwise they can be constructed within the town and rolled out against attackers).
