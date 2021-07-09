@@ -78,14 +78,14 @@ Index:
 
 ### Supporting Plugins
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 
-   - If you have the Dynmap plugin deployed, SiegeWar will automatically integrate with it, by showing little "fire" icons on the map, at the position of each siege banner. If the user hovers over, or clicks, one of the icons, informative siege information will be displayed.
+   - If you have the Dynmap plugin installed, SiegeWar will automatically integrate with it, by showing little "fire" icons on the map, at the position of each siege banner. If the user hovers over, or clicks, one of the icons, informative siege information will be displayed.
    - If any players are contesting a siege (via banner control or kills), the fire icon turns into a "crossed swords" icon indicating that a battle is taking place.
 - [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny/releases)
    - You must have Dynmap-Towny version 0.85+ for this integration to work.
-   - If you have TownyDynmap 0.85+ deployed, Siegewar will automatically integrate with it, by:
+   - If you have TownyDynmap 0.85+ installed, Siegewar will automatically integrate with it, by:
      - Changing the map-colour of towns to be the occupier's nation map colour.
 - [Cannons](https://www.spigotmc.org/resources/cannons.56764/)
-  - If you have the Cannons plugin deployed on your server, and the Cannons integration set to enabled in the SiegeWar config.yml, SiegeWar will automatically integrate with the Cannons plugin as follows:
+  - If you have the Cannons plugin isntalled, and the Cannons integration set to enabled in the SiegeWar config.yml, SiegeWar will automatically integrate with the Cannons plugin as follows:
     - While a town is not under siege:
       - Normal Towny mechanics apply.
     - While a town is under siege: 
