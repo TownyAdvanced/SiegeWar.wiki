@@ -5,11 +5,11 @@ Index:
 ----
 ### Installation Steps
 1. Ensure your server is running Towny 0.97.0.0 or newer.
-2. Open your Towny config.yml file, and make the following changes:
+2. Make the following changes in your Towny config.yml file:
    - Enable `bankruptcy` ... ensures towns don't get deleted or ruined if they are plundered.
    - Enable `town_ruins` ... ensures mayors cannot escape occupation via 'delete + refound'.
    - Set `town_ruins.min_duration_hours` to 24 hours ... anything very low like 4 hours will not work.
-3. Open your Towny townyperms.yml file, and make the following changes:
+3. Make the following changes in your Towny townyperms.yml file:
 >
 > To the town mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
@@ -65,15 +65,16 @@ Index:
      - `hideifundercover` ... comment this out
      - `hideifsneaking` ... set this to false
      - `hide-if-invisibility-potion` ... set this to false
-4. If you have the [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny/releases) plugin installed, first ensure you have version 0.85, then edit the config.yml file as follows, to display the occupier of each town on the Town popup. 
+4. If you have the [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny/releases) plugin installed, first ensure you have version 0.85, then make the following changes in your DynmapTowny config file, to display the occupier of each town on the Town popup. 
      - Add the following to the `infowindow` section:`<br/><span style="font-weight:bold;">Occupier&colon; %occupier%</span>`
-5. If you have the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin installed, edit your Towny townyperms.yml, and add the following following permission node for mayors (and sheriffs/guards for extra explosiveness): `siegewar.town.siege.startcannonsession`
+5. If you have the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin installed, make the following changes in your Towny townyperms.yml file:
+   - Add this following permission node for mayors (and sheriffs/guards for extra explosiveness): `siegewar.town.siege.startcannonsession`
 6. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
 7. Stop your server.
 8. Start your server (This will automatically generate the SiegeWar config.yml file).
-9. Open the SiegeWar config.yml file, and ensure the `worlds` list matches the worlds on your server where you want the system to be active.
-11. If you change the `worlds` list in the SiegeWar config.yml, run `swa reload`.
-12. That the basics. FYI all SiegeWar data is stored in the Towny resident/town/nation files.
+9. Review your SiegeWar config.yml file, to ensure the `worlds` list matches the server gameworlds where you want the system to be active.
+11. If you changed the `worlds` list in the SiegeWar config.yml, run `swa reload`.
+12. That's the basics. FYI all SiegeWar data is stored in the Towny resident/town/nation files.
 
 ### Supporting Plugins
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 
