@@ -9,7 +9,7 @@ Index:
    - Enable `bankruptcy` ... ensures towns don't get deleted or ruined if they are plundered.
    - Enable `town_ruins` ... ensures mayors cannot escape occupation via 'delete + refound'.
    - Set `town_ruins.min_duration_hours` to 24 hours ... anything very low like 4 hours will not work.
-3. Open your Towny townyperms.yml file and make the following changes:
+3. Open your Towny townyperms.yml file, and make the following changes:
 >
 > To the town mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
