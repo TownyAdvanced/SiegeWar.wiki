@@ -83,7 +83,7 @@ Index:
      - `hide-if-invisibility-potion` ... set this to false.
 5. If you have the [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny/releases) plugin installed:
      - Ensure you have version 0.85.
-     - Add the following text to the 'infowindow' section of your DynmapTowny config file, to show Town occupation on the dynmap:
+     - Add the following text to the 'infowindow' section of your Dynmap-Towny config file, to show Town occupation on the dynmap:
        > `<br/><span style="font-weight:bold;">Occupier&colon; %occupier%</span>`
 6. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
 7. Stop your server.
