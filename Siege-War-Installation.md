@@ -4,18 +4,13 @@ Index:
 
 ----
 ### Installation Steps
-1. Ensure your server is running Towny 0.96.7.9 or newer.
-2. Open the Towny config.yml file, and make the following changes:
-   - Enable "bankruptcy" ... ensures towns don't get deleted or ruined if they are plundered.
-   - Enable "town_ruins" ... ensures mayors cannot escape occupation via 'delete + refound'.
-   - Set "town_ruins.min_duration_hours" to 24 hours ... anything very low like 4 hours will not work.
-3. Stop your server.
-4. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop into your server plugins folder.
-5. Start your server (This will generate the SiegeWar config.yml file).
-6. Open the SiegeWar config.yml file, and do the following:
-   - Ensure the "worlds" list matches the worlds on your server where you want the system to be active.
-7. Make the following changes to your townyperms.yml file:
-
+1. Ensure your server is running Towny 0.97.0.0 or newer.
+2. Open your Towny config.yml file, and make the following changes:
+   - Enable `bankruptcy` ... ensures towns don't get deleted or ruined if they are plundered.
+   - Enable `town_ruins` ... ensures mayors cannot escape occupation via 'delete + refound'.
+   - Set `town_ruins.min_duration_hours` to 24 hours ... anything very low like 4 hours will not work.
+3. Open your Towny townyperms.yml file and make the following changes:
+>
 > To the town mayor and town assistant rank add: `- siegewar.town.siege.*`
 > 
 > To the town sheriff rank add:
@@ -65,16 +60,20 @@ Index:
 >
 > For your server staff add: `- siegewar.immune.to.war.nausea` and `- towny.admin.spawn` 
 > 
-8. Run `/ta reload townyperms` to reload the townyperms.
-9. If you changed the "worlds" list in the SiegeWar config file, run `swa reload`.
-10. If you have the [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) plugin installed, edit the 'configuration.txt' file as follows, to avoid unnecessarily hiding players in safe areas:
+4. If you have the [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) plugin installed, edit the 'configuration.txt' file as follows, to avoid unnecessarily hiding players in safe areas:
      - `hideifshadow` ... comment this out
      - `hideifundercover` ... comment this out
      - `hideifsneaking` ... set this to false
      - `hide-if-invisibility-potion` ... set this to false
-11. If you have the [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny/releases) plugin installed, first ensure you have version 0.85, then edit the config.yml file as follows, to display the occupier of each town on the Town popup. 
+4. If you have the [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny/releases) plugin installed, first ensure you have version 0.85, then edit the config.yml file as follows, to display the occupier of each town on the Town popup. 
      - Add the following to the `infowindow` section:`<br/><span style="font-weight:bold;">Occupier&colon; %occupier%</span>`
-12. If you have the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin installed, edit townyperms.yml, and the following following permission node for mayors (and sheriffs/guards for extra explosiveness): `siegewar.town.siege.startcannonsession`
+5. If you have the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin installed, edit your Towny townyperms.yml, and add the following following permission node for mayors (and sheriffs/guards for extra explosiveness): `siegewar.town.siege.startcannonsession`
+6. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
+7. Stop your server.
+8. Start your server (This will automatically generate the SiegeWar config.yml file).
+9. Open the SiegeWar config.yml file, and ensure the `worlds` list matches the worlds on your server where you want the system to be active.
+11. If you change the `worlds` list in the SiegeWar config.yml, run `swa reload`.
+12. That the basics. FYI all SiegeWar data is stored in the Towny resident/town/nation files.
 
 ### Supporting Plugins
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 
