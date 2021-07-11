@@ -85,7 +85,7 @@ number battle points the enemy earned from capping the banner.
   - Town - `/t rank add [player name] [rank]` - As a mayor, assign `guard` & `sheriff` ranks. As a sheriff, assign `guard` ranks. Guards, sheriffs, and mayors can gain Battle Points if the town is sieged. Mayors can also execute siege surrenders.
   - Nation - `/n rank add [player name] [rank]` - As a king, assign any nation military rank e.g. `private`, `sergeant`, `lieutenant`, `captain`, `major`, `colonel`, or `general`. As a general, assign any of these except `general`. The king, or any soldier, can gain Battle Points in nation/ally sieges. Kings and generals can also execute siege attacks/abandons/invasions/plunders.
 * Release a Town from Occupation: 
-  - `\sw nation release <townname>` - As a king, release a foreign town from occupation.
+  - `/sw nation release <townname>` - As a king, release a foreign town from occupation.
 * Pay Soldiers: 
   - `/sw nation paysoldiers <amount>` - As a king, make a military salary payment to your soldiers. Each soldier receives a share of the money, based on their military rank.
 * Collect Military Income: 
@@ -139,8 +139,8 @@ number battle points the enemy earned from capping the banner.
 * Set Siege Balance - `/swa siege [town name] setbalance [balance]`.
 * Set the siege plundered flag - `/swa siege[town name] setplundered [true/false]`.
 * Set the siege captured flag - `/swa town [town name] setcaptured [true/false]`.
-* Set a town occupier - `swa town [town name] setoccupier [nation name]`.
-* Remove a town occupier - `swa town [town name] removeoccupier`.
+* Set a town occupier - `/swa town [town name] setoccupier [nation name]`.
+* Remove a town occupier - `/swa town [town name] removeoccupier`.
 
 ## ADMIN GUIDE
 1. Follow the Installation Guide
