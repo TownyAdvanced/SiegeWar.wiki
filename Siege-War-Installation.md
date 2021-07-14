@@ -9,6 +9,7 @@ Index:
    - Enable `bankruptcy` ... ensures towns don't get deleted or ruined if they are plundered.
    - Enable `town_ruins` ... ensures mayors cannot escape occupation via 'delete + refound'.
    - Set `town_ruins.min_duration_hours` to 24 hours ... anything very low like 4 hours will not work.
+   - If you want sieges to be restricted by distance-from-nation, set a value for `nation_requires_proximity`
 3. Make the following changes in your Towny townyperms.yml file:
 >
 > Create the following town rank:
@@ -71,7 +72,14 @@ Index:
 >            - towny.admin.spawn
 >```
 >
-> If you have the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin installed and wish to use the integration, add this to the existing town mayor rank (and possibly sheriff/guard ranks): 
+> If you want sieges to be restricted by distance-from-nation, 
+> it is suggested (*to avoid capitol-switching exploits*), to rearrange nation permissions so that no player has the following:
+>```
+>            - towny.command.nation.set.capitol
+>            - towny.command.nation.set.king
+>```
+>
+> If you have the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin installed and wish to use the integration, add this to the existing town mayor and sheriff ranks (and possibly to the guard rank): 
 >``` 
 >            - siegewar.town.siege.startcannonsession
 >```
