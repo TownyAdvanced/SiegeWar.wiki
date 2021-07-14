@@ -115,7 +115,7 @@ Index:
       - Normal Towny mechanics apply.
     - While a town is under siege: 
       - Town cannons cannot be fired unless there is a 'Cannon Session' in effect.
-      - A Cannon Session starts/refreshes when a town resident with the `siegewar.town.siege.startcannonsession` permission fires a town cannon.
+      - A Cannon Session starts/refreshes if a town mayor or sheriff (*or other ranks, depending on configuation*) fires a town cannon.
       - While a Cannon Session is in effect, all town cannons can be fired, and all Towny explosion protections for the town are ignored.
       - The cannon session last 3 minutes by default.
 - Knockback Nerfing 
