@@ -92,10 +92,6 @@ number battle points the enemy earned from capping the banner.
   - `/sw collect` - As a soldier, collect any income due to you from:
     - Plunder
     - Military Salary
-* Ruin a Town: 
-  - `/t delete` - As a mayor, deny your town to an invader. Your town will enter a ruined state for 3 days, after which full deletion occurs. In this state, all perm protections are disabled.
-* Reclaim a Town:
-  - `/t reclaim` - As a resident, if your town falls into ruin, then after 24 hrs. have passed, reclaim it and become mayor.
 * Collect Nation Refund: 
   - `/sw collect` - As a king, if your nation gets deleted for any reason, including capture of your last town, you will be refunded(80%) of the initial setup cost. This command collects that refund.
 * Make Town Peaceful:
