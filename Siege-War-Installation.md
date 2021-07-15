@@ -11,79 +11,103 @@ Index:
    - Set `town_ruins.min_duration_hours` to 24 hours ... anything very low like 4 hours will not work.
    - If you want sieges to be restricted by distance-from-nation, set a value for `nation_requires_proximity`
 3. Make the following changes in your Towny townyperms.yml file:
->
-> Create the following town rank:
-> ```
->        guard:
->            - siegewar.town.siege.battle.points
-> ```
->
-> Create the following nation ranks:
-> ```
->        private:
->            - siegewar.nation.siege.battle.points
->            - towny.nation.siege.pay.grade.100
->        sergeant:
->            - siegewar.nation.siege.battle.points
->            - towny.nation.siege.pay.grade.150
->        lieutenant:
->            - siegewar.nation.siege.battle.points
->            - towny.nation.siege.pay.grade.200
->        captain:
->            - siegewar.nation.siege.battle.points
->            - towny.nation.siege.pay.grade.250
->        major:
->            - siegewar.nation.siege.battle.points
->            - towny.nation.siege.pay.grade.300
->        colonel:
->            - siegewar.nation.siege.battle.points
->            - towny.nation.siege.pay.grade.400
->        general:
->            - siegewar.nation.siege.*
->            - towny.nation.siege.pay.grade.500
->            - towny.command.nation.rank.private
->            - towny.command.nation.rank.sergeant
->            - towny.command.nation.rank.lieutenant
->            - towny.command.nation.rank.captain
->            - towny.command.nation.rank.major
->            - towny.command.nation.rank.colonel 
->```
->
-> Add this to the existing town mayor and town assistant ranks:
->``` 
->            - siegewar.town.siege.*
->```
-> 
-> Add these to To the existing town sheriff rank:
->``` 
->            - siegewar.town.siege.battle.points
->            - towny.command.town.rank.guard
->```
->
-> Add these to the existing nation king and nation assistant ranks:
->``` 
->            - siegewar.nation.siege.*
->            - siegewar.command.siegewar.nation.*
->```
->
-> Add these for your server staff:
->``` 
->            - siegewar.immune.to.war.nausea
->            - towny.admin.spawn
->```
->
-> If you want sieges to be restricted by distance-from-nation, 
-> it is suggested (*to avoid capitol-switching exploits*), to rearrange nation permissions so that no player has the following:
->```
->            - towny.command.nation.set.capitol
->            - towny.command.nation.set.king
->```
->
-> If you have the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin installed and wish to use the integration, add this to the existing town mayor and sheriff ranks (and possibly to the guard rank): 
->``` 
->            - siegewar.town.siege.startcannonsession
->```
->
+
+    - [ ] Create the following town rank:
+        <details><summary>Click to expand</summary>
+
+        ```
+        guard:
+            - siegewar.town.siege.battle.points
+        ```
+        </details>
+
+    - [ ] Create the following nation rank:
+        <details><summary>Click to expand</summary>
+
+        ```
+        private:
+            - siegewar.nation.siege.battle.points
+            - towny.nation.siege.pay.grade.100
+        sergeant:
+            - siegewar.nation.siege.battle.points
+            - towny.nation.siege.pay.grade.150
+        lieutenant:
+            - siegewar.nation.siege.battle.points
+            - towny.nation.siege.pay.grade.200
+        captain:
+            - siegewar.nation.siege.battle.points
+            - towny.nation.siege.pay.grade.250
+        major:
+            - siegewar.nation.siege.battle.points
+            - towny.nation.siege.pay.grade.300
+        colonel:
+            - siegewar.nation.siege.battle.points
+            - towny.nation.siege.pay.grade.400
+        general:
+            - siegewar.nation.siege.*
+            - towny.nation.siege.pay.grade.500
+            - towny.command.nation.rank.private
+            - towny.command.nation.rank.sergeant
+            - towny.command.nation.rank.lieutenant
+            - towny.command.nation.rank.captain
+            - towny.command.nation.rank.major
+            - towny.command.nation.rank.colonel
+        ```
+        </details>
+
+    - [ ] Add this to the existing town mayor and town assistant ranks:
+        <details><summary>Click to expand</summary>
+
+        ```
+        - siegewar.town.siege.*
+        ```
+        </details>
+
+    - [ ] Add these to the existing town sheriff rank:
+        <details><summary>Click to expand</summary>
+
+        ```
+            - siegewar.town.siege.battle.points
+            - towny.command.town.rank.guard
+        ```
+        </details>
+
+    - [ ] Add these to the existing nation king and nation assistant ranks:
+        <details><summary>Click to expand</summary>
+
+        ```
+        - siegewar.nation.siege.*
+        - siegewar.command.siegewar.nation.*
+        ```
+        </details>
+
+
+    - [ ] Add these for your server staff in your permission plugin:
+        <details><summary>Click to expand</summary>
+
+        ```
+            - siegewar.immune.to.war.nausea
+            - towny.admin.spawn
+        ```
+        </details>
+
+    - [ ] (Optional) If you want sieges to be restricted by distance-from-nation, it is suggested (*to avoid capitol-switching exploits*), to rearrange nation permissions so that no player has the following:
+        <details><summary>Click to expand</summary>
+
+        ```
+            - towny.command.nation.set.capitol
+            - towny.command.nation.set.king
+        ```
+        </details>
+    
+    - [ ] (Optional) If you have the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin installed and wish to use the integration, add this to the existing town mayor and sheriff ranks (and possibly to the guard rank): 
+        <details><summary>Click to expand</summary>
+
+        ```
+            - siegewar.town.siege.startcannonsession
+        ```
+        </details>
+
 4. If you have the [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) plugin installed, make the following changes in the 'configuration.txt' file as follows, to avoid unnecessarily hiding players in safe areas:
      - `hideifshadow` ... comment this out.
      - `hideifundercover` ... comment this out.
@@ -125,4 +149,4 @@ Index:
 - TNT Nerfing 
   - TNT & TNT Minecarts can unbalance sieges by allowing either side to drop bombs onto the enemy from a great height. 
   - TNT usage can be disabled via the SiegeWar config for siegezone-restricted-blocks.
-  - TNT-Minecart usage must be disabled by a different setting or plugin (otherwise they can be constructed within the town and rolled out against attackers).
+  - TNT-Minecart usage must be disabled by a different setting or plugin (otherwise they can be constructed within the town and rolled out against attackers).```
