@@ -78,6 +78,7 @@ number battle points the enemy earned from capping the banner.
 
 ## PLAYER COMMANDS
 * View Information:
+  - Server SiegeWar Guidebook - `/sw guide` - Opens a convenient book which explains how siege war works, with precise details based on the server's individual setup.
   - Siege - `/sw hud [town name]` - Toggle a convenient HUD on/off, to monitor the progress of a particular siege.
   - Town - `/t` or `/t here` or `/t [town name]` - View detailed information about the siege on the town (if any).
   - Nation - `/n [nation name]` - View the list of sieges the nation is involved in (if any).
