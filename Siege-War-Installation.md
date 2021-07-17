@@ -135,8 +135,8 @@ Index:
    - If you have TownyDynmap 0.85+ installed, Siegewar will automatically integrate with it, by:
      - Changing the map-colour of towns to be the occupier's nation map colour.
 - [Cannons](https://www.spigotmc.org/resources/cannons.56764/)
-  - If you have the Cannons plugin installed, and the Cannons integration set to enabled in the SiegeWar config.yml, the integration works as follows (`0.4.2'):
-    - Cannons situated in a town cannot be fired unless there is a 'Cannon Session' in effect.
+  - If you have the Cannons plugin installed, and the Cannons integration set to enabled in the SiegeWar config.yml, the integration works as follows (`0.4.2`):
+    - Cannons located in a town cannot be fired unless there is a 'Cannon Session' in effect.
     - A Cannon Session starts/refreshes if a town mayor or sheriff (*or other ranks, depending on configuation*) fires a town cannon.
     - While a Cannon Session is in effect, all town cannons can be fired, and all Towny explosion protections for the town are ignored.
     - The cannon session last 3 minutes by default.
