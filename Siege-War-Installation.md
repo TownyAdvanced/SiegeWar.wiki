@@ -60,6 +60,7 @@ Index:
 
         ```
         - siegewar.town.siege.*
+        - siegewar.command.siegewar.town.*
         ```
         </details>
 
