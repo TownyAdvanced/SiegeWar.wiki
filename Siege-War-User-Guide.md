@@ -69,10 +69,10 @@ number battle points the enemy earned from capping the banner.
 * Surrender town: 
   - As a siege defender (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close the the town.
 - **Map Hide**:
-  - `With Pre-Release 0.4.1+`
+  - `0.4.1+`
     - You will automatically disappear from the dynmap once you enter the wilderness or a besieged town.
     - The full gameplay implications of this effect are described [here](https://github.com/TownyAdvanced/SiegeWar/pull/302).
-  - `With Release 0.4.0`
+  - `0.4.0`
      - To disappear from the dynmap, dual-yield any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows.
   - The map-hide effect temporarily de-activates for players in banner control sessions.
 
@@ -85,8 +85,6 @@ number battle points the enemy earned from capping the banner.
 * Assign Military Ranks:
   - Town - `/t rank add [player name] [rank]` - As a mayor, assign `guard` & `sheriff` ranks. As a sheriff, assign `guard` ranks. Guards, sheriffs, and mayors can gain Battle Points if the town is sieged. Mayors can also execute siege surrenders.
   - Nation - `/n rank add [player name] [rank]` - As a king, assign any nation military rank e.g. `private`, `sergeant`, `lieutenant`, `captain`, `major`, `colonel`, or `general`. As a general, assign any of these except `general`. The king, or any soldier, can gain Battle Points in nation/ally sieges. Kings and generals can also execute siege attacks/abandons/invasions/plunders.
-* Release a Town from Occupation: 
-  - `/sw nation release <townname>` - As a king, release a foreign town from occupation.
 * Pay Soldiers: 
   - `/sw nation paysoldiers <amount>` - As a king, make a military salary payment to your soldiers. Each soldier receives a share of the money, based on their military rank.
 * Collect Military Income: 
@@ -95,37 +93,45 @@ number battle points the enemy earned from capping the banner.
     - Military Salary
 * Collect Nation Refund: 
   - `/sw collect` - As a king, if your nation gets deleted for any reason, including capture of your last town, you will be refunded(80%) of the initial setup cost. This command collects that refund.
-* Make Town Peaceful:
-  - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. This status will give your town complete immunity to siege attack, in exchange for a number of disadvantages.
-  - Confirmation Time:
-    - The status will be confirmed in 5 days (or 2 if the town is new). 
-  - Advantages:
-    - The town is immune to sieges
-  - Disadvantages:
-    - Town cannot move homeblock.
-    - Residents cannot receive nation-military ranks. 
-    - Residents are afflicted by war sickness if they enter a siege zone. 
-    - The town might get **peacefully occupied**, using the following rules:
-      - For each peaceful town, every **guardian town** within 75 townblocks exerts a **power-influence** on the peaceful town.
-	    - A guardian town is defined as a non-peaceful nation town of size 30 townblocks (configurable) or more.
-	    - An occupied guardian town exerts influence for its occupier, not for its home nation.
-	    - The strength of influence from any guardian town equals its number of townblocks.
-      - If the peaceful town has a nation,
-	    - The influences of the home nation & foreign enemy nations are greatly amplified,
-	      such that they will always be stronger than the influences of foreign non-enemy nations.
-      - Possible Outcomes:
-	    - A. If there are zero power-influences on the peaceful town, the town will become unoccupied.
-	    - B. If the strongest power-influence belongs to the peaceful town's home nation, the town will become unoccupied.
-	    - C. If the strongest power-influence belongs to a foreign nation, the town will get peacefully occupied by that nation.
-* Make Town Not-Peaceful:
-  - `/t toggle peaceful` - As a mayor, declare your town to be not-peaceful. 
-  - Confirmation Time:
-    - The status will be confirmed in 5 days (or 2 if the town is new). 
-  - Effects:
-    - Peacefulness & all its effects will be removed.
-    - Occupation will NOT be removed.
-    - Any occupier the town had, prior to turning peaceful, will be restored.
-* Make nation peaceful:
+* Manage Occupation Peacefully:
+  - `/sw nation removeoccupation <town>` - As a king, peacefully remove your nation's occupation of a town.
+  - `/sw nation transferoccupation <town> <nation>` - As a king, invite another nation to peacefully occupy a town which you currently occupy. (`0.4.2+`)
+  - `/sw town inviteoccupation <nation>` - As a mayor, invite a nation to peacefully occupy your town. (`0.4.2+`)
+* Manage Town Peacefulness
+  - Make Town Peaceful:
+    - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. This status will give your town complete immunity to siege attack, in exchange for a number of disadvantages.
+    - Confirmation Time:
+      - The status will be confirmed in 5 days (or 2 if the town is new). 
+    - Advantages:
+      - The town is immune to sieges
+    - Disadvantages:
+      - Town cannot move homeblock.
+      - Residents cannot receive nation-military ranks. 
+      - Residents are afflicted by war sickness if they enter a siege zone. 
+      - The town might get **peacefully occupied**, using the following rules:
+```
+      1. For each peaceful town, every **guardian town** within 75 townblocks exerts a **power-influence** on the peaceful town.
+	 - A guardian town is defined as a non-peaceful nation town of size 30 townblocks (configurable) or more.
+	 - An occupied guardian town exerts influence for its occupier, not for its home nation.
+	 - The strength of influence from any guardian town equals its number of townblocks.
+      
+      2. If the peaceful town has a nation, the influences of the home nation & foreign enemy nations are greatly amplified, 
+         such that they will always be stronger than the influences of foreign non-enemy nations.
+      
+      3. Possible Outcomes:
+	 A. If there are zero power-influences on the peaceful town, the town will become unoccupied.
+	 B. If the strongest power-influence belongs to the peaceful town's home nation, the town will become unoccupied.
+	 C. If the strongest power-influence belongs to a foreign nation, the town will get peacefully occupied by that nation.
+```
+  - Make Town Not-Peaceful:
+    - `/t toggle peaceful` - As a mayor, declare your town to be not-peaceful. 
+    - Confirmation Time:
+      - The status will be confirmed in 5 days (or 2 if the town is new). 
+    - Effects:
+      - Peacefulness & all its effects will be removed.
+      - Occupation will NOT be removed.
+      - Any occupier the town had, prior to turning peaceful, will be restored.
+* Manage Nation Peacefulness
   - If all towns in a nation are Peaceful, the nation is considered to be Peaceful.
 
 ## ADMIN COMMANDS
