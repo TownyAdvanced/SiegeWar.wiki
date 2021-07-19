@@ -125,7 +125,7 @@ number battle points the enemy earned from capping the banner.
       3. Possible Outcomes:
 	 A. If there are zero power-influences on the peaceful town, the town will become unoccupied.
 	 B. If the strongest power-influence belongs to the peaceful town's home nation, the town will become unoccupied.
-	 C. If the strongest power-influence belongs to a foreign nation, the town will get peacefully occupied by that nation.
+	 C. If the strongest power-influence belongs to a foreign nation, the town will become peacefully occupied by that nation.
 ```
   - Make Town Not-Peaceful:
     - `/t toggle peaceful` - As a mayor, declare your town to be not-peaceful. 
