@@ -3,7 +3,7 @@
   - `0.4.1+`
     - Automatically disappear from the dynmap once you enter the wilderness or a besieged town:
       - Unlocks military tactics (*e.g. stealth*), which are impossible in an 'all-seeing' dynmap.
-      - Increases immersion/fear/tension, by hiding the exact positions of dangerous enemies.
+      - Increases immersion/fear/tension, by hiding the exact positions of enemy players.
       - Multiple interesting secondary implications also e.g. navigation becomes more immersive and long-distance travel is assisted by xyz information from the standard F3 display. All implications are described [here](https://github.com/TownyAdvanced/SiegeWar/pull/302).
   - `0.4.0`
      - Disappear from the dynmap by dual-yield any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows.
