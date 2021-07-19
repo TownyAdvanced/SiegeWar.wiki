@@ -8,7 +8,7 @@
   - `0.4.0`
      - Disappear from the dynmap by dual-yield any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows.
        - Gives an advantage to experienced players
-       - However, because of inconsistent/limited usage, this hiding-mode does not enrich the overall server experience.
+       - However, because of inconsistent/limited usage, this triggered-mode does not enrich the overall server experience.
   - The map-hide effect will de-activate while you are in a banner control session.
 * Start **Siege**: 
   - Place a coloured banner in the wilderness close to a town. 
