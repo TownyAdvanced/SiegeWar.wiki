@@ -10,7 +10,7 @@
        - Gives an advantage to experienced players
        - However, because of inconsistent/limited usage, this mode does not enrich the overall server experience.
   - The map-hide effect will de-activate while you are in a banner control session.
-* Start **Siege**: 
+* Start Siege: 
   - Place a coloured banner in the wilderness close to a town. 
     - This action will start a new siege at the town.
   - The type of siege depends on the scenario:
