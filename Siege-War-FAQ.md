@@ -7,7 +7,7 @@ A.
    - Casual players find it difficult to acquire God-Sets.
    - Casual players die quickly in PVP combat.
    - Therefore, if a server allowed equipment to drop on death during sieges:
-     - Many armies would refuse to allow an own-team casual player to enter direct siege-combat, because:
+     - Many armies would refuse to allow an own-team casual player to enter direct combat, because:
        - If the casual player was equipped by the army, that equipment would soon be lost by the army, and gained by the enemy.
        - If the casual player brought their own equipment, that equipment would soon be gained by the enemy
        - If the casual player had no equipment, the player would die very quickly and incur a siege-point loss.
