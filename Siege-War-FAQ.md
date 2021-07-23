@@ -1,36 +1,32 @@
 *******
-
-Q. 
-Should I leave the "Keep Inventory with Degrade on Siege Death" feature enabled on my server?
+Q. Why do players in sieges keep equipment when they die ?
 
 A.
-Yes, it is enabled out-of-the-box, and recommended, for 3 reasons:
- 1. Server Balance
-    - On a Towny server, dropping a God-Set during a war, is not the same as dropping it on a Survival server.
-    - This is because that God-Set is taken by a geopolitical enemy, not by some random passer-by.
-    - Thus, strong nations can "snowball", while weak ones get left in the dust.
-    - This is a well recognized effect on Factions servers, leading to the inevitability of one nation becoming the "winner", 
-      and every else "vibing until a reset".
+1. Provides a Good Experience For Casual Players: 
+   - Combat-equipment is a critical war-asset (especially Netherite/Diamond God-Sets) *on most servers*
+   - Casual players find it difficult to acquire God-Sets.
+   - Casual players die quickly in PVP combat.
+   - Therefore, if a server allowed equipment to drop on death during sieges:
+     - Many armies would refuse to allow an own-team casual player to enter direct siege-combat, because:
+       - If the casual player is equipped by the army, that equipment will soon be lost by the army, and gained by the enemy.
+       - If the casual player brings their own equipment, that equipment will soon be gained by the enemy
+       - If the casual player has no equipment, the player will die very quickly and incur a siege-point loss.
+     - Some armies might allow casual players in indirect roles, such as carrying potions.
+     - Most casual players would refuse to enter the war system under these conditions, because any involvement would be limited and simply not as much fun as other combat games where they can fight straight away (_e.g. COD, Battlefield etc._)
 
- 2. Player Happiness from Siege Costs/Benefits
-    - Feature enabled:
-      - Strong players/nations are moderately happy. They get regular public victory announcements, plus plunder at the end of attack-sieges.
-      - Weak players/nations are moderately happy. They get regularly defeated in battles, but they get to keep their prized God-Sets, allowing them a chance to continue competing in sieges and geopolitics.
-    - Feature disabled:
-      - Strong players/nations are very happy. They get regular influxes of God-Sets from defeated opponents. snowballing their nations to complete dominance.
-      - Weak players/nations are very unhappy. They constantly lose God-Sets to snowballed opposition, ultimately losing all ability to compete in sieges or geopolitics. Be wary of self-serving assertions from dedicated players who may insist that casual players can quickly and easily replace their God-Sets. This is rarely the case. If you are unsure, survey your casual players on the matter.
-    - Thus, **You cannot make one group *very* happy without making the other group *very* unhappy**. 
-      - It is recommended to strike a balance and keep both groups moderately happy, by using the out-of-the-box settings.
-
- 3. Total Daily Combat Duration
-    - If inventory were to be kept with a very low degradation rate, combat might last on and off the whole day.
-      - For example, if the degradation rate were 10%, each player could die 9 times before they had to take a break and go find another God Set.
-      - Thus the default degradation rate is 20%, allowing each player to die just 4 times before having to take a break.
-    - If a server staff finds the total daily combat duration is still too large, it can very effectively resolve the issue by:
-      - Adjusting the degrade further upwards to as much as 100%.
-      - Reducing the duration or frequency of battle sessions.
-
-***
+2. Avoids a Quick Server Reset:
+   - The Minecraft playerbase is quite young, and anecdotally, we see that:
+     - Nations rarely surrender a siege when it would be sensible for their long-term prospects that they do so.
+     - Rather, nations often keep fighting a siege until they cannot.
+   - Therefore, if a server allowed equipment to drop on death during sieges:
+     - The two sides will keep fighting until the losing team transfers all its god sets to the winning team (via deaths).
+     - The winning team will end up with more equipment than it started with.
+     - This extra equipment will help that team win the next siege.
+     - After winning the next siege, the team will have even more equipment, and even better chance to win the siege after. And so on.....
+     - Therefore, teams skilled in PVP combat will 'snowball', until they have vast stores of god-sets, while opposing teams will find their stores empty of sets and unable to resist.
+     - Therefore, just like in Factions, a few months after such a server starts, a "winner" nation or coalition will emerge, initiating a period of geopolitical staleness which will be unacceptable to the playerbase, and a reset will be required to avoid server decline.
+     
+*******
 
 Q. There is a nation with many soldiers which is weak in PVP skills, which is using 'AFK' tactics to win battles using timed points when the enemy is not at the siege. What should I do?
 
