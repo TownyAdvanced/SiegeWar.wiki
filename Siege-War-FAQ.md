@@ -12,7 +12,7 @@ A.
        - If the casual player brought their own equipment, that equipment would soon be gained by the enemy.
        - If the casual player had no equipment, the player would die very quickly and incur a siege-point loss.
      - Some armies could possibly allow casual players in indirect roles, such as carrying potions.
-     - Most casual players would refuse to enter the war system under these conditions, because any involvement would be limited and simply not as much fun as other combat games where they can fight straight away (_e.g. COD, Battlefield etc._).
+     - Most casual players would refuse to enter the war system under these conditions, because any involvement would be limited and simply not as much fun as other combat games where they can fight straight away (_e.g. COD).
 
 2. Avoids a Quick Server Reset:
    - The Minecraft playerbase is quite young, and anecdotally, we see that:
