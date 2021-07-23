@@ -1,7 +1,7 @@
 *******
-Q. Why do players in sieges keep equipment when they die ?
+**Q.** Why do players in sieges keep equipment when they die ?
 
-A. This effect is caused by the `keep_inventory_on_siege_death` config setting, for the following 2 reasons:
+**A.** This effect is caused by the `keep_inventory_on_siege_death` config setting, for these reasons:
 
 1. Provides a Good Experience For Casual Players: 
    - Combat-equipment is a critical military asset on most servers (*especially Netherite/Diamond God-Sets*).
@@ -26,7 +26,18 @@ A. This effect is caused by the `keep_inventory_on_siege_death` config setting, 
      - Therefore, large teams skilled in PVP often "snowball", until they have large stores of god-sets, while opposing teams find themselves with vastly fewer sets, and with no chance at all to resist resist effectively.
      - Therefore, like Factions, a few months after such a server starts, a "winner" nation or coalition often emerges, initiating a period of geopolitical staleness which is unacceptable to the playerbase, and a reset is usually executed to avoid server decline.
      
-*******
+***
+
+**Q.** Why do players disappear from the dynmap when they are in the wilderness or besieged-towns ?
+
+**A.** This effect is caused by the `map_hiding` config setting, for these reasons:
+
+1. Almost no other successful PVP combat game continually reveals the map-positions of opposing players. The Minecraft-Dynmap is an extreme outlier.
+2. Without Map-Hiding, gameworld immersion is reduced, with player attention drawn from the visual experience of the gameworld, and focused instead on the dynmap website.
+3. Without Map-Hiding, the fear and tension natural to war are reduced, as when the nearby dynmap is clear, players can be confident that no large enemy force is nearby.
+4. Without Map-Hiding, a wide variety of normal stealth tactics are impossible, such as secret marches, unexpected reinforcements, and large-scale ambushes.
+
+***
 
 Q. There is a nation with many soldiers which is weak in PVP skills, which is using 'AFK' tactics to win battles using timed points when the enemy is not at the siege. What should I do?
 
@@ -45,16 +56,6 @@ A.
   - With this release, the system now comes with an effective "Anti-AFK" feature, called the "Banner Control Reversal Bonus", which allows strong PVP'ers to completely reverse the timed point gains from weaker opponents who attempt the AFK strategy. 
   - The release also provides mechanisms to amplify the mitigation as much as they want, via increasing battle session length, preventing night-time sieges, or enabling the counter attack booster feature.
   - With this release there is no need to set the death points very high and the timed points very low.
-
-***
-
-Q. Should I leave 'Map Sneaking' enabled on my server ?
-
-A. 
-- This feature is a core part of all modern (and older) successful online battle games.  Think Counterstrike, Call of Duty, or Battlefield -> you cannot constantly see where the enemy is -> that would completely remove the element of *the unknown/unexpected* from the battlefield.   
-- On the other hand, servers may use the dynmap to advertise the number of players online etc, which is important too.
-- But consider that map sneaking is not on all the time. Its usage can be restricted as a server wishes. The default settings already exclude players doing building activities.
-- Servers can decide for themselves whether the enhanced battle experience is worth the small drop in visual population indicators on the dynmap. 
 
 ***
 
