@@ -1,30 +1,30 @@
 *******
 Q. Why do players in sieges keep equipment when they die ?
 
-A.
+A. This effect is caused by the `keep_inventory_on_siege_death` config setting, for the following 2 reasons:
+
 1. Provides a Good Experience For Casual Players: 
    - Combat-equipment is a critical military asset on most servers (*especially Netherite/Diamond God-Sets*).
-   - Casual players find it difficult to acquire God-Sets.
+   - Casual players find it difficult to acquire essential equipment (*e.g. God-Sets + many potions*).
    - Casual players die quickly in PVP combat.
-   - Therefore, if a server allowed equipment to drop on siege-death:
-     - Many armies would refuse to allow an casual players into combat for their own team, because:
-       - If the player was equipped by the army, that equipment would soon be lost by the team, and gained by the enemy.
-       - If the player brought their own equipment, that equipment would soon be gained by the enemy.
-       - If the player had no equipment, the player would die very quickly and incur a siege-point loss.
-     - Some armies could possibly allow casual players in indirect roles, such as carrying potions.
-     - Many casual players would refuse to enter the war system under these conditions, because any involvement would be limited, and simply not as much fun as other combat games where they can fight straight away (_e.g. COD_).
+   - Therefore, in servers without this feature:
+     - Many armies refuse to allow casual players into direct combat for their own team, because:
+       - If the player is equipped by the army, that equipment will soon be lost by the team, and gained by the enemy.
+       - If the player brings their own equipment, that equipment will soon be gained by the enemy.
+       - If the player brings no equipment, that player will die very quickly and incur a siege-point loss.
+     - Some armies sometimes allow casual players in indirect roles e.g. carrying potions.
+     - Many casual players refuse to enter the war system under these conditions, because their involvement is highly limited, and simply not as much fun as other combat games where they can fight straight away (_e.g. COD_).
 
 2. Avoids a Quick Server Reset:
    - The Minecraft playerbase is quite young, and anecdotally, we see that:
-     - Nations rarely surrender a siege when it would be sensible for their long-term prospects to do so.
-     - Rather, nations often keep fighting a siege until they cannot.
-   - Therefore, if a server allowed equipment to drop on siege-death:
-     - The two teams would keep fighting until the losing team transferred all its god sets to the winning team (via deaths).
-     - The winning team would end up with more equipment than it started with.
-     - This extra equipment would help that team win the next siege.
-     - After winning that next siege, the team would have even more equipment, and even better chance to win the siege after. Rinse & Repeat.
-     - Therefore, teams skilled in PVP combat would 'snowball', until they had vast stores of god-sets, while opposing teams would themselves with vastly fewer sets, and unable to resist effectively.
-     - Thus, just like Factions, a few months after such a server starts, a "winner" nation or coalition would emerge, initiating a period of geopolitical staleness which would be unacceptable to the playerbase, and a reset would be required to avoid server decline.
+     - Nations rarely surrender a siege, even when it would be sensible for their long-term prospects to do so.
+     - Rather, nations often keep fighting a siege until they can no longer fight.
+   - Therefore, in servers without this feature:
+     - The two opposing siege-teams keep fighting until the losing team transfers all its god sets to the winning team (via deaths).
+     - The winning team ends up with more equipment than it started with.
+     - This extra equipment helps the winning team win its next siege, giving it even more equipment and even better chance to win again. Rinse & Repeat.
+     - Therefore, large teams skilled in PVP often "snowball", until they have large stores of god-sets, while opposing teams find themselves with vastly fewer sets, and with no chance at all to resist resist effectively.
+     - Therefore, like Factions, a few months after such a server starts, a "winner" nation or coalition often emerges, initiating a period of geopolitical staleness which is unacceptable to the playerbase, and a reset is usually executed to avoid server decline.
      
 *******
 
