@@ -1,9 +1,7 @@
 *******
 **Q.** Why do players in sieges keep equipment when they die ?
-
-**A.** This effect is caused by the `keep_inventory_on_siege_death` config setting, for these reasons:
-
-1. Provides a Good Experience For Casual Players: 
+<br>**A.** This effect is caused by the `keep_inventory_on_siege_death` config setting, for these reasons:
+1. **Allows "Casual Players" To have A good experience:** 
    - Combat-equipment is a critical military asset on most servers (*especially Netherite/Diamond God-Sets*).
    - Casual players find it difficult to acquire essential equipment (*e.g. God-Sets + many potions*).
    - Casual players die quickly in PVP combat.
@@ -14,8 +12,7 @@
        - If the player brings no equipment, that player will die very quickly and incur a siege-point loss.
      - Some armies sometimes allow casual players in indirect roles e.g. carrying potions.
      - Many casual players refuse to enter the war system under these conditions, because their involvement is highly limited, and simply not as much fun as other combat games where they can fight straight away (_e.g. COD_).
-
-2. Avoids a Quick Server Reset:
+2. **Avoids a Quick Server Reset:**
    - The Minecraft playerbase is quite young, and anecdotally, we see that:
      - Nations rarely surrender a siege, even when it would be sensible for their long-term prospects to do so.
      - Rather, nations often keep fighting a siege until they can no longer fight.
@@ -24,20 +21,50 @@
      - The winning team ends up with more equipment than it started with.
      - This extra equipment helps the winning team win its next siege, giving it even more equipment and even better chance to win again. Rinse & Repeat.
      - Therefore, large teams skilled in PVP often "snowball", until they have large stores of god-sets, while opposing teams find themselves with vastly fewer sets, and with no chance at all to resist resist effectively.
-     - Therefore, like Factions, a few months after such a server starts, a "winner" nation or coalition often emerges, initiating a period of geopolitical staleness which is unacceptable to the playerbase, and a reset is usually executed to avoid server decline.
-     
+     - Therefore, like Factions, a few months after such a server starts, a "winner" nation or coalition often emerges, initiating a period of geopolitical staleness which is unacceptable to the playerbase, and a reset is usually executed to avoid server decline. 
 ***
-
+**Q.** Why doesn't an invading nation simply transfer a town into itself, rather than this occupation thing ?
+<br>**A.** Multiple Reasons:
+1. **Allows "Shopkeeper players" to have a good experience:**
+   - In servers with public nation spawns, but without public town spawns, a nation capital town often serves as a shop. 
+   - A simple-transfer system would cause an invasion of such a town to remove the public spawn, effectively destroying the shop.
+2. **Allows "Nation-Community players" to have a good experience:"**
+   - For many players, a key benefit of nations is the ability to play with your friends, with a nation becoming a community of players
+   - Such players enjoy being officially part of the same exclusive group in the gameworld, and sharing a nation chat channel.
+   - A simple-transfer system would regularly tear up such communities, much to the upset of these types of players.
+3. **Provides more diplomatic options e.g.:**
+   - Town in its home nation and unoccupied = **Unoccupied**. Residents are generally satisfied to be in the nation
+   - Town in its home nation and occupied = **Military occupation**. Residents are reluctant to associated with the nation which invaded, but they have no choice.
+   - Town in its occupiers nation and occupied = **Annexed**. Town has agreed to join the nation of its occupier, usually by threats/bribery etc. The town is moving towards being a trusted member of the occupier nation, but some residents still resist. _Send the secret police._
+   - All towns in a nation unoccupied, but same colours as a nearby powerful nation = **Vassal/Protectorate**
+     - The towns are not under occupation, so this is not a military occupation or annexation.
+     - But neither is it an alliance.
+     - Rather, the nation has done a deal with a nearby powerful nation.
+     - This deal involved changing colour and some other diplomatic arrangements also.
+     - In return the nation is now vassal, or protectorate if the more powerful nation.
+***
 **Q.** Why do players disappear from the dynmap when they are in the wilderness or besieged-towns ?
-
-**A.** This effect is caused by the `map_hiding` config setting, for these reasons:
-
+<br>**A.** This effect is caused by the `map_hiding` config setting, for these reasons:
 1. Almost no other successful PVP combat game continually reveals the map-positions of opposing players. The Minecraft-Dynmap is an extreme outlier.
 2. Without Map-Hiding, gameworld immersion is reduced, with player attention drawn from the visual experience of the gameworld, and focused instead on the dynmap website.
 3. Without Map-Hiding, the fear and tension natural to war are reduced, as when the nearby dynmap is clear, players can be confident that no large enemy force is nearby.
 4. Without Map-Hiding, a wide variety of normal stealth tactics are impossible, such as secret marches, unexpected reinforcements, and large-scale ambushes.
-
 ***
+**Q.** A town is peaceful and does not wish to fight. What should they do ?
+<br>**A.** The mayor should toggle the town to peaceful using `/t toggle peaceful`. See the user guide for more details.
+***
+**Q.** An entire nation is peaceful and does not wish to fight. What should they do ?
+<br>**A.** Every town in the nation should go peaceful using `/t toggle peaceful`. See the user guide for more details.
+***
+**Q.** Non-official siege participants are trolling in the siege zone. What do I do ?
+<br>**A.** Options:
+1. Ensure the `keep_inventory_on_siege_death` setting is set to true
+   - This setting strongly discourages non-ranked players in the siege zone, because unlike soldiers, such participants take a huge hit on death by losing their inventory
+2. Consider setting the `punish_non_siege_participants_in_siege_zone` to true.
+   - WARNING: Be aware that severe restrictions on non-official participants will punish certain legitimate types of siege participants, such as nomads who want to help one side, non-nation town members, mercenaries, secret allies, battlefield reporters, and explorers/traders/builders who just happen to be passing through the area
+***
+
+
 
 Q. There is a nation with many soldiers which is weak in PVP skills, which is using 'AFK' tactics to win battles using timed points when the enemy is not at the siege. What should I do?
 
@@ -59,17 +86,7 @@ A.
 
 ***
 
-Q. A town is peaceful and does not wish to fight. What can I do ?
 
-A. The mayor should toggle the town to peaceful using `/t toggle peaceful`. See the user guide for more details.
-
-***
-
-Q. An entire nation is peaceful and does not wish to fight. What can I do ?
-
-A. Every town in the nation should go peaceful using `/t toggle peaceful`. See the user guide for more details.
-
-***
 
 Q. A handful of large nations are starting to dominate my server. What can I do ?
 
@@ -88,15 +105,6 @@ A.
      - Take the town/nation peaceful in order to regroup
 ***
 
-Q. Non-official siege participants are trolling in the siege zone. What do I do ?
-
-A. 
-1. Ensure the 'keep_inventory_on_siege_death' is on
-   - This setting strongly discourages non-ranked players in the siege zone, because unlike soldiers, such participants take a huge hit on death by losing their inventory
-   - Consider enabling the "punish_non_siege_participants_in_siege_zone" feature.
-   - WARNING: Be aware that severe restrictions on non-official participants will punish certain legitimate types of siege participants, such as nomads who want to help one side, non-nation town members, mercenaries, secret allies, battlefield reporters, and explorers/traders/builders who just happen to be passing through the area
-
-***
 
 Q. Players are griefing the siegezone. What can I do ?
 A. 
