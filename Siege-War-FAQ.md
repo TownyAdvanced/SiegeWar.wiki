@@ -32,7 +32,7 @@
    - For many players, a key benefit of nations is the ability to play with your friends, with a nation becoming a community of players
    - Such players enjoy being officially part of the same exclusive group in the gameworld, and sharing a nation chat channel.
    - A simple-transfer system would regularly tear up such communities, much to the upset of these types of players.
-3. **Provides more diplomatic options e.g.:**
+3. **Provides more diplomatic options:**
    - Town in its home nation and unoccupied = **Unoccupied**. Residents are generally satisfied to be in the nation
    - Town in its home nation and occupied = **Military occupation**. Residents are reluctant to associated with the nation which invaded, but they have no choice.
    - Town in its occupiers nation and occupied = **Annexed**. Town has agreed to join the nation of its occupier, usually by threats/bribery etc. The town is moving towards being a trusted member of the occupier nation, but some residents still resist. _Send the secret police._
