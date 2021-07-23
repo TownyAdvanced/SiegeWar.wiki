@@ -42,9 +42,9 @@
      - Rather, the nation has done a deal with a nearby powerful nation.
      - This deal involved changing colour and some other diplomatic arrangements also.
      - In return the nation is now vassal, or protectorate if the more powerful nation.
-3. **Players can still get extract money from occupied towns:**
+3. **Players can still extract money from occupied towns:**
    - Some players may be upset that they are not immediately granted a regular flow of tax money after they occupy a town.
-   - These players need to understand that taxing an occupied territory is not easy in either SW or RL.
+   - These players need to understand that taxing an occupied territory is not easy in either RL or SW.
    - Instead they should exploit the benefits of military occupation:
      - The nation now occupies the town indefinitely. 
      - The nation can attack and plunder the town again (suppression siege).
