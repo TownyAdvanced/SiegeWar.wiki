@@ -9,10 +9,10 @@ A.
    - Therefore, if a server allowed equipment to drop on death during sieges:
      - Many armies would refuse to allow an own-team casual player to enter direct combat, because:
        - If the casual player was equipped by the army, that equipment would soon be lost by the army, and gained by the enemy.
-       - If the casual player brought their own equipment, that equipment would soon be gained by the enemy
+       - If the casual player brought their own equipment, that equipment would soon be gained by the enemy.
        - If the casual player had no equipment, the player would die very quickly and incur a siege-point loss.
      - Some armies could possibly allow casual players in indirect roles, such as carrying potions.
-     - Most casual players would refuse to enter the war system under these conditions, because any involvement would be limited and simply not as much fun as other combat games where they can fight straight away (_e.g. COD, Battlefield etc._)
+     - Most casual players would refuse to enter the war system under these conditions, because any involvement would be limited and simply not as much fun as other combat games where they can fight straight away (_e.g. COD, Battlefield etc._).
 
 2. Avoids a Quick Server Reset:
    - The Minecraft playerbase is quite young, and anecdotally, we see that:
@@ -23,7 +23,7 @@ A.
      - The winning team would end up with more equipment than it started with.
      - This extra equipment would help that team win the next siege.
      - After winning that next siege, the team would have even more equipment, and even better chance to win the siege after. Rinse & Repeat.
-     - Therefore, teams skilled in PVP combat would 'snowball', until they had vast stores of god-sets, while opposing teams would themselves with vastly fewer sets, and unable to resist effectivelty.
+     - Therefore, teams skilled in PVP combat would 'snowball', until they had vast stores of god-sets, while opposing teams would themselves with vastly fewer sets, and unable to resist effectively.
      - Thus, just like in Factions, a few months after such a server starts, a "winner" nation or coalition would emerge, initiating a period of geopolitical staleness which would be unacceptable to the playerbase, and a reset would be required to avoid server decline.
      
 *******
