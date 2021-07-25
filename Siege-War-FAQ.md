@@ -2,10 +2,10 @@
 **Q.** Why do players in sieges keep equipment when they die ?
 <br>**A.** This effect is caused by the `keep_inventory_on_siege_death` config setting, for these reasons:
 1. **Allows "Casual Players" To have A good experience:** 
-   - Combat-equipment is a critical military asset on most servers (*especially Netherite/Diamond God-Sets*).
+   - Combat-equipment is a critical asset on most Minecraft-War servers (*especially Netherite/Diamond God-Sets*).
    - Casual players find it difficult to acquire essential equipment (*e.g. God-Sets + many potions*).
    - Casual players die quickly in PVP combat.
-   - Therefore, in servers without this feature:
+   - Therefore, in servers without the keep-inventory-with-degrade feature:
      - Many armies refuse to allow casual players into direct combat for their own team, because:
        - If the player is equipped by the army, that equipment will soon be lost by the team, and gained by the enemy.
        - If the player brings their own equipment, that equipment will soon be gained by the enemy.
