@@ -54,10 +54,15 @@
 ***
 **Q.** Why do players disappear from the dynmap when they are in the wilderness or besieged-towns ?
 <br>**A.** This effect is caused by the `map_hiding` config setting, for these reasons:
-1. Almost no other successful PVP combat game continually reveals the map-positions of opposing players. The Minecraft-Dynmap is an extreme outlier.
-2. Without Map-Hiding, gameworld immersion is reduced, with player attention drawn from the visual experience of the gameworld, and focused instead on the dynmap website.
+1. No known successful PVP combat game publicly reveals the map-positions of opposing teams. The Minecraft-Dynmap is an extreme outlier.
+2. Without Map-Hiding, a wide variety of normal stealth tactics are impossible, such as secret marches, unexpected reinforcements, and large-scale ambushes.
 3. Without Map-Hiding, the fear and tension natural to war are reduced, as when the nearby dynmap is clear, players can be confident that no large enemy force is nearby.
-4. Without Map-Hiding, a wide variety of normal stealth tactics are impossible, such as secret marches, unexpected reinforcements, and large-scale ambushes.
+4. Without Map-Hiding, server immersion is reduced, with player attention drawn from the visual experience of the gameworld, and focused instead on the dynmap website.
+5. Map-hiding does makes navigation slightly more difficult, because of course the player cannot see their own position on the dynmap. However this problem is heavily mitigated, because the player can still Navigate effectively using multiple methods:
+   - Press F3, get the XYZ information, and compare it to the dynmap.
+   - Observe nearby visible landmarks, and compare them to the dynmap.
+   - Use native minecraft maps, where the player position is visually marked.
+   - Use a client minimap (if allowed).
 ***
 **Q.** A town is peaceful and does not wish to fight. What should they do ?
 <br>**A.** The mayor should toggle the town to peaceful using `/t toggle peaceful`. See the user guide for more details.
