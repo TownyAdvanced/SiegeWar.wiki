@@ -1,27 +1,11 @@
 *******
-**Q.** Why do players in sieges keep equipment when they die ?
-<br>**A.** This effect is caused by the `keep_inventory_on_siege_death` config setting, for these reasons:
-1. **Allows "Casual Players" To have A good experience:** 
-   - Combat-equipment is a critical asset on most Minecraft-War servers (*especially Netherite/Diamond God-Sets*).
-   - Casual players find it difficult to acquire essential equipment (*e.g. God-Sets + many potions*).
-   - Casual players die quickly in PVP combat.
-   - Therefore, in servers without the keep-inventory-with-degrade feature:
-     - Many armies refuse to allow casual players into direct combat for their own team, because:
-       - If the player is equipped by the army, that equipment will soon be lost by the team, and gained by the enemy.
-       - If the player brings their own equipment, that equipment will soon be gained by the enemy.
-       - If the player brings no equipment, that player will die very quickly and incur a siege-point loss.
-     - Some armies sometimes allow casual players in indirect roles e.g. carrying potions.
-     - Many casual players refuse to enter the war system under these conditions, because their involvement is highly limited, and simply not as much fun as other combat games where they can fight straight away (_e.g. COD_).
-2. **Avoids a Quick Server Reset:**
-   - The Minecraft playerbase is quite young, and anecdotally, we see that:
-     - Nations rarely surrender a siege, even when it would be sensible for their long-term prospects to do so.
-     - Rather, nations often keep fighting a siege until they can no longer fight.
-   - Therefore, in servers without this feature:
-     - The two opposing siege-teams keep fighting until the losing team transfers all its god sets to the winning team (via deaths).
-     - The winning team ends up with more equipment than it started with.
-     - This extra equipment helps the winning team win its next siege, giving it even more equipment and even better chance to win again. Rinse & Repeat.
-     - Therefore, large teams skilled in PVP often "snowball", until they have large stores of god-sets, while opposing teams find themselves with vastly fewer sets, and with no chance at all to resist resist effectively.
-     - Therefore, like Factions, a few months after such a server starts, a "winner" nation or coalition often emerges, initiating a period of geopolitical staleness which is unacceptable to the playerbase, and a reset is usually executed to avoid server decline. 
+**Q.** How do I adjust battle sessions so that my players can fight 24/7 ?
+<br>**A.**:
+1. If you allow sieging for 24 hours every day, then opposing teams will have trouble co-ordinating their playtime schedules, thus reducing PVP on your server and making sieges more boring.
+2. Instead you should try to strike a balance between setting up popular battle times (_to help players co-ordinate their playtime schedules_), and facilitating cross-timezone players.
+3. Some servers get good results from setting up more battle time on weekends, and less on weekdays.
+4. Some servers get good results from setting the battle session duration to 2 hours, instead of 1.
+5. It is recommended to keep at least a 5 minute break between each battle session, to take care of player health.
 ***
 **Q.** Why doesn't an invading nation simply transfer a town into itself, rather than this occupation thing ?
 <br>**A.** Multiple Reasons:
@@ -65,11 +49,29 @@
    - Use native minecraft maps, where the player position is visually marked.
    - Use a client minimap (if allowed).
 ***
-**Q.** A town is peaceful and does not wish to fight. What should they do ?
-<br>**A.** The mayor should toggle the town to peaceful using `/t toggle peaceful`. See the user guide for more details.
-***
-**Q.** An entire nation is peaceful and does not wish to fight. What should they do ?
-<br>**A.** Every town in the nation should go peaceful using `/t toggle peaceful`. See the user guide for more details.
+**Q.** Why do players in sieges keep equipment when they die ?
+<br>**A.** This effect is caused by the `keep_inventory_on_siege_death` config setting, for these reasons:
+1. **Allows "Casual Players" To have A good experience:** 
+   - Combat-equipment is a critical asset on most Minecraft-War servers (*especially Netherite/Diamond God-Sets*).
+   - Casual players find it difficult to acquire essential equipment (*e.g. God-Sets + many potions*).
+   - Casual players die quickly in PVP combat.
+   - Therefore, in servers without the keep-inventory-with-degrade feature:
+     - Many armies refuse to allow casual players into direct combat for their own team, because:
+       - If the player is equipped by the army, that equipment will soon be lost by the team, and gained by the enemy.
+       - If the player brings their own equipment, that equipment will soon be gained by the enemy.
+       - If the player brings no equipment, that player will die very quickly and incur a siege-point loss.
+     - Some armies sometimes allow casual players in indirect roles e.g. carrying potions.
+     - Many casual players refuse to enter the war system under these conditions, because their involvement is highly limited, and simply not as much fun as other combat games where they can fight straight away (_e.g. COD_).
+2. **Avoids a Quick Server Reset:**
+   - The Minecraft playerbase is quite young, and anecdotally, we see that:
+     - Nations rarely surrender a siege, even when it would be sensible for their long-term prospects to do so.
+     - Rather, nations often keep fighting a siege until they can no longer fight.
+   - Therefore, in servers without this feature:
+     - The two opposing siege-teams keep fighting until the losing team transfers all its god sets to the winning team (via deaths).
+     - The winning team ends up with more equipment than it started with.
+     - This extra equipment helps the winning team win its next siege, giving it even more equipment and even better chance to win again. Rinse & Repeat.
+     - Therefore, large teams skilled in PVP often "snowball", until they have large stores of god-sets, while opposing teams find themselves with vastly fewer sets, and with no chance at all to resist resist effectively.
+     - Therefore, like Factions, a few months after such a server starts, a "winner" nation or coalition often emerges, initiating a period of geopolitical staleness which is unacceptable to the playerbase, and a reset is usually executed to avoid server decline. 
 ***
 **Q.** Non-official siege participants are trolling in the siege zone. What do I do ?
 <br>**A.** Options:
