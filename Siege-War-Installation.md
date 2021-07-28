@@ -7,9 +7,8 @@ Index:
 1. Ensure your server is running Towny 0.97.0.0 or newer.
 2. Make the following changes in your Towny config.yml file:
    - Enable `bankruptcy` ... ensures towns don't get deleted or ruined if they are plundered.
-   - Enable `town_ruins` ... ensures mayors cannot escape occupation via 'delete + refound'.
+   - Enable `town_ruins` ... ensures mayors cannot escape occupation via the "delete + refound" exploit.
    - Set `town_ruins.min_duration_hours` to 24 hours ... anything very low like 4 hours will not work.
-   - If you want sieges to be restricted by distance-from-nation, set a value for `nation_requires_proximity`
 3. Make the following changes in your Towny townyperms.yml file:
 
     - [ ] Create the following town rank:
@@ -114,8 +113,7 @@ Index:
      - `hideifundercover` ... comment this out.
      - `hideifsneaking` ... set this to false.
      - `hide-if-invisibility-potion` ... set this to false.
-5. If you have the [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny/releases) plugin installed:
-     - Ensure you have version 0.85.
+5. If you have the [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny/releases) plugin installed (_version 0.85+_):
      - Add the following text to the 'infowindow' section of your Dynmap-Towny config file, to show Town occupation on the dynmap:
        > `<br/><span style="font-weight:bold;">Occupier&colon; %occupier%</span>`
 6. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
@@ -131,11 +129,11 @@ Index:
      - If the user hovers over, or clicks, one of the icons, informative siege information will be displayed.
      - If any players are contesting a siege (via banner control or kills), the fire icon turns into a "crossed swords" icon indicating that a battle is taking place.
 - [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny/releases)
-   - You must have Dynmap-Towny version 0.85+ for this integration to work.
-   - If you have TownyDynmap 0.85+ installed, Siegewar will automatically integrate with it, by:
+   - If you have the TownyDynmap plugin installed (_version 0.85+_), Siegewar will automatically integrate with it, by:
      - Changing the map-colour of towns to be the occupier's nation map colour.
+     - Showing the occupier name in the info-window of each town.
 - [Cannons](https://www.spigotmc.org/resources/cannons.56764/)
-  - If you have the Cannons plugin installed, and the Cannons integration set to enabled in the SiegeWar config.yml, the integration works as follows (`0.4.2`):
+  - If you have the Cannons plugin installed, and the Cannons integration set to enabled in the SiegeWar config.yml, the integration works as follows (`SW 0.4.2+`):
     - Cannons located in a town cannot be fired unless there is a 'Cannon Session' in effect.
     - A Cannon Session starts/refreshes if a town mayor or sheriff (*or other ranks, depending on configuation*) fires a town cannon.
     - While a Cannon Session is in effect, all town cannons can be fired, and all Towny explosion protections for the town are ignored.
