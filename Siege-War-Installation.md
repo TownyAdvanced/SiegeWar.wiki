@@ -145,4 +145,4 @@ Index:
 - TNT Nerfing 
   - TNT & TNT Minecarts can unbalance sieges by allowing either side to drop bombs onto the enemy from a great height. 
   - TNT usage can be disabled via the SiegeWar config for siegezone-restricted-blocks.
-  - TNT-Minecart usage must be disabled by a different setting or plugin (otherwise they can be constructed within the town and rolled out against attackers).```
+  - TNT-Minecart usage must be disabled by a different setting or plugin (otherwise they can be constructed within the town and rolled out against attackers).
