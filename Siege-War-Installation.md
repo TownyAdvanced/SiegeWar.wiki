@@ -126,8 +126,8 @@ Index:
 - [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 
    - If you have the Dynmap plugin installed, SiegeWar will automatically integrate with it, by:
      - Showing little "fire" icons on the map, at the position of each siege banner. 
+     - Replacing the fire icons with little "crossed swords" icons, when battles becomes active i.e. when a team starts to get banner control or achieves any kills in the current battle session.
      - If the user hovers over, or clicks, one of the icons, informative siege information will be displayed.
-     - If any players are contesting a siege (via banner control or kills), the fire icon turns into a "crossed swords" icon indicating that a battle is taking place.
 - [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny/releases)
    - If you have the TownyDynmap plugin installed (_version 0.85+_), Siegewar will automatically integrate with it, by:
      - Changing the map-colour of towns to be the occupier's nation map colour.
