@@ -11,7 +11,7 @@
        - However, because of inconsistent/limited usage, this mode does not enrich the overall server experience.
   - The map-hide effect will de-activate while you are in a banner control session.
 * Start Siege: 
-  - Place a coloured banner in the wilderness close to a town. 
+  - Place a non-white banner in the wilderness close to a town. 
     - This action will start a new siege at the town.
   - The type of siege depends on the scenario:
     - King/general outside foreign unoccupied town - **Conquest**.
@@ -68,7 +68,7 @@ number battle points the enemy earned from capping the banner.
    - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
 * Invade town: 
    - This option is available to victorious attacking nations, in Conquest and Liberation sieges.
-   - To execute this action, as a king/general, place a coloured banner in the wilderness close to the town: 
+   - To execute this action, as a king/general, place a non-white banner in the wilderness close to the town: 
      - This action will invade the town, setting the victorious nation to be its occupier.
    - The occupied town remains a full part of the home nation, with the exception of the following areas, where it is counted as part of the occupying nation:       
      - bonus plots contributions.
