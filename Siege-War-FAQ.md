@@ -12,7 +12,7 @@
 1. **Allows "Shopkeeper players" to have a good experience:**
    - In servers with public nation spawns, but without public town spawns, a nation capital town often serves as a shop. 
    - A simple-transfer system would cause an invasion of such a town to remove the public spawn, effectively destroying the shop.
-2. **Allows "Nation-Community players" to have a good experience:"**
+2. **Allows "Nation-Community players" to have a good experience:**
    - For many players, a key benefit of nations is the ability to play with your friends, with a nation becoming a community of players
    - Such players enjoy being officially part of the same exclusive group in the gameworld, and sharing a nation chat channel.
    - A simple-transfer system would regularly tear up such communities, much to the upset of these types of players.
