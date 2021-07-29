@@ -36,9 +36,9 @@
      - Thus by threats/bribery/negotiation, irregular payments of tribute can be extracted, and/or the town can be persuaded to join the nation voluntarily to provide a more regular (*but probably thinner*) flow of income.
    - Extracting tribute from occupied territories was a fine art in ancient Rome. Lucrative rewards are available for those who put a little effort in.
 ***
-**Q.** Why do players not get automatic Towny tax income from occupied towns?
+**Q.** Why do players not get automatic tax income from occupied towns?
 <br>**A.**:
-- Extracting money from occupied towns is not meant to be as easy as for regular towns (*per the well-known Real-Life difficulties of taxing newly-conquered lands*).
+- Extracting money from occupied towns is not meant to be as easy as for regular towns (*per the widely-known Real-Life difficulties of taxing newly-conquered lands*).
 - Instead, occupiers must use some imagination and effort to extract money from occupied towns.
 - In SiegeWar, money is generally extracted from occupied towns through the threat, and application of, **Suppression Sieges**.
   - Example:  
@@ -47,7 +47,7 @@
     - Or The taxed town can refuse to pay (*nation begins suppression siege, and will get the tax by force if they win*).
     - The tax collector can vary the amount requested (*via negotiations with the town*).
     - If the nation wishes to regularize their tax collection, they can do this too, by enticing the town to join them as a regular member (*aka annexation*).
-- Further information on this subject can be found [here](https://github.com/TownyAdvanced/SiegeWar/issues/282).
+- Further information on this subject, including technical problems with the idea of automatic-occupation-tax, can be found [here](https://github.com/TownyAdvanced/SiegeWar/issues/282).
 ***
 **Q.** Why do players disappear from the dynmap when they are in the wilderness or besieged-towns ?
 <br>**A.** This effect is caused by the `map_hiding` config setting, for these reasons:
