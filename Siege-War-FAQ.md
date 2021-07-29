@@ -26,7 +26,7 @@
      - Rather, the nation has done a deal with a nearby powerful nation.
      - This deal involved changing colour and some other diplomatic arrangements also.
      - In return the nation is now vassal, or protectorate if the more powerful nation.
-3. **Players can still extract money from occupied towns:**
+4. **Players can still extract money from occupied towns:**
    - Some players may be upset that they are not immediately granted a regular flow of tax money after they occupy a town.
    - These players need to understand that taxing an occupied territory is not easy in either RL or SW.
    - Instead they should exploit the benefits of military occupation:
@@ -35,6 +35,10 @@
      - If the town revolts and loses, the nation can plunder again.
      - Thus by threats/bribery/negotiation, irregular payments of tribute can be extracted, and/or the town can be persuaded to join the nation voluntarily to provide a more regular (*but probably thinner*) flow of income.
    - Extracting tribute from occupied territories was a fine art in ancient Rome. Lucrative rewards are available for those who put a little effort in.
+5. **Not enough developer time to support two very different occupation systems**
+   - In theory we would like to support a simple town-transfer system in addition to the occupation system.
+   - However this is too much work (in terms of ongoing code maintenance and user support), for the relatively small and working-basically-for-free dev team.
+
 ***
 **Q.** Why do players not get automatic tax income from occupied towns?
 <br>**A.**:
