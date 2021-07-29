@@ -47,7 +47,7 @@
     - Or The taxed town can refuse to pay (*nation begins suppression siege, and will get the tax by force if they win*).
     - The tax collector can vary the amount requested (*via negotiations with the town*).
     - If the nation wishes to regularize their tax collection, they can do this too, by enticing the town to join them as a regular member (*aka annexation*).
-- Further information on this subject, including technical problems with the idea of automatic-occupation-tax, can be found [here](https://github.com/TownyAdvanced/SiegeWar/issues/282).
+- Further information on this subject, including technical problems with the idea of an automatic-occupation-tax, can be found [here](https://github.com/TownyAdvanced/SiegeWar/issues/282).
 ***
 **Q.** Why do players disappear from the dynmap when they are in the wilderness or besieged-towns ?
 <br>**A.** This effect is caused by the `map_hiding` config setting, for these reasons:
