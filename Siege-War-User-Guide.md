@@ -1,11 +1,11 @@
 ## PLAYER ACTIONS 
 * **Map Hide**:
-  - ***0.4.1+***
+  - ***(0.4.1+)***
     - Automatically disappear from the dynmap once you enter the wilderness or a besieged town:
       - Unlocks military tactics (*e.g. stealth*), which are impossible in an 'all-seeing' dynmap.
       - Increases immersion/fear/tension, by hiding the exact positions of enemy players.
       - Multiple interesting secondary implications also e.g. navigation becomes more immersive, and long-distance travel is assisted by xyz information from the standard F3 display. All implications are described [here](https://github.com/TownyAdvanced/SiegeWar/pull/302).
-  - ***0.4.0***
+  - ***(0.4.0)***
      - Disappear from the dynmap by dual-yield any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows.
        - Gives an advantage to experienced players
        - However, because of inconsistent/limited usage, this mode does not enrich the overall server experience.
@@ -31,7 +31,7 @@
   - Some restrictions apply to the wilderness around the Siege Banner:
     - No obsidian or ice placement.
     - No lava or water bucket usage.
-    - TNT & TNT minecarts will not explode. ***(0.4.5)***
+    - TNT & TNT minecarts will not explode. ***(0.4.5+)***
   - Each nation can have a maximum of 3 attack sieges at any one time.
 - Wait for a **Battle Session** to begin:
   - Only while a battle session is active, can **Battle Points** be gained.
