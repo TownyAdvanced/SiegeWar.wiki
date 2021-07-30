@@ -1,7 +1,7 @@
 ## PLAYER ACTIONS 
 * **Map Hide**:
   - ***(0.4.1+)***
-    - Automatically disappear from the dynmap once you enter the wilderness or a besieged town:
+    - Automatically disappear from the dynmap once you enter the wilderness, a ruined town, or a besieged town:
       - Unlocks military tactics (*e.g. stealth*), which are impossible in an 'all-seeing' dynmap.
       - Increases immersion/fear/tension, by hiding the exact positions of enemy players.
       - Multiple interesting secondary implications also e.g. navigation becomes more immersive, and long-distance travel is assisted by xyz information from the standard F3 display. All implications are described [here](https://github.com/TownyAdvanced/SiegeWar/pull/302).
