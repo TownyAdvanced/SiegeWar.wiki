@@ -54,7 +54,7 @@ number battle points the enemy earned from capping the banner.
     - Allied nations can fully contribute to each other's banner control.
 - Win Battle: 
    - Be the team with the highest Battle Points when the current battle session ends. 
-   - The winner gets their Battle Points applied to the Siege Balance (added for attacker; subtracted for defender).
+   - The winner gets their Battle Points applied to the **Siege Balance** (added for attacker; subtracted for defender).
    - The loser's Battle Points are lost.
 * Win Siege: 
   - Each siege lasts a maximum of 3 days, but this duration can be cut short if the attacker abandons, or the defender surrenders.
