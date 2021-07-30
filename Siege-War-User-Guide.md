@@ -6,7 +6,7 @@
       - Increases immersion/fear/tension, by hiding the exact positions of enemy players.
       - Multiple interesting secondary implications also e.g. navigation becomes more immersive, and long-distance travel is assisted by xyz information from the standard F3 display. All implications are described [here](https://github.com/TownyAdvanced/SiegeWar/pull/302).
   - ***(0.4.0)***
-     - Disappear from the dynmap by dual-yield any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows.
+     - Disappear from the dynmap by dual-yielding any of the following items: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows.
        - Gives an advantage to experienced players
        - However, because of inconsistent/limited usage, this mode does not enrich the overall server experience.
   - The map-hide effect will de-activate while you are in a banner control session.
