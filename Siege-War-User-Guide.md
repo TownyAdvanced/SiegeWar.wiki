@@ -11,7 +11,9 @@
        - However, because of inconsistent/limited usage, this mode does not enrich the overall server experience.
   - The map-hide effect will de-activate while you are in a banner control session.
 * Start Siege: 
-  - Place a non-white banner in the wilderness close to a town. 
+  - Place a non-white standing banner in the wilderness close to a town. 
+    - This item is called the **Siege Banner**.
+    - It cannot be destroyed until the siege ends.
     - This action will start a new siege at the town.
   - The type of siege depends on the scenario:
     - King/general outside foreign unoccupied town - **Conquest**.
@@ -20,12 +22,16 @@
     - Mayor outside their own occupied town - **Revolt**. 
   - In all sieges except Revolt, the attacking nation automatically deposits $20/plot into a **War Chest**:   
     - The War Chest will later be automatically recovered by the eventual winner of the siege.
-  - While a town is under siege:
+  - Some restrictions apply to the besieged town:
     - PVP is forced on.
     - Only residents can spawn/teleport into the town.
     - The town cannot recruit new residents.
     - The town cannot claim/unclaim land.
     - The town cannot move its homeblock.
+  - Some restrictions apply to the wilderness around the Siege Banner:
+    - No obsidian or ice placement.
+    - No lava or water bucket usage.
+    - TNT & TNT minecarts will not explode. ***(0.4.5)***
   - Each nation can have a maximum of 3 attack sieges at any one time.
 - Wait for a **Battle Session** to begin:
   - Only while a battle session is active, can **Battle Points** be gained.
@@ -34,11 +40,11 @@
   - Battle Sessions last 50 minutes.
 * Gain Battle Points: 
   - Kill Enemy Players:
-    - The **Siege Zone** is a 150 block radius around the siege-banner. 
+    - The **Siege Zone** is a 150 block radius around the Siege Banner.
     - Whenever a siege participant of military rank dies in the Siege Zone (regardless of cause), 150 battle points are awarded to the opposing side.
     - Dead players keep their level ***(0.4.5+)*** and inventory, but their weapon/armour/tool durability is degraded by 20%. 
   - Gain **Banner Control**: 
-    - The **Timed Point Zone** is a 16 block radius around the siege-banner.
+    - The **Timed Point Zone** is a 16 block radius around the Siege Banner.
     - As a siege participant of military rank, move into the timed point zone. A **Banner Control Session** will start
     - If the enemy enters the Timed Point Zone while you are in a Banner Control Session, you will glow. ***(0.4.5+)***
     - If you remain alive and still within the Timed Point Zone, for 7 minutes, you will gain **Banner Control** for your side, or be added to the **Banner Control List**.
