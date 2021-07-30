@@ -147,7 +147,8 @@ number battle points the enemy earned from capping the banner.
 
 ## ADMIN COMMANDS
 * Reload the SiegeWar config & language files - `/swa reload`.
-* Set siege immunities - `/swa immuity [alltowns/nation/town] ...`
+* Set siege immunities - `/swa siegeimmuity [alltowns/nation/town] ...`
+* Set revolt immunities - `/swa revoltimmuity [alltowns/nation/town] ...` ***(0.4.4+)***
 * End a siege (Siege ends, and winner is decided by current Siege Balance) - `/swa siege [town name] end`.
 * Remove a siege (Siege is removed with no winner) - `/swa siege [town_name] remove`
 * Set Siege Balance - `/swa siege [town name] setbalance [balance]`.
