@@ -36,10 +36,11 @@
   - Kill Enemy Players:
     - The **Siege Zone** is a 150 block radius around the siege-banner. 
     - Whenever a siege participant of military rank dies in the Siege Zone (regardless of cause), 150 battle points are awarded to the opposing side.
-    - Dead players keep their level and inventory (*IMPORTANT-See [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki)*) but their weapon/armour/tool durability is degraded by 20%. 
+    - Dead players keep their level (**0.4.5**) and inventory (*IMPORTANT-See [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki)*) but their weapon/armour/tool durability is degraded by 20%. 
   - Gain **Banner Control**: 
     - The **Timed Point Zone** is a 16 block radius around the siege-banner.
     - As a siege participant of military rank, move into the timed point zone. A **Banner Control Session** will start
+    - If the enemy enters the Timed Point Zone while you are in a Banner Control Session, you will glow (**0.4.5**). 
     - If you remain alive and still within the Timed Point Zone, for 7 minutes, you will gain **Banner Control** for your side, or be added to the **Banner Control List**.
     - Your team will automatically gets 30 Battle Points every minute for each player on the Banner Control List. 
     - If a team steals battle control from the opposing team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the 
