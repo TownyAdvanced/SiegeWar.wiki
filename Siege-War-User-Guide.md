@@ -1,11 +1,11 @@
 ## PLAYER ACTIONS 
 * **Map Hide**:
-  - `0.4.1+`
+  - ***0.4.1+***
     - Automatically disappear from the dynmap once you enter the wilderness or a besieged town:
       - Unlocks military tactics (*e.g. stealth*), which are impossible in an 'all-seeing' dynmap.
       - Increases immersion/fear/tension, by hiding the exact positions of enemy players.
       - Multiple interesting secondary implications also e.g. navigation becomes more immersive, and long-distance travel is assisted by xyz information from the standard F3 display. All implications are described [here](https://github.com/TownyAdvanced/SiegeWar/pull/302).
-  - `0.4.0`
+  - ***0.4.0***
      - Disappear from the dynmap by dual-yield any of the following: 2 diamond swords, 2 diamond axes, 2 diamond shovels, or 2 bows.
        - Gives an advantage to experienced players
        - However, because of inconsistent/limited usage, this mode does not enrich the overall server experience.
@@ -36,11 +36,11 @@
   - Kill Enemy Players:
     - The **Siege Zone** is a 150 block radius around the siege-banner. 
     - Whenever a siege participant of military rank dies in the Siege Zone (regardless of cause), 150 battle points are awarded to the opposing side.
-    - Dead players keep their level (**0.4.5**) and inventory (*IMPORTANT-See [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki)*) but their weapon/armour/tool durability is degraded by 20%. 
+    - Dead players keep their level ***(0.4.5+)*** and inventory, but their weapon/armour/tool durability is degraded by 20%. 
   - Gain **Banner Control**: 
     - The **Timed Point Zone** is a 16 block radius around the siege-banner.
     - As a siege participant of military rank, move into the timed point zone. A **Banner Control Session** will start
-    - If the enemy enters the Timed Point Zone while you are in a Banner Control Session, you will glow (**0.4.5**). 
+    - If the enemy enters the Timed Point Zone while you are in a Banner Control Session, you will glow. ***(0.4.5+)***
     - If you remain alive and still within the Timed Point Zone, for 7 minutes, you will gain **Banner Control** for your side, or be added to the **Banner Control List**.
     - Your team will automatically gets 30 Battle Points every minute for each player on the Banner Control List. 
     - If a team steals battle control from the opposing team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the 
@@ -100,8 +100,8 @@ number battle points the enemy earned from capping the banner.
   - `/sw collect` - As a king, if your nation gets deleted for any reason, including capture of your last town, you will be refunded(80%) of the initial setup cost. This command collects that refund.
 * Manage Occupation Peacefully:
   - `/sw nation removeoccupation <town>` - As a king, peacefully remove your nation's occupation of a town.
-  - `/sw nation transferoccupation <town> <nation>` - As a king, invite another nation to peacefully occupy a town which you currently occupy. (`0.4.2+`)
-  - `/sw town inviteoccupation <nation>` - As a mayor, invite a nation to peacefully occupy your town. (`0.4.2+`)
+  - `/sw nation transferoccupation <town> <nation>` - As a king, invite another nation to peacefully occupy a town which you currently occupy. ***(0.4.2+)***
+  - `/sw town inviteoccupation <nation>` - As a mayor, invite a nation to peacefully occupy your town. ***(0.4.2+)***
 * Manage Town Peacefulness
   - Make Town Peaceful:
     - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. This status will give your town complete immunity to siege attack, in exchange for a number of disadvantages.
