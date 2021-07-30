@@ -60,9 +60,9 @@ number battle points the enemy earned from capping the banner.
   - Each siege lasts a maximum of 3 days, but this duration can be cut short if the attacker abandons, or the defender surrenders.
   - When the siege ends, if the Siege Balance is greater than zero, the attacker wins.
   - When the siege ends, if the Siege Balance is zero or less, the defender wins.
-  - After the siege ends, the besieged town receives *Siege Immunity*, for x3 times the duration of the siege:
+  - After the siege ends, the besieged town receives **Siege Immunity**, for x3 times the duration of the siege:
     - This immunity protects the town from further attacks.
-  - After the siege ends, the besieged town also receives *Revolt Immunity* for 75% the duration of the Siege Immunity:
+  - After the siege ends, the besieged town also receives **Revolt Immunity** for 75% the duration of the Siege Immunity:
     - This immunity stops the town from revolting.
 - Plunder town: 
    - This option is available to:
