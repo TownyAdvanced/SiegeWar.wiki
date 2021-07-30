@@ -46,7 +46,7 @@
   - Gain **Banner Control**: 
     - The **Timed Point Zone** is a 16 block radius around the Siege Banner.
     - As a siege participant of military rank, move into the timed point zone. A **Banner Control Session** will start
-    - If the enemy enters the Timed Point Zone while you are in a Banner Control Session, you will glow. ***(0.4.5+)***
+    - If an enemy player enters the Timed Point Zone while you are in a Banner Control Session, you will glow. ***(0.4.5+)***
     - If you remain alive and still within the Timed Point Zone, for 7 minutes, you will gain **Banner Control** for your side, or be added to the **Banner Control List**.
     - Your team will automatically gets 30 Battle Points every minute for each player on the Banner Control List. 
     - If a team steals battle control from the opposing team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the 
