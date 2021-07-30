@@ -90,6 +90,22 @@
      - Therefore, large teams skilled in PVP often "snowball", until they have large stores of god-sets, while opposing teams find themselves with vastly fewer sets, and with no chance at all to resist resist effectively.
      - Therefore, like Factions, a few months after such a server starts, a "winner" nation or coalition often emerges, initiating a period of geopolitical staleness which is unacceptable to the playerbase, and a reset is usually executed to avoid server decline. 
 ***
+**Q.** How do I allow players on my server to have a **complete opt-out** from the war system ?
+<br>**A.** 
+- Consequences: Make sure you understand the consequences:
+  - Conquest-Minded players may become furious with you, because territory will become completely immune to military occupation.
+    - Example 1: Consider if Hitler had prepared his army to attack France, only to be told:
+      > "Sorry mein Fuhrer, but it is impossibly to invade France because they have put up a magical protective barrier preventing our soldiers from entering the country."
+    - Example 2: Consider if Hitler had successfully occupied France, only to be told a few weeks later: 
+      > "Sorry mein Fuhrer, but France has removed our occupation, by use of a magical device which teleported all our soldiers back home."
+  - The playerbase will split.
+    - Example 1: France no longer fears occupation of any sort. This will breed an indifference to diplomacy, lack of respect for other nations, and isolationist tendancies.
+    - Example 2: Germany is fully engaged with geopolitics. They will thrive only by careful diplomacy, building respectful alliances, and carefully observing serverwide geopolitical events.
+    - Thus, the server will divide into two groups, each of which is, in many ways, playing different games. The two groups will have little need to talk to each other.
+- How To Enable: 
+  - Edit your config.yml file, and change `guardian_town_plots_requirement` to something very high e.g. 999999,
+  - Thats it -> Now when towns go peaceful, they will no longer be at risk of peaceful-occupation,
+***
 **Q.** Non-official siege participants are trolling in the siege zone. What do I do ?
 <br>**A.** Options:
 1. Ensure the `keep_inventory_on_siege_death` setting is set to true
