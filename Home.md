@@ -12,8 +12,8 @@
     - Liberation - _Nation attacks occupied town, to free town from occupation._
     - Revolt - _Town revolts against its occupier, to free town from occupation._
     - Suppression - _Nation attacks a town it occupies, to suppress rebel activity in the town._
-- Siege War is completely non-destructive to towns & nations (unless the server deliberately changes settings):
-  - Towny perm protections do not change (with the exception of PVP being forced on during a siege).
+- Siege War is completely non-destructive by default, to towns & nations:
+  - Towny perm protections do not change (*with the exception of PVP being forced on during a siege*).
   - Towns do not get destroyed.
   - Nations do not get destroyed.
 - Siege War can, optionally, be configured to be more destructive by:
