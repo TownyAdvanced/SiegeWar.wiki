@@ -89,10 +89,9 @@ number battle points the enemy earned from capping the banner.
 * Report on Wars & Battles
   - The players who observer wars and battles, and often write relevant journalistic pieces, are known as **Battlefield Reporters**
   - Siege-War provides battlefield reporters with special protections, as follows:
-    - First, players must petition server staff via some process, to be officially designated as Battlefield Reporters.
-    - Then, Server staff must decide which players should be so-designated.
-    - Then, Server staff will assign to such players the permission of `siegewar.battlefield.reporter`
-    - All designated Battlefield Reporters receive the following effects:
+    - First, server staff decide via some process, which players are to be designated as official Battlefield Reporters.
+    - Then, Server staff assign to such players the permission of `siegewar.battlefield.reporter`
+    - The selected players are now official Battlefield Reporters, and receive the following effects:
       - Benefits:
         - Notifications from all sieges. (e.g. deaths, banner control etc.)
         - In siegezone, immune to damage.
