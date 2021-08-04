@@ -86,10 +86,26 @@ number battle points the enemy earned from capping the banner.
   - As a siege attacker (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close to the town.
 * Surrender town: 
   - As a siege defender (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close the the town.
+* Report on Wars & Battles
+  - The players who observer wars and battles, and often write relevant journalistic pieces, are known as **Battlefield Reporters**
+  - Siege-War provides battlefield reporters with special protections, as follows:
+    - First, players must petition server staff via some process, to be officially designated as Battlefield Reporters.
+    - Then, Server staff must decide which players should be so-designated.
+    - Then, Server staff will assign to such players the permission of `siegewar.battlefield.reporter`
+    - All designated Battlefield Reporters receive the following effects:
+      - Benefits:
+        - Notifications from all sieges. (e.g. deaths, banner control etc.)
+        - In siegezone, immune to damage.
+        - In siegezone, immune to war nausea.
+      - Restrictions
+        - Cannot get banner control.
+        - In siegezone, cannot damage other players.
+        - In siegezone, thrown splash/lingering potions have no effect.
+        - In siegezone, any inventory is dropped & scattered on each SW tick.
 
 ## PLAYER COMMANDS
 * View Information:
-  - Server SiegeWar Guidebook - `/sw guide` - Opens a convenient book which explains how siege war works, with precise details based on the server's individual setup.
+  - Server SiegeWar Guidebook - `/sw guide` - Opens a convenient book which explains how SiegeWar works, with precise details based on the server's individual setup.
   - Siege - `/sw hud [town name]` - Toggle a convenient HUD on/off, to monitor the progress of a particular siege.
   - Town - `/t` or `/t here` or `/t [town name]` - View detailed information about the siege on the town (if any).
   - Nation - `/n [nation name]` - View the list of sieges the nation is involved in (if any).
