@@ -86,8 +86,8 @@ number battle points the enemy earned from capping the banner.
   - As a siege attacker (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close to the town.
 * Surrender town: 
   - As a siege defender (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close the the town.
-* Report on Wars & Battles
-  - The players who observer wars and battles, and often write relevant journalistic pieces, are **Battlefield Reporters**
+* Report on Conflicts:
+  - The players who observer conflicts, and often write relevant journalistic pieces, are **Battlefield Reporters**
   - Siege-War gives special protections to Battlefield Reporters:
     - First, server staff decide via some process, which players are to be designated as official Battlefield Reporters.
     - Then, Server staff assign to such players the permission of `siegewar.battlefield.reporter`
