@@ -6,7 +6,7 @@
 3. Some servers get good results from setting up more battle time on weekends, and less on weekdays.
 4. Some servers get good results from setting the battle session duration to 2 hours, instead of 1.
 5. It is recommended to keep at least a 5 minute break between each battle session, to take care of player health.
-6. To ignore all advice and recommendations, and make fighting technically possible at any time, one way to configure that is to setup the sessions to start every hour of every day, and set the break time to 0.
+6. To ignore all advice and recommendations, and make fighting technically possible at any time, one option would be to configure the sessions to start every hour of every day, and set the break time to 0.
 ***
 **Q.** Why doesn't an invading nation simply transfer a town into itself, rather than this occupation thing ?
 <br>**A.** Multiple Reasons:
