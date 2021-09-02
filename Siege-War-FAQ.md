@@ -1,12 +1,15 @@
 *******
 **Q.** How do I adjust battle sessions so that my players can fight 24/7 ?
 <br>**A.**:
-1. If you allow sieging for 24 hours every day, then opposing teams will have trouble co-ordinating their playtime schedules, thus reducing PVP on your server and making sieges more boring.
-2. Instead you should try to strike a balance between setting up popular battle times (_to help players co-ordinate their playtime schedules_), and facilitating cross-timezone players.
-3. Some servers get good results from setting up more battle time on weekends, and less on weekdays.
-4. Some servers get good results from setting the battle session duration to 2 hours, instead of 1.
-5. It is recommended to keep at least a 5 minute break between each battle session, to take care of player health.
-6. To ignore all advice and recommendations, and make fighting technically possible at any time, one option would be to configure the sessions to start every hour of every day, and set the break time to 0.
+- Scheduling
+  1. If you allow sieging for 24 hours every day, then opposing teams will have trouble co-ordinating their playtime schedules, thus reducing PVP on your server and making sieges more boring.
+  2. It is recommended to strike a balance between setting up popular battle times (_to help players co-ordinate their playtime schedules_), and facilitating cross-timezone players.
+  3. Some servers get good results from setting up more battle time on weekends, and less on weekdays.
+  4. Some servers get good results from setting the battle session duration to 2 hours, instead of 1.
+  5. If you wish to ignore this recommendation, then the following text, if copied into the configured weekday & weekend scheduled times, will allow for a simple repeating cycle of sessions starting every hour: `00:10,01:10,02:10,03:10,04:10,05:10,06:10,07:10,08:10,09:10,10:10,11:10,12:10,13:10,14:10,15:10,16:10,17:10,18:10,19:10,20:10,21:10,22:10,23:10`
+- Breaks:
+  - It is strongly recommended to keep at least a 5 minute break between each battle session, to take care of player health.
+  - If you wish to ignore this strong recommendation, then set the battle session duration to 60 minutes. Along with the above simple repeating schedule, this will eliminate all breaks in fighting.
 ***
 **Q.** Why doesn't an invading nation simply transfer a town into itself, rather than this occupation thing ?
 <br>**A.** Multiple Reasons:
