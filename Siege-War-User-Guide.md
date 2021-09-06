@@ -105,38 +105,37 @@ number battle points the enemy earned from capping the banner.
         - In siegezone, any inventory is dropped & scattered on each SW tick.
 
 ## PLAYER COMMANDS
-* View Information:
+* :information_source: View Information:
   - Guidebook - `/sw guide` - Opens a book which explains how SiegeWar works, with precise values reflecting the server's SiegeWar configuration file.
   - Siege - `/sw hud [town name]` - Toggle a HUD on/off, to monitor the progress of a particular siege.
   - Town - `/t` or `/t here` or `/t [town name]` - View detailed information about the siege on the town (if any).
   - Nation - `/n [nation name]` - View the list of sieges the nation is involved in (if any).
-* Assign Military Ranks:
+* :shield:  Assign Military Ranks:
   - Town - `/t rank add [player name] [rank]` - As a mayor, assign `guard` & `sheriff` ranks. As a sheriff, assign `guard` ranks. Guards, sheriffs, and mayors can gain Battle Points if the town is sieged. Mayors can also execute siege surrenders.
   - Nation - `/n rank add [player name] [rank]` - As a king, assign any nation military rank e.g. `private`, `sergeant`, `lieutenant`, `captain`, `major`, `colonel`, or `general`. As a general, assign any of these except `general`. The king, or any soldier, can gain Battle Points in nation/ally sieges. Kings and generals can also execute siege attacks/abandons/invasions/plunders.
-* Pay Soldiers: 
+* :money_with_wings: Pay Soldiers: 
   - `/sw nation paysoldiers <amount>` - As a king, make a military salary payment to your soldiers. Each soldier receives a share of the money, based on their military rank.
-* Collect Military Income: 
+* :dollar: Collect Military Income: 
   - `/sw collect` - As a soldier, collect any income due to you from:
     - Plunder
     - Military Salary
-* Collect Nation Refund: 
+* :dollar: Collect Nation Refund: 
   - `/sw collect` - As a king, if your nation gets deleted for any reason, including capture of your last town, you will be refunded(80%) of the initial setup cost. This command collects that refund.
-* Manage Occupation Peacefully:
+* :peace_symbol: Manage Occupation Peacefully:
   - `/sw nation removeoccupation <town>` - As a king, peacefully remove your nation's occupation of a town.
   - `/sw nation transferoccupation <town> <nation>` - As a king, invite another nation to peacefully occupy a town which you currently occupy.
   - `/sw town inviteoccupation <nation>` - As a mayor, invite a nation to peacefully occupy your town.
-* Manage Town Peacefulness
-  - Make Town Peaceful:
-    - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. This status will give your town complete immunity to siege attack, in exchange for a number of disadvantages.
-    - Confirmation Time:
-      - The status will be confirmed in 5 days (or 2 if the town is new). 
-    - Advantages:
-      - The town is immune to sieges
-    - Disadvantages:
-      - Town cannot move homeblock.
-      - Residents cannot receive nation-military ranks. 
-      - Residents are afflicted by war sickness if they enter a siege zone. 
-      - The town might get **peacefully occupied**, using the following rules:
+* :peace_symbol: Make town peaceful
+  - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. This status will give your town complete immunity to siege attack, in exchange for a number of disadvantages.
+  - Confirmation Time:
+    - The status will be confirmed in 5 days (or 2 if the town is new). 
+  - Advantages:
+    - The town is immune to sieges
+  - Disadvantages:
+    - Town cannot move homeblock.
+    - Residents cannot receive nation-military ranks. 
+    - Residents are afflicted by war sickness if they enter a siege zone. 
+    - The town might get **peacefully occupied**, using the following rules:
 ```
       1. For each peaceful town, every **guardian town** within 75 townblocks exerts a **power-influence** on the peaceful town.
 	 - A guardian town is defined as a non-peaceful nation town of size 30 townblocks (configurable) or more.
@@ -151,15 +150,15 @@ number battle points the enemy earned from capping the banner.
 	 B. If the strongest power-influence belongs to the peaceful town's home nation, the town will become unoccupied.
 	 C. If the strongest power-influence belongs to a foreign nation, the town will become peacefully occupied by that nation.
 ```
-  - Make Town Not-Peaceful:
-    - `/t toggle peaceful` - As a mayor, declare your town to be not-peaceful. 
-    - Confirmation Time:
-      - The status will be confirmed in 5 days (or 2 if the town is new). 
-    - Effects:
-      - Peacefulness & all its effects will be removed.
-      - Occupation will NOT be removed.
-      - Any occupier the town had, prior to turning peaceful, will be restored.
-* Manage Nation Peacefulness
+* :peace_symbol: Make Town Not-Peaceful:
+  - `/t toggle peaceful` - As a mayor, declare your town to be not-peaceful. 
+  - Confirmation Time:
+    - The status will be confirmed in 5 days (or 2 if the town is new). 
+  - Effects:
+    - Peacefulness & all its effects will be removed.
+    - Occupation will NOT be removed.
+    - Any occupier the town had, prior to turning peaceful, will be restored.
+* :peace_symbol: Manage Nation Peacefulness
   - If all towns in a nation are Peaceful, the nation is considered to be Peaceful.
 
 ## ADMIN COMMANDS
