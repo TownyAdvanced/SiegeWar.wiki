@@ -1,5 +1,5 @@
 ## PLAYER ACTIONS 
-* Disappear from *Dynmap*:
+* :world_map: Disappear from *Dynmap*:
   - No sensible war system continually reveals the positions of enemy armies to each other.
     - This is common sense, and critical to even basic military tactics.
     - Examples: *Call of Duty*, *Battlefield*, *The Total War Series*, *The Civilization Series*, *Dota*, *Warcraft* etc.
@@ -11,7 +11,7 @@
   - If a server is concerned at potential loss of usability, for players accustomed to navigating exclusively by *Dynmap*, remember that:
     - Minecraft comes with multiple alternative, more immersive, navigational tools, e.g. compasses, maps, and simply looking at the terrain, such as towns, coastlines, and mountains.
     - Player's can still quickly establish their exact positions for navigation, by first pressing F3 to get their exact co-ordinates, and then finding those co-ordinates by simply hovering their mouse over the *Dynmap*.
-* Start Siege: 
+* :fire: Start Siege: 
   - Place a non-white standing banner in the wilderness close to a town. 
     - This item is called the **Siege Banner**.
     - It cannot be destroyed until the siege ends.
@@ -34,12 +34,12 @@
     - No lava or water bucket usage.
     - TNT & TNT minecarts will not explode.
   - Each nation can have a maximum of 3 attack sieges at any one time.
-- Wait for a **Battle Session** to begin:
+- :timer_clock: Wait for a **Battle Session** to begin:
   - Only while a battle session is active, can **Battle Points** be gained.
   - Battle Sessions start on weekdays at 19:10 and 21:10 UTC.
   - Battle Sessions start on weekends at 12:10, 14:10, 16:10, 18:10, and 20:10 UTC.
   - Battle Sessions last 50 minutes.
-* Gain Battle Points: 
+* :crossed_swords: Fight: 
   - Kill Enemy Players:
     - The **Siege Zone** is a 150 block radius around the Siege Banner.
     - Whenever a siege participant of military rank dies in the Siege Zone (regardless of cause), 150 battle points are awarded to the opposing side.
@@ -54,11 +54,11 @@
     - If a team steals battle control from the opposing team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the 
 number battle points the enemy earned from capping the banner.
     - Allied nations can fully contribute to each other's banner control.
-- Win Battle: 
+* :1st_place_medal: Win Battle: 
    - Be the team with the highest Battle Points when the current battle session ends. 
    - The winner gets their Battle Points applied to the **Siege Balance** (added for attacker; subtracted for defender).
    - The loser's Battle Points are lost.
-* Win Siege: 
+* :fireworks: Win Siege: 
   - Each siege lasts a maximum of 3 days, but this duration can be cut short if the attacker abandons, or the defender surrenders.
   - When the siege ends, if the Siege Balance is greater than zero, the attacker wins.
   - When the siege ends, if the Siege Balance is zero or less, the defender wins.
@@ -66,7 +66,7 @@ number battle points the enemy earned from capping the banner.
     - This immunity protects the town from further attacks.
   - After the siege ends, the besieged town also receives **Revolt Immunity** for 75% the duration of the Siege Immunity:
     - This immunity stops the town from revolting.
-- Plunder town: 
+- :moneybag: Plunder town: 
    - This option is available to:
      - Victorious attacking nations, in Conquest, Liberation, & Suppression sieges.
      - Victorious defending nations, in Revolt sieges.
@@ -75,7 +75,7 @@ number battle points the enemy earned from capping the banner.
      - The plunder is divided between the bank of the victorious nation, and the soldiers who contributed to the victory, at a ratio of 3:1.
      - Soldiers contributions are measured by banner control: a soldier receives exactly one share if they gain banner control at least once during a battle.
    - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
-* Invade town: 
+* :guard: Invade town: 
    - This option is available to victorious attacking nations, in Conquest and Liberation sieges.
    - To execute this action, as a king/general, place a non-white banner in the wilderness close to the town: 
      - This action will invade the town, setting the victorious nation to be its occupier.
@@ -84,11 +84,11 @@ number battle points the enemy earned from capping the banner.
      - /n list rankings.
      - dynmap town colour.
      - guardian town effects.
-- Abandon attack: 
+- :white_flag: Abandon attack: 
   - As a siege attacker (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close to the town.
-* Surrender town: 
+* :white_flag: Surrender town: 
   - As a siege defender (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close the the town.
-* Report on Conflicts:
+* :camera_flash: Report on Conflicts:
   - The players who observer conflicts, and often write relevant journalistic pieces, are **Battlefield Reporters**
   - Siege-War gives special protections to Battlefield Reporters:
     - First, server staff decide via some process, which players are to be designated as official Battlefield Reporters.
