@@ -3,7 +3,7 @@
   - No sensible war system continually reveals the positions of enemy armies to each other.
     - This is common sense, and critical to even basic military tactics.
     - Examples: *Call of Duty*, *Battlefield*, *The Total War Series*, *The Civilization Series*, *Dota*, *Warcraft* etc.
-  - Unfortunately the vanilla *Dynmap* plugin ships with a dreadful feature of everyone seeing each other nearly all the time.
+  - Unfortunately the vanilla *Dynmap* plugin ships with a feature of everyone seeing each other nearly all the time.
     - This might be acceptable on exclusively peaceful servers, but it has no place on servers who want to deliver a great war experience.
   - *SiegeWar* patches the issue with **Map-Hiding**:
     - Players disappear from the *Dynmap* whenever they are in the wilderness, a besieged town, or a ruined town.
