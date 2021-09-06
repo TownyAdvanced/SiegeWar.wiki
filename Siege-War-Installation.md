@@ -1,9 +1,7 @@
-Index:
+## Index:
 - [Installation Steps](#installation-steps)
 - [Supporting Plugins](#supporting-plugins)
-
-----
-### Installation Steps
+## Installation Steps
 #### 1. Ensure your server is running Towny 0.97.1.0 or newer.
 #### 2. Make the following changes in your Towny config.yml file:
    - Enable `bankruptcy` ... ensures towns don't get deleted or ruined if they are plundered.
@@ -40,32 +38,24 @@ Index:
      - Add the following text to the 'infowindow' section of your Dynmap-Towny config file, to show Town occupation on the dynmap:
        > `<br/><span style="font-weight:bold;">Occupier&colon; %occupier%</span>`
 #### 6. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
-#### 7. Stop your server.
-#### 8. Start your server.
-#### 9. Review the newly generated SiegeWar config.yml file, and ensure the `worlds` list matches the server worlds where you want the system to be active.
-#### 10. If you changed the `worlds` list in the SiegeWar config.yml, run `swa reload`.
-
-### Supporting Plugins
-- [Dynmap](https://www.spigotmc.org/resources/dynmap.274/) 
-   - If you have the Dynmap plugin installed, SiegeWar will automatically integrate with it, by:
-     - Showing little "fire" icons on the map, at the position of each siege banner. 
-     - Replacing the fire icons with little "crossed swords" icons, when battles becomes active i.e. when a team starts to get banner control or achieves any kills in the current battle session.
-     - If the user hovers over, or clicks, one of the icons, informative siege information will be displayed.
-- [Dynmap-Towny](https://github.com/TownyAdvanced/Dynmap-Towny/releases)
-   - If you have the TownyDynmap plugin installed (_version 0.85+_), Siegewar will automatically integrate with it, by:
-     - Changing the map-colour of towns to be the occupier's nation map colour.
-     - Showing the occupier name in the info-window of each town.
-- [Cannons](https://www.spigotmc.org/resources/cannons.56764/)
-  - If you have the Cannons plugin installed, and the Cannons integration set to enabled in the SiegeWar config.yml, the integration works as follows (`SW 0.4.2+`):
-    - Cannons located in a town cannot be fired unless there is a 'Cannon Session' in effect.
-    - A Cannon Session starts/refreshes if a town mayor or sheriff (*or other ranks, depending on configuation*) fires a town cannon.
-    - While a Cannon Session is in effect, all town cannons can be fired, and all Towny explosion protections for the town are ignored.
-    - The cannon session last 3 minutes by default.
+#### 7. Restart your server.
+#### 8. Review the newly generated SiegeWar config.yml file, and ensure the `worlds` list matches the server worlds where you want the system to be active.
+#### 9. If you changed the `worlds` list in the SiegeWar config.yml, run `swa reload`.
+## Supporting Plugins
+- [*TownyResources*](https://github.com/TownyAdvanced/TownyResources)
+  - *TownyResources* is an essential supporting plugin for *SiegeWar*, because it provides a non-toxic, strategic reason for players to start wars.
+  - It does this by giving every town a set of automatically-generated resources, 50% of which are received by the owner/occupier nation as tax/tribute.
+- [*Dynmap*](https://www.spigotmc.org/resources/dynmap.274/)
+  - *SiegeWar* will show little :fire: icons on the map, at the position of each siege banner. 
+  - These fire icons get replaced with little :crossed_swords: icons, whenever battles are active i.e. when a team starts to get banner control, or achieves any kills in the current battle session.
+- [*Dynmap-Towny*](https://github.com/TownyAdvanced/Dynmap-Towny/releases)
+  - *SiegeWar* will change the map-colour of towns to be the occupier's nation map colour.
+- [*Cannons*](https://www.spigotmc.org/resources/cannons.56764/) (_must be enabled in the SiegeWar config.yml)
+  - Cannons located in a town cannot be fired unless there is a **Cannon Session** in effect.
+  - A Cannon Session starts/refreshes if a town mayor or sheriff (*or other ranks, depending on configuation*) fires a town cannon.
+  - While a Cannon Session is in effect, all town cannons can be fired, and all Towny explosion protections for the town are ignored.
+  - The cannon session last 3 minutes by default.
 - Knockback Nerfing 
-  - To prevent extensive trap-warfare, add nerfing of knockback effects, so players cannot be easily knocked into traps.
+  - To prevent extensive trap-warfare, it is recommended to find a plugin to nerf knockback effects, so players cannot be easily knocked into traps.
 - Respawn protection 
-  - To prevent players being 'spawn killed' during sieges, add some respawn protection (e.g. temporary damage immunity after respawn).
-- TNT Nerfing 
-  - TNT & TNT Minecarts can unbalance sieges by allowing either side to drop bombs onto the enemy from a great height. 
-  - TNT usage can be disabled via the SiegeWar config for siegezone-restricted-blocks.
-  - TNT-Minecart usage must be disabled by a different setting or plugin (otherwise they can be constructed within the town and rolled out against attackers).
+  - To prevent players being 'spawn killed' during sieges, it is recommended to find a plugin which adds some respawn protection (e.g. temporary damage immunity after respawn).
