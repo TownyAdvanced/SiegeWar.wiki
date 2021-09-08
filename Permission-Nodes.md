@@ -26,4 +26,4 @@
   - `siegewar.command.siegewaradmin.town`
 ## Miscellaneous nodes
 - `siegewar.immune.to.war.nausea` - Players with this node don't get debuffs applied when they normally would.
-- `siegewar.battlefield.reporter` - Players with this node get some abilities/debuffs to allow them to act as battlefield reporters.
+- `siegewar.battlefield.reporter` - Players with this node get some abilities/debuffs to allow them to act as battlefield observers.
