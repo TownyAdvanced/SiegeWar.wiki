@@ -16,7 +16,7 @@
      - siegewar.immune.to.war.nausea
      - towny.admin.spawn
      ```
-     - Using your permission plugin, give this perm to players to allow them to passively observe sieges (suitable for battlefield reporters etc.):
+     - Using your permission plugin, give this perm to players to allow them to passively observe sieges (suitable for battlefield reporters/streamers/researchers etc.):
      ```
      - siegewar.battlefield.reporter
      ```
