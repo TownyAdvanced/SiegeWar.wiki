@@ -9,7 +9,7 @@
     - Players disappear from the *Dynmap* whenever they are in the wilderness, a besieged town, or a ruined town.
     - At all other times (e.g. in most towns, whether outside or inside), their positions are always shown on the *Dynmap*.
   - If a server is concerned at potential loss of usability, for players accustomed to navigating exclusively by *Dynmap*, remember that:
-    - Minecraft comes with multiple alternative, more immersive, navigational tools, e.g. compasses, maps, and simply looking at the terrain, such as towns, coastlines, and mountains.
+    - Minecraft comes with multiple alternative, more immersive, navigational tools, e.g. compasses, paper maps, and simply looking at the terrain, such as towns, coastlines, and mountains.
     - Player's can still quickly establish their exact positions for navigation, by first pressing F3 to get their exact co-ordinates, and then finding those co-ordinates by simply hovering their mouse over the *Dynmap*.
 * :fire: Start Siege: 
   - Place a non-white standing banner in the wilderness close to a town. 
