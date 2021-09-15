@@ -79,11 +79,12 @@ number battle points the enemy earned from capping the banner.
    - This option is available to victorious attacking nations, in Conquest and Liberation sieges.
    - To execute this action, as a king/general, place a non-white banner in the wilderness close to the town: 
      - This action will invade the town, setting the victorious nation to be its occupier.
-   - The occupied town remains a full part of the home nation, with the exception of the following areas, where it is counted as part of the occupying nation:       
-     - bonus plots contributions.
+   - The occupied town remains a full part of the home nation, with the exception of the following areas, where it is counted as part of the occupying nation:
+     - 50% of Town Resources, if the recommended [Towny Resources](https://github.com/TownyAdvanced/TownyResources) plugin is installed.       
+     - Bonus plots contributions.
+     - *Dynmap* town colour.
+     - Guardian town effects.
      - /n list rankings.
-     - dynmap town colour.
-     - guardian town effects.
 - :white_flag: Abandon attack: 
   - As a siege attacker (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close to the town.
 * :white_flag: Surrender town: 
