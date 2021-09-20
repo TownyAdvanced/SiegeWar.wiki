@@ -28,7 +28,7 @@
   - Battle Sessions start on weekends at 12:10, 14:10, 16:10, 18:10, and 20:10 UTC.
   - Battle Sessions last 50 minutes.
 * :world_map: Disappear from *Dynmap*:
-  - Once you enter the **SiegeZone** (150 block radius around Siege Banner), or the besieged town, you will disappear from the *Dynmap*. (***pre-release 0.5.2***)
+  - Once you enter the **SiegeZone** (150 block radius around Siege Banner), or the besieged town, you will disappear from the *Dynmap*. ***(pre-release 0.5.2)***
   - This feature called **Map Hiding**. Use it to your advantage, by executing military tactics (ambushes etc.) against your opponents.
 * :crossed_swords: Fight: 
   - Kill Enemy Players:
