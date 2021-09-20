@@ -1,16 +1,4 @@
 ## PLAYER ACTIONS 
-* :world_map: Disappear from *Dynmap*:
-  - No sensible war system continually reveals the positions of enemy armies to each other.
-    - This is common sense, and critical to even basic military tactics.
-    - Examples: *Call of Duty*, *Battlefield*, *The Total War Series*, *The Civilization Series*, *Dota*, *Warcraft* etc.
-  - Unfortunately the vanilla *Dynmap* plugin ships with a feature of everyone seeing each other nearly all the time.
-    - This might be acceptable on exclusively peaceful servers, but has no place on servers which want to deliver a great war experience.
-  - *SiegeWar* patches the issue with **Map-Hiding**:
-    - Players disappear from the *Dynmap* whenever they are in the wilderness, a besieged town, or a ruined town.
-    - At all other times (e.g. in most towns, whether outside or inside), their positions are always shown on the *Dynmap*.
-  - If a server is concerned at potential loss of usability, for players accustomed to navigating exclusively by *Dynmap*, remember that:
-    - Minecraft comes with multiple alternative, more immersive, navigational tools, e.g. compasses, paper maps, and simply looking at the terrain, such as towns, coastlines, and mountains.
-    - Player's can still quickly establish their exact positions for navigation, by first pressing F3 to get their exact co-ordinates, and then finding those co-ordinates by simply hovering their mouse over the *Dynmap*.
 * :fire: Start Siege: 
   - Place a non-white standing banner in the wilderness close to a town. 
     - This item is called the **Siege Banner**.
@@ -39,9 +27,11 @@
   - Battle Sessions start on weekdays at 19:10 and 21:10 UTC.
   - Battle Sessions start on weekends at 12:10, 14:10, 16:10, 18:10, and 20:10 UTC.
   - Battle Sessions last 50 minutes.
+* :world_map: Disappear from *Dynmap*:
+  - Once you enter the **SiegeZone** (150 block radius around Siege Banner), or the besieged town, you will disappear from the *Dynmap*.
+  - This feature called **Map Hiding**. Use it to your advantage, by executing military tactics (ambushes etc.) against your opponents.
 * :crossed_swords: Fight: 
   - Kill Enemy Players:
-    - The **Siege Zone** is a 150 block radius around the Siege Banner.
     - Whenever a siege participant of military rank dies in the Siege Zone (regardless of cause), 150 battle points are awarded to the opposing side.
     - Dead players keep their level and inventory, but their weapon/armour/tool durability is degraded by 20%. 
   - Gain **Banner Control**: 
