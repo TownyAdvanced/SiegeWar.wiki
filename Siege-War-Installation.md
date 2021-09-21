@@ -29,17 +29,12 @@
      ```
      - siegewar.town.siege.startcannonsession
      ```
-#### 4. If you have the [*Dynmap*](https://www.spigotmc.org/resources/dynmap.274/) plugin installed, make the following changes in the 'configuration.txt' file as follows, to avoid unnecessarily hiding players in safe areas:
-     - `hideifshadow` ... comment this out.
-     - `hideifundercover` ... comment this out.
-     - `hideifsneaking` ... set this to false.
-     - `hide-if-invisibility-potion` ... set this to false.
-#### 5. If you have the [*Dynmap-Towny*](https://github.com/TownyAdvanced/Dynmap-Towny/releases) plugin installed, add the following text to the 'infowindow' section of your *Dynmap-Towny* config file, to show Town occupation on the dynmap:
+#### 4. If you have the [*Dynmap-Towny*](https://github.com/TownyAdvanced/Dynmap-Towny/releases) plugin installed, add the following text to the 'infowindow' section of your *Dynmap-Towny* config file, to show Town occupation on the dynmap:
      <br/><span style="font-weight:bold;">Occupier&colon; %occupier%</span>
-#### 6. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
-#### 7. Restart your server.
-#### 8. Review the newly generated SiegeWar config.yml file, and ensure the `worlds` list matches the server worlds where you want the system to be active.
-#### 9. If you changed the `worlds` list in the SiegeWar config.yml, run `swa reload`.
+#### 5. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
+#### 6. Restart your server.
+#### 7. Review the newly generated SiegeWar config.yml file, and ensure the `worlds` list matches the server worlds where you want the system to be active.
+#### 8. If you changed the `worlds` list in the SiegeWar config.yml, run `swa reload`.
 ## Supporting Plugins
 - [*TownyResources*](https://github.com/TownyAdvanced/TownyResources)
   - *TownyResources* is an essential supporting plugin for *SiegeWar*, because it provides a non-toxic, strategic reason for players to start wars.
