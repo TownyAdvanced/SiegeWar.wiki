@@ -28,18 +28,18 @@
   - Battle Sessions start on weekends at 12:10, 14:10, 16:10, 18:10, and 20:10 UTC.
   - Battle Sessions last 50 minutes.
 * :world_map: Disappear from *Dynmap*:
-  - Once you enter the **SiegeZone** (300 block radius around Siege Banner), or the besieged town, you will disappear from the *Dynmap*. ***(pre-release 0.5.2)***
+  - Once you enter the **Siege-Zone** (300 block radius around the Siege-Banner), or the besieged town, you will disappear from the *Dynmap*. ***(pre-release 0.5.2)***
   - This feature called **Map Hiding**. Use it to your advantage, by executing military tactics (ambushes etc.) against your opponents.
 * :crossed_swords: Fight: 
   - Kill Enemy Players:
-    - Whenever a siege participant of military rank dies in the Siege Zone (regardless of cause), 150 battle points are awarded to the opposing side.
+    - Whenever a siege participant of military rank dies in the Siege-Zone (regardless of cause), 150 battle points are awarded to the opposing side.
     - Dead players keep their level and inventory, but their weapon/armour/tool durability is degraded by 20%. 
   - Gain **Banner Control**: 
-    - The **Timed Point Zone** is a 16 block radius around the Siege Banner.
-    - As a siege participant of military rank, move into the timed point zone. A **Banner Control Session** will start
+    - The **Timed-Point-Zone** is a 16 block radius around the Siege-Banner.
+    - As a siege participant of military rank, move into the Timed-Point-Zone. A **Banner Control Session** will start
     - You will be revealed on the Dynmap for the duration of the Banner Control Session.
-    - If an enemy player enters the Timed Point Zone while you are in a Banner Control Session, you will glow.
-    - If you remain alive and still within the Timed Point Zone, for 7 minutes, you will gain **Banner Control** for your side, or be added to the **Banner Control List**.
+    - If an enemy player enters the Timed-Point-Zone while you are in a Banner Control Session, you will glow.
+    - If you remain alive and still within the Timed-Point-Zone, for 7 minutes, you will gain **Banner Control** for your side, or be added to the **Banner Control List**.
     - Your team will automatically gets 30 Battle Points every minute for each player on the Banner Control List. 
     - If a team steals battle control from the opposing team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the 
 number battle points the enemy earned from capping the banner.
@@ -87,13 +87,13 @@ number battle points the enemy earned from capping the banner.
     - The selected players are now official Battlefield Reporters, and receive the following effects:
       - Benefits:
         - Notifications from all sieges. (e.g. deaths, banner control etc.)
-        - In siegezone, immune to damage.
-        - In siegezone, immune to war nausea.
+        - In Siege-Zone, immune to damage.
+        - In Siege-Zone, immune to war nausea.
       - Restrictions
         - Cannot get banner control.
-        - In siegezone, cannot damage other players.
-        - In siegezone, thrown splash/lingering potions have no effect.
-        - In siegezone, any inventory is dropped & scattered on each SW tick.
+        - In Siege-Zone, cannot damage other players.
+        - In Siege-Zone, thrown splash/lingering potions have no effect.
+        - In Siege-Zone, any inventory is dropped & scattered on each SW tick.
 
 ## PLAYER COMMANDS
 * :information_source: View Information:
@@ -125,7 +125,7 @@ number battle points the enemy earned from capping the banner.
   - Disadvantages:
     - Town cannot move homeblock.
     - Residents cannot receive nation-military ranks. 
-    - Residents are afflicted by war sickness if they enter a siege zone. 
+    - Residents are afflicted by war sickness if they enter a Siege-Zone. 
     - The town might get **peacefully occupied**, using the following rules:
 ```
       1. For each peaceful town, every **guardian town** within 75 townblocks exerts a **power-influence** on the peaceful town.
@@ -180,12 +180,12 @@ number battle points the enemy earned from capping the banner.
 1. Mitigate Siege-Zone-Grief
    - With siegewar, a small wilderness area next to each besieged town will become an intense battleground.
    - Be prepared for this, and have rules in place before the system is enabled.
-   - Example: "Only moderate-size functional military constructions are allowed in the siegezone (forts, ramps, obstruction etc.). No block changes for other reasons."
+   - Example: "Only moderate-size functional military constructions are allowed in the Siege-Zone (forts, ramps, obstruction etc.). No block changes for other reasons."
 2. Mitigate Fall traps
    - Fall Traps are very deep pits, typically where an enemy is lured to their deaths. 
    - These traps can ruin battles, because they take away from face to face (or arrow to face) combat, and can stop attackers escaping if placed in town claims.
    - To mitigate these tactics, do one or both of the following: 
-     - Create a moderated rule banning fall traps e.g. "no pits more than 5 blocks deep in the siegezone".
+     - Create a moderated rule banning fall traps e.g. "no pits more than 5 blocks deep in the Siege-Zone".
      - Enable the `war.siege.switches.trap_warfare_mitigation_enabled` config setting, in combination with a moderated rule banning trap creation *before* placing the siege banner.
 3. Prevent Town-Claim-Surrounding
    - A town has complete immunity if it gets completely surrounded by the claims of another town.
