@@ -45,7 +45,7 @@
 - [*Dynmap-Towny*](https://github.com/TownyAdvanced/Dynmap-Towny/releases)
   - *SiegeWar* will change the map-colour of towns to be the occupier's nation map colour.
 - [*Cannons*](https://www.spigotmc.org/resources/cannons.56764/)
-  - The cannons integration is not enabled by default. It can be enabled in the *SiegeWar* config.yml file.
+  - The cannons integration is disabled by default. It can be enabled in the *SiegeWar* config.yml file.
   - Cannons located in a town cannot be fired unless there is a **Cannon Session** in effect.
   - A Cannon Session starts/refreshes if a town mayor or sheriff (*or other ranks, depending on configuration*) fires a town cannon.
   - While a Cannon Session is in effect, all town cannons can be fired, and all Towny explosion protections for the town are ignored.
