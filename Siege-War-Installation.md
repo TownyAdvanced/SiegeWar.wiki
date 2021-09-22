@@ -1,7 +1,3 @@
-## Index:
-- [Installation Steps](#installation-steps)
-- [Supporting Plugins](#supporting-plugins)
-## Installation Steps
 #### 1. Ensure your server is running Towny 0.97.1.0 or newer.
 #### 2. Make the following changes in your Towny config.yml file:
    - Enable `bankruptcy` ... ensures towns don't get deleted or ruined if they are plundered.
