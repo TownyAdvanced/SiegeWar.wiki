@@ -4,12 +4,7 @@
     - This item is called the **Siege Banner**.
     - It cannot be destroyed until the siege ends.
     - This action will start a new siege at the town.
-  - The type of siege depends on the scenario:
-    - King/general outside foreign unoccupied town - **Conquest**.
-    - King/General outside foreign town occupied by another nation - **Liberation**.
-    - King/General outside foreign town already occupied by the nation - **Suppression**.  
-    - Mayor outside their own occupied town - **Revolt**. 
-  - In all sieges except Revolt, the attacking nation automatically deposits $20/plot into a **War Chest**:   
+  - The attacking nation automatically deposits $20/plot into a **War Chest**:   
     - The War Chest will later be automatically recovered by the eventual winner of the siege.
   - Some restrictions apply to the besieged town:
     - PVP is forced on.
@@ -57,16 +52,14 @@ number battle points the enemy earned from capping the banner.
   - After the siege ends, the besieged town also receives **Revolt Immunity** for 75% the duration of the Siege Immunity:
     - This immunity stops the town from revolting.
 - :moneybag: Plunder town: 
-   - This option is available to:
-     - Victorious attacking nations, in Conquest, Liberation, & Suppression sieges.
-     - Victorious defending nations, in Revolt sieges.
+   - This option is available to victorious nations
    - To execute this action, as king or general, place a chest in the wilderness close to the town.
      - This action will rob the town of $40/plot: 
      - The plunder is divided between the bank of the victorious nation, and the soldiers who contributed to the victory, at a ratio of 3:1.
      - Soldiers contributions are measured by banner control: a soldier receives exactly one share if they gain banner control at least once during a battle.
    - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
 * :guard: Invade town: 
-   - This option is available to victorious attacking nations, in Conquest and Liberation sieges.
+   - This option is available to victorious attacking nations.
    - To execute this action, as a king/general, place a non-white banner in the wilderness close to the town: 
      - This action will invade the town, setting the victorious nation to be its occupier.
    - The occupied town remains a full part of the home nation, with the exception of the following areas, where it is counted as part of the occupying nation:
@@ -75,6 +68,8 @@ number battle points the enemy earned from capping the banner.
      - *Dynmap* town colour.
      - Guardian town effects.
      - /n list rankings.
+   - Occupied towns can free themselves from occupation if they win a **Revolt Siege**. A Revolt Siege starts when the mayor places a non-white banner outside the town. 
+   - The occupying nation can attempt to stamp out rebellion via a **Suppression siege**. A Suppression SIege starts when the occupier places a non-white banner outside the town.
 - :white_flag: Abandon attack: 
   - As a siege attacker (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close to the town.
 * :white_flag: Surrender town: 
