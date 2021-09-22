@@ -26,7 +26,7 @@
    ```
 #### 5. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
 #### 6. Restart your server.
-#### 7. Review the newly generated SiegeWar config.yml file, and ensure the `worlds` list matches the server worlds where you want the system to be active.
+#### 7. Review your newly generated SiegeWar config.yml file, and ensure the `worlds` list matches the server worlds where you want the system to be active.
 #### 8. If you made any changes in SiegeWar config.yml, run `swa reload`.
 #### 9. Install RECOMMENDED supporting plugins:
   - [*TownyResources*](https://github.com/TownyAdvanced/TownyResources)
