@@ -123,7 +123,7 @@ number battle points the enemy earned from capping the banner.
     - Residents are afflicted by war sickness if they enter a Siege-Zone. 
     - The town might get **peacefully occupied**, using the following rules:
 ```
-      1. For each peaceful town, every **guardian town** within 75 townblocks exerts a **power-influence** on the peaceful town.
+      1. For each peaceful town, every **guardian town** within 75 townblocks exerts an **influence** of power on the peaceful town.
 	 - A guardian town is defined as a non-peaceful nation town of size 30 townblocks (configurable) or more.
 	 - An occupied guardian town exerts influence for its occupier, not for its home nation.
 	 - The strength of influence from any guardian town equals its number of townblocks.
@@ -132,9 +132,9 @@ number battle points the enemy earned from capping the banner.
          such that they will always be stronger than the influences of foreign non-enemy nations.
       
       3. Possible Outcomes:
-	 A. If there are zero power-influences on the peaceful town, the town will become unoccupied.
-	 B. If the strongest power-influence belongs to the peaceful town's home nation, the town will become unoccupied.
-	 C. If the strongest power-influence belongs to a foreign nation, the town will become peacefully occupied by that nation.
+	 A. If there is influence on the peaceful town, the town will become unoccupied.
+	 B. If the strongest influence belongs to the peaceful town's home nation, the town will become unoccupied.
+	 C. If the strongest influence belongs to a foreign nation, the town will become peacefully occupied by that nation.
 ```
 * :peace_symbol: Make Town Not-Peaceful:
   - `/t toggle peaceful` - As a mayor, declare your town to be not-peaceful. 
