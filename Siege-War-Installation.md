@@ -35,22 +35,24 @@
 #### 6. Restart your server.
 #### 7. Review the newly generated SiegeWar config.yml file, and ensure the `worlds` list matches the server worlds where you want the system to be active.
 #### 8. If you changed the `worlds` list in the SiegeWar config.yml, run `swa reload`.
-## Supporting Plugins
-- [*TownyResources*](https://github.com/TownyAdvanced/TownyResources)
-  - *TownyResources* is an essential supporting plugin for *SiegeWar*, because it provides a non-toxic, strategic reason for players to start wars.
-  - It does this by giving every town a set of automatically-generated resources, 50% of which are received by the owner/occupier nation as tax/tribute.
-- [*Dynmap*](https://www.spigotmc.org/resources/dynmap.274/)
-  - *SiegeWar* will show little :fire: icons on the map, at the position of each siege banner. 
-  - These fire icons get replaced with little :crossed_swords: icons, whenever battles are active i.e. when a team starts to get banner control, or achieves any kills in the current battle session.
-- [*Dynmap-Towny*](https://github.com/TownyAdvanced/Dynmap-Towny/releases)
-  - *SiegeWar* will change the map-colour of towns to be the occupier's nation map colour.
-- [*Cannons*](https://www.spigotmc.org/resources/cannons.56764/)
-  - The cannons integration is disabled by default. It can be enabled in the *SiegeWar* config.yml file.
-  - Cannons located in a town cannot be fired unless there is a **Cannon Session** in effect.
-  - A Cannon Session starts/refreshes if a town mayor or sheriff (*or other ranks, depending on configuration*) fires a town cannon.
-  - While a Cannon Session is in effect, all town cannons can be fired, and all Towny explosion protections for the town are ignored.
-  - Cannon sessions last 3 minutes by default.
-- Knockback Nerfing 
-  - To prevent extensive trap-warfare, it is recommended to find a plugin to nerf knockback effects, so players cannot be easily knocked into traps.
-- Respawn protection 
-  - To prevent players being 'spawn killed' during sieges, it is recommended to find a plugin which adds some respawn protection (e.g. temporary damage immunity after respawn).
+#### 9. Install recommended supporting plugins:
+  - [*TownyResources*](https://github.com/TownyAdvanced/TownyResources)
+    - *TownyResources* is an essential supporting plugin for *SiegeWar*, because it provides a non-toxic, strategic reason for players to start wars.
+    - It does this by giving every town a set of automatically-generated resources, 50% of which are received by the owner/occupier nation as tax/tribute.
+  - Knockback Nerfing 
+    - To prevent extensive trap-warfare, it is recommended to find a plugin to nerf knockback effects, so players cannot be easily knocked into traps.
+  - Respawn protection 
+    - To prevent players being 'spawn killed' during sieges, it is recommended to find a plugin which adds some respawn protection (e.g. temporary damage immunity after respawn).
+#### 10. Install optional supporting plugins:
+  - [*Dynmap*](https://www.spigotmc.org/resources/dynmap.274/)
+    - Little :fire: icons appear on the map, at the position of each siege banner. 
+    - The fire icons get replaced with little :crossed_swords: icons, whenever battles are active i.e. when a team starts to get banner control, or achieves any kills in the current battle session.
+  - [*Dynmap-Towny*](https://github.com/TownyAdvanced/Dynmap-Towny/releases)
+    - The map-colour of towns changes to be the colour of the occupying nation.
+  - [*Cannons*](https://www.spigotmc.org/resources/cannons.56764/)
+    - Cannons located in a town cannot be fired unless there is a **Cannon Session** in effect.
+    - A Cannon Session starts/refreshes if a town mayor or sheriff (*or other ranks, depending on configuration*) fires a town cannon.
+    - While a Cannon Session is in effect, all town cannons can be fired, and all *Towny* explosion protections for the town are ignored.
+    - Cannon sessions last 3 minutes by default.
+    - The cannons integration is disabled by default. It can be enabled in the *SiegeWar* config.yml file.
+    
