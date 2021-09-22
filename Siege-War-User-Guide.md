@@ -123,8 +123,8 @@ number battle points the enemy earned from capping the banner.
     - Residents are afflicted by war sickness if they enter a Siege-Zone. 
     - The town might get **peacefully occupied**, using the following rules:
 ```
-      1. For each peaceful town, every **guardian town** within 75 townblocks exerts an **influence** of power on the peaceful town.
-	 - A guardian town is defined as a non-peaceful nation town of size 30 townblocks (configurable) or more.
+      1. For each peaceful town, every **guardian town** within 75 townblocks exerts **influence** on the peaceful town.
+	 - A guardian town is any a non-peaceful town in a nation, of size 30 townblocks (configurable) or more.
 	 - An occupied guardian town exerts influence for its occupier, not for its home nation.
 	 - The strength of influence from any guardian town equals its number of townblocks.
       
