@@ -1,6 +1,6 @@
 ## PLAYER ACTIONS 
 * :fire: Start Siege: 
-  - Place a non-white standing banner in the wilderness close to a town. 
+  - As a king (*or general*), place a non-white standing banner in the wilderness close to a town. 
     - This item is called the **Siege Banner**.
     - It cannot be destroyed until the siege ends.
     - This action will start a new siege at the town.
@@ -23,11 +23,11 @@
   - Battle Sessions start on weekends at 12:10, 14:10, 16:10, 18:10, and 20:10 UTC.
   - Battle Sessions last 50 minutes.
 * :world_map: Disappear from *Dynmap*:
-  - Once you enter the **Siege-Zone** (300 block radius around the Siege-Banner), or the besieged town, you will disappear from the *Dynmap*. ***(pre-release 0.5.2)***
-  - This feature called **Map Hiding**. Use it to your advantage, by executing military tactics (ambushes etc.) against your opponents.
+  - Once you enter the **Siege-Zone** (*300 block radius around the Siege-Banner*), or the besieged town, you will disappear from the *Dynmap*. ***(pre-release 0.5.2)***
+  - This feature called **Map Hiding**. Use it to your advantage, by executing military tactics (*ambushes etc.*) against your opponents.
 * :crossed_swords: Fight: 
   - Kill Enemy Players:
-    - Whenever a siege participant of military rank dies in the Siege-Zone (regardless of cause), 150 battle points are awarded to the opposing side.
+    - Whenever a siege participant of military rank dies in the Siege-Zone (*regardless of cause*), 150 battle points are awarded to the opposing side.
     - Dead players keep their level and inventory, but their weapon/armour/tool durability is degraded by 20%. 
   - Gain **Banner Control**: 
     - The **Timed-Point-Zone** is a 16 block radius around the Siege-Banner.
@@ -41,7 +41,7 @@ number battle points the enemy earned from capping the banner.
     - Allied nations can fully contribute to each other's banner control.
 * :1st_place_medal: Win Battle: 
    - Be the team with the highest Battle Points when the current battle session ends. 
-   - The winner gets their Battle Points applied to the **Siege Balance** (added for attacker; subtracted for defender).
+   - The winner gets their Battle Points applied to the **Siege Balance** (*added for attacker; subtracted for defender*).
    - The loser's Battle Points are lost.
 * :fireworks: Win Siege: 
   - Each siege lasts a maximum of 3 days, but this duration can be cut short if the attacker abandons, or the defender surrenders.
