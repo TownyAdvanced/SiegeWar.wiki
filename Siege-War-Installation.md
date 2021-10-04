@@ -11,9 +11,11 @@
    - siegewar.immune.to.war.nausea
    - towny.admin.spawn
    ```
-   - Using your permission plugin, give this perm to players to allow them to passively observe sieges (*suitable for battlefield reporters/streamers/researchers etc.*):
+   - Using your permission plugin, give this perm to any players who you think should have the ability to passively observe sieges without interfering (*suitable for battlefield reporters/streamers/researchers etc.*):
    ```
-   - siegewar.battlefield.reporter
+   - siegewar.battlefield.reporter (version 0.6.0)
+     **OR**
+   - siegewar.battlefield.observer (version 0.6.1+)
    ```
    - If you want sieges to be restricted by distance-from-nation, it is suggested (*to avoid capitol-switching exploits*), to rearrange nation permissions so that no player has the following:
    ```
