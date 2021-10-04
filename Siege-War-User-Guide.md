@@ -88,7 +88,7 @@ number battle points the enemy earned from capping the banner.
         - Cannot get banner control.
         - In Siege-Zone, cannot damage other players.
         - In Siege-Zone, thrown splash/lingering potions have no effect.
-        - In Siege-Zone, any inventory is dropped & scattered on each SW tick.
+        - In Siege-Zone, any items, (*except tools in version **0.6.1***) are dropped & scattered every 20 seconds.
 
 ## PLAYER COMMANDS
 * :information_source: View Information:
