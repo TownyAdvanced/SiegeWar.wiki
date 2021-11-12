@@ -8,10 +8,7 @@
 - `siegewar.nation.siege.plunder` - Allows players to plunder money from a town after a successful siege. 
 ## Town related nodes
 - `siegewar.town.siege.battle.points`
-- `siegewar.town.siege.conquest.siege.surrender` - Allows mayor to surrender v.s. this siege type
-- `siegewar.nation.siege.liberation.siege.surrender`  - Allows mayor to surrender v.s. this siege type
-- `siegewar.nation.siege.revolt.siege.surrender`  - Allows mayor to surrender v.s. this siege type
-- `siegewar.town.siege.suppression.siege.surrender`  - Allows mayor to surrender v.s. this siege type
+- `siegewar.town.siege.surrender`  - Allows mayor to surrender a siege.
 - `siegewar.town.siege.startcannonsession`
 ## Command nodes
 - `siegewar.command.siegewar.*` - Gives players permission for all /siegewar commands.
