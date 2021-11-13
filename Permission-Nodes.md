@@ -26,4 +26,12 @@
   - `siegewar.command.siegewaradmin.town`
 ## Miscellaneous nodes
 - `siegewar.immune.to.war.nausea` - Players with this node don't get debuffs applied when they normally would.
-- `siegewar.battlefield.reporter` - Players with this node get some abilities/debuffs to allow them to act as battlefield observers.
+- `siegewar.battlefield.observer` - Players with this node get some abilities/debuffs to allow them to act as battlefield observers. **Do not give this to your normal players, or they will drop their items when they enter a siegezone.**
+  - children:
+  - `siegewar.notifications.all`
+  - `siegewar.immune.to.war.nausea`
+  - `siegewar.siegezone.damage.immunity`
+  - `siegewar.siegezone.cannot.hit.players`
+  - `siegewar.siegezone.cannot.throw.potions`
+  - `siegewar.siegezone.cannot.get.banner.control`
+  - `siegewar.siegezone.cannot.carry.items`
