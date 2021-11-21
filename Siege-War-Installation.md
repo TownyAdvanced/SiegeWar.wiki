@@ -1,4 +1,4 @@
-#### 1. Ensure your server is running *Towny* 0.97.1.0 or newer.
+#### 1. Ensure your server is running *Towny* 0.97.3.0 or newer.
 #### 2. Make changes in your *Towny* config.yml file:
    - Enable `bankruptcy` ... ensures towns don't get deleted or ruined if they are plundered.
    - Enable `town_ruins` ... ensures mayors cannot escape occupation via the "delete + refound" exploit.
