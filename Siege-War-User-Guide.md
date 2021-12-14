@@ -17,6 +17,8 @@
     - No lava or water bucket usage.
     - TNT & TNT minecarts will not explode.
   - Each nation can have a maximum of 3 attack sieges at any one time.
+  - If enabled, **complete the SiegeCamp minigame:** Score a number of points (50 by default) over the SiegeCamp session (10 minutes by default) to successfully begin a Siege.
+
 - :timer_clock: Wait for a **Battle Session** to begin:
   - Only while a battle session is active, can **Battle Points** be gained.
   - Battle Sessions start on weekdays at 19:10 and 21:10 UTC.
