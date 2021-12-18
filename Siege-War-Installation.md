@@ -3,7 +3,10 @@
    - Enable `bankruptcy` ... ensures towns don't get deleted or ruined if they are plundered.
    - Enable `town_ruins` ... ensures mayors cannot escape occupation via the "delete + refound" exploit.
    - Set `town_ruins.min_duration_hours` to 24 hours ... anything very low like 4 hours will not work.
-#### 3. Make OPTIONAL changes in your *Towny* townyperms.yml file:
+#### 3. Make REQUIRED changes in your Towny townyperms.yml file:
+Use the /swa installperms commands to add the required ranks and their permission nodes to your existing Towny townyperms.yml file.
+
+#### 4. Make OPTIONAL changes in your *Towny* townyperms.yml file:
    - Using your permission plugin, add these for your server staff:
    ```
    - siegewar.immune.to.war.nausea
@@ -24,13 +27,13 @@
    ```
    - siegewar.town.siege.startcannonsession
    ```
-#### 4. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
-#### 5. Restart your server.
-#### 6. Review your newly generated SiegeWar config.yml file, and ensure the `worlds` list matches the server worlds where you want the system to be active.
-#### 7. If you made any changes in SiegeWar config.yml, run `swa reload`.
-#### 8. Make REQUIRED changes in your *Towny* townyperms.yml file:
+#### 5. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
+#### 6. Restart your server.
+#### 7. Review your newly generated SiegeWar config.yml file, and ensure the `worlds` list matches the server worlds where you want the system to be active.
+#### 8. If you made any changes in SiegeWar config.yml, run `swa reload`.
+#### 9. Make REQUIRED changes in your *Towny* townyperms.yml file:
    -  Use the `/swa installperms` commands to add the required ranks and their permission nodes to your existing Towny townyperms.yml file.
-#### 9. Install RECOMMENDED supporting plugins:
+#### 10. Install RECOMMENDED supporting plugins:
   - [*TownyResources*](https://github.com/TownyAdvanced/TownyResources)
     - *TownyResources* is an essential supporting plugin for *SiegeWar*, because it provides a non-toxic, strategic reason for players to start wars.
     - It does this by giving every town a set of automatically-generated resources, 50% of which are received by the owner/occupier nation as tax/tribute.
@@ -38,7 +41,7 @@
     - To prevent extensive trap-warfare, it is recommended to find a plugin to nerf knockback effects, so players cannot be easily knocked into traps.
   - Respawn protection 
     - To prevent players being 'spawn killed' during sieges, it is recommended to find a plugin which adds some respawn protection (e.g. temporary damage immunity after respawn).
-#### 10. Install OPTIONAL supporting plugins:
+#### 11. Install OPTIONAL supporting plugins:
   - [*Dynmap*](https://www.spigotmc.org/resources/dynmap.274/)
     - Little :fire: icons appear on the map, at the position of each siege banner. 
     - The fire icons get replaced with little :crossed_swords: icons, whenever battles are active i.e. when a team starts to get banner control, or achieves any kills in the current battle session.
