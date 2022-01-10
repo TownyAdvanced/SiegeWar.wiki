@@ -98,6 +98,9 @@ number battle points the enemy earned from capping the banner.
   - Siege - `/sw hud [town name]` - Toggle a HUD on/off, to monitor the progress of a particular siege.
   - Town - `/t` or `/t here` or `/t [town name]` - View detailed information about the siege on the town (if any).
   - Nation - `/n [nation name]` - View the list of sieges the nation is involved in (if any).
+* :information_source: Configure Personal Preferences: 
+  - `/sw preference bossbar on|off` - Toggle the bossbars on and off.
+  - `/sw preference beacon on|off` - Toggle the beacon beam on and off.
 * :shield:  Assign Military Ranks:
   - Town - `/t rank add [player name] [rank]` - As a mayor, assign `guard` & `sheriff` ranks. As a sheriff, assign `guard` ranks. Guards, sheriffs, and mayors can gain Battle Points if the town is sieged. Mayors can also execute siege surrenders.
   - Nation - `/n rank add [player name] [rank]` - As a king, assign any nation military rank e.g. `private`, `sergeant`, `lieutenant`, `captain`, `major`, `colonel`, or `general`. As a general, assign any of these except `general`. The king, or any soldier, can gain Battle Points in nation/ally sieges. Kings and generals can also execute siege attacks/abandons/invasions/plunders.
