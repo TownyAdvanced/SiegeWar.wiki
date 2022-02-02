@@ -1,4 +1,4 @@
-#### 1. Ensure your server is running *Towny* 0.97.3.0 or newer.
+#### 1. Ensure your server is running *Towny* 0.97.5.0 or newer.
 #### 2. Make changes in your *Towny* config.yml file:
    - Enable `bankruptcy` ... ensures towns don't get deleted or ruined if they are plundered.
    - Enable `town_ruins` ... ensures mayors cannot escape occupation via the "delete + refound" exploit.
@@ -14,8 +14,6 @@ Use the /swa installperms commands to add the required ranks and their permissio
    ```
    - Using your permission plugin, give this perm to any players who you think should have the ability to passively observe sieges without interfering (*suitable for battlefield reporters/streamers/researchers etc.*):
    ```
-   - siegewar.battlefield.reporter (version 0.6.0)
-     **OR**
    - siegewar.battlefield.observer (version 0.6.1+)
    ```
    - If you want sieges to be restricted by distance-from-nation, it is suggested (*to avoid capitol-switching exploits*), to rearrange nation permissions so that no player has the following:
@@ -29,7 +27,7 @@ Use the /swa installperms commands to add the required ranks and their permissio
    ```
 #### 5. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
 #### 6. Restart your server.
-#### 7. Review your newly generated SiegeWar config.yml file, and ensure the `worlds` list matches the server worlds where you want the system to be active.
+#### 7. Visit each world you want Sieges to happen in and use the `/tw toggle warallowed on` command. Use the same command with the `off` command argument to disabled sieging if desired.
 #### 8. If you made any changes in SiegeWar config.yml, run `swa reload`.
 #### 9. Make REQUIRED changes in your *Towny* townyperms.yml file:
    -  Use the `/swa installperms` commands to add the required ranks and their permission nodes to your existing Towny townyperms.yml file.
