@@ -22,7 +22,7 @@
   - Only while a battle session is active, can **Battle Points** be gained.
   - Battle Sessions start at 12:10, 14:10, 16:10, 18:10, and 20:10 UTC.
   - Each Battle Session lasts 50 minutes.
-  - Each player can fully participate in a maximum of 5 battle sessions per day on weekend-days, and 2 per day on week-days:
+  - Each player can fully participate in a maximum of 5 battle sessions per day on weekend-days, and 2 per day on week-days: (***from 0.7.4***)
     - If this limit is exceeded, the player can still enter siege-zones and kill enemy players, <br>but they cannot gain battle points.
     - This limit is essential to prevent 'night capping' & 'skipping school to cap'.
 * :world_map: Disappear from *Dynmap*:
