@@ -26,7 +26,7 @@
     - If this limit is exceeded, the player can still enter siege-zones and kill enemy players, but they cannot gain battle points.
     - This limit is essential to prevent 'night capping' & 'skipping school to cap'.
 * :world_map: Disappear from *Dynmap*:
-  - Once you enter the **Siege-Zone** (*300 block radius around the Siege-Banner*), or the besieged town, you will disappear from the *Dynmap*. ***(0.5.2)***
+  - Once you enter the **Siege-Zone** (*300 block radius around the Siege-Banner*), or the besieged town, you will disappear from the *Dynmap*.
   - This feature called **Map Hiding**. Use it to your advantage, by executing military tactics (*ambushes etc.*) against your opponents.
 * :crossed_swords: Fight: 
   - Kill Enemy Players:
