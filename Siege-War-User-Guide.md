@@ -140,7 +140,7 @@ number battle points the enemy earned from capping the banner.
         - If the action succeeds, the peaceful towns gets Subverted i.e. instant occupation.
       - :peace_symbol: Peacefully Revolt
         - As a mayor of an occupied peaceful town, place a non-white standing banner outside the town.
-        - This action will succeed if town occupier has zero Towny-Influence on the town.
+        - This action will succeed if the town occupier has zero Towny-Influence on the town.
         - If the action succeeds, the peaceful towns **Peacefully Revolts** i.e. instant de-occupation.
 * :peace_symbol: Make Town Not-Peaceful:
   - `/t toggle peaceful` - As a mayor, declare your town to be not-peaceful. The not-peaceful state will be confirmed in 5 days (2 if the town is new).
