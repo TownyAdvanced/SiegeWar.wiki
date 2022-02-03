@@ -146,7 +146,7 @@ number battle points the enemy earned from capping the banner.
   - `/t toggle peaceful` - As a mayor, declare your town to be not-peaceful. The not-peaceful state will be confirmed in 5 days (2 if the town is new).
   - Effects:
     - Peacefulness & all its effects will be removed.
-    - Occupation will NOT be removed. Any occupier the town had, prior to turning peaceful, will be restored.
+    - Any occupier the town had, prior to turning peaceful, will be restored.
 
 ## ADMIN COMMANDS
 * Reload the SiegeWar config & language files - `/swa reload`.
