@@ -78,10 +78,10 @@ number battle points the enemy earned from capping the banner.
 * :white_flag: Surrender town: 
   - As a siege defender (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close the the town.
 * :camera_flash: Observe Conflicts:
-  - Players who observe conflicts without interfering are known as **Battlefield Observers** / **Battlefield Reporters**
+  - Players who observe conflicts without interfering are known as **Battlefield Observers**.
   - Siege-War gives special protections to these observers:
     - First, server staff decide via some process, which players are to be designated as official Battlefield Observers.
-    - Then, server staff assign to such players the permission of `siegewar.battlefield.reporter` (*or `siegewar.battlefield.observer` in version **0.6.1***)
+    - Then, server staff assign to such players the permission of `siegewar.battlefield.observer`.
     - The selected players are now official Battlefield Observers, and receive the following effects:
       - Benefits:
         - Notifications from all sieges. (e.g. deaths, banner control etc.)
@@ -91,7 +91,7 @@ number battle points the enemy earned from capping the banner.
         - Cannot get banner control.
         - In Siege-Zone, cannot damage other players.
         - In Siege-Zone, thrown splash/lingering potions have no effect.
-        - In Siege-Zone, any items, (*except tools in version **0.6.1***) are dropped & scattered every 20 seconds.
+        - In Siege-Zone, any items except tools are dropped & scattered every 20 seconds.
 
 ## PLAYER COMMANDS
 * :information_source: View Information:
