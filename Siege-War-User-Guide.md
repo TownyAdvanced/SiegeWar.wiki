@@ -18,12 +18,13 @@
     - TNT & TNT minecarts will not explode.
   - Each nation can have a maximum of 3 attack sieges at any one time.
   - If enabled, **complete the SiegeCamp minigame:** Score a number of points (50 by default) over the SiegeCamp session (10 minutes by default) to successfully begin a Siege.
-
-- :timer_clock: Wait for a **Battle Session** to begin:
+* :timer_clock: Wait for a **Battle Session** to begin:
   - Only while a battle session is active, can **Battle Points** be gained.
-  - Battle Sessions start on weekdays at 19:10 and 21:10 UTC.
-  - Battle Sessions start on weekends at 12:10, 14:10, 16:10, 18:10, and 20:10 UTC.
-  - Battle Sessions last 50 minutes.
+  - Battle Sessions start at 12:10, 14:10, 16:10, 18:10, and 20:10 UTC.
+  - Each Battle Session lasts 50 minutes.
+  - Each player can fully participate in a maximum of 5 battle sessions per day on weekend-days, and 2 per day on week-days.
+    - If this limit is exceeded, the player can still enter siege-zones and kill enemy players, but they cannot gain battle points.
+    - This limit is essential to prevent 'night capping' & 'skipping school to cap'.
 * :world_map: Disappear from *Dynmap*:
   - Once you enter the **Siege-Zone** (*300 block radius around the Siege-Banner*), or the besieged town, you will disappear from the *Dynmap*. ***(0.5.2)***
   - This feature called **Map Hiding**. Use it to your advantage, by executing military tactics (*ambushes etc.*) against your opponents.
@@ -53,7 +54,7 @@ number battle points the enemy earned from capping the banner.
     - This immunity protects the town from further attacks.
   - After the siege ends, the besieged town also receives **Revolt Immunity** for 75% the duration of the Siege Immunity:
     - This immunity stops the town from revolting.
-- :moneybag: Plunder town: 
+* :moneybag: Plunder town: 
    - This option is available to victorious nations
    - To execute this action, as king or general, place a chest in the wilderness close to the town.
      - This action will rob the town of $40/plot: 
@@ -72,7 +73,7 @@ number battle points the enemy earned from capping the banner.
      - /n list rankings.
    - Occupied towns can free themselves from occupation if they win a **Revolt Siege**. A Revolt Siege starts when the mayor places a non-white banner outside the town. 
    - The occupying nation can attempt to stamp out rebellion via a **Suppression siege**. A Suppression SIege starts when the occupier places a non-white banner outside the town.
-- :white_flag: Abandon attack: 
+* :white_flag: Abandon attack: 
   - As a siege attacker (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close to the town.
 * :white_flag: Surrender town: 
   - As a siege defender (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close the the town.
@@ -117,40 +118,35 @@ number battle points the enemy earned from capping the banner.
   - `/sw nation transferoccupation <town> <nation>` - As a king, invite another nation to peacefully occupy a town which you currently occupy.
   - `/sw town inviteoccupation <nation>` - As a mayor, invite a nation to peacefully occupy your town.
 * :peace_symbol: Make Town Peaceful
-  - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. Peacefulness will make your town completely immune to siege attack, and in exchange you may get peacefully occupied by nearby powerful nations.<br>**WARNING**: Do not activate this feature unless you are prepared to accept the disadvantages, including the possibility of **Peaceful Occupation**.
-  - Confirmation Time:
-    - The status will be confirmed in 5 days (or 2 if the town is new). 
-  - Advantages:
-    - The town is immune to sieges
-  - Disadvantages:
-    - Town cannot move homeblock.
-    - Residents cannot receive nation-military ranks. 
-    - Residents are afflicted by war sickness if they enter a Siege-Zone. 
-    - The town might get peacefully occupied, using the following rules:
-```
-      1. For each peaceful town, every **guardian town** within 75 townblocks exerts **influence** on the peaceful town.
-	 - A guardian town is any a non-peaceful town in a nation, of size 30 townblocks (configurable) or more.
-	 - An occupied guardian town exerts influence for its occupier, not for its home nation.
-	 - The strength of influence from any guardian town equals its number of townblocks.
-      
-      2. If the peaceful town has a nation, the influences of the home nation & foreign enemy nations are greatly amplified, 
-         such that they will always be stronger than the influences of foreign non-enemy nations.
-      
-      3. Possible Outcomes:
-	 A. If there is influence on the peaceful town, the town will become unoccupied.
-	 B. If the strongest influence belongs to the peaceful town's home nation, the town will become unoccupied.
-	 C. If the strongest influence belongs to a foreign nation, the town will become peacefully occupied by that nation.
-```
+  - ***See page history if you wish to find out how this mechanic worked before 0.7.5***
+  - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. The peaceful state will be confirmed in 5 days (2 if the town is new).
+    - *Advantage*
+      - Town becomes immune to siege attack.
+    - *Disadvantages*
+      - Town cannot move homeblock.
+      - Residents cannot receive nation-military ranks. 
+      - Residents are afflicted by war sickness if they enter a Siege-Zone. 
+      - Town becomes vulnerable to being **Subverted** by nearby nations.
+    - *Player Actions*
+      - :peace_symbol: Subvert Peaceful Town
+        - As a king (*or general*), place a non-white standing banner outside a peaceful town.
+        - This action will succeed if the king's nation is the top source of **Towny-Influence** on the town.
+        - Peaceful towns are affected by Towny-Influence in a 1500 block radius.
+        - Towny-Influence is generated by towns which are:
+          - In a nation or occupied (occupied towns generate Towny-Influence for the occupier)
+          - Not ruined
+          - Not peaceful 
+          - Not sieged
+        - If the action succeeds, the peaceful towns gets Subverted i.e. instant occupation.
+      - :peace_symbol: Peacefully Revolt
+        - As a mayor of an occupied peaceful town, place a non-white standing banner outside the town.
+        - This action will succeed if town occupier has zero Towny-Influence on the town.
+        - If the action succeeds, the peaceful towns **Peacefully Revolts** i.e. instant de-occupation.
 * :peace_symbol: Make Town Not-Peaceful:
-  - `/t toggle peaceful` - As a mayor, declare your town to be not-peaceful. 
-  - Confirmation Time:
-    - The status will be confirmed in 5 days (or 2 if the town is new). 
+  - `/t toggle peaceful` - As a mayor, declare your town to be not-peaceful. The not-peaceful state will be confirmed in 5 days (2 if the town is new).
   - Effects:
     - Peacefulness & all its effects will be removed.
-    - Occupation will NOT be removed.
-    - Any occupier the town had, prior to turning peaceful, will be restored.
-* :peace_symbol: Manage Nation Peacefulness
-  - If all towns in a nation are Peaceful, the nation is considered to be Peaceful.
+    - Occupation will NOT be removed. Any occupier the town had, prior to turning peaceful, will be restored.
 
 ## ADMIN COMMANDS
 * Reload the SiegeWar config & language files - `/swa reload`.
