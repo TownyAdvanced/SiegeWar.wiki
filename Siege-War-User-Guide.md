@@ -118,7 +118,7 @@ number battle points the enemy earned from capping the banner.
   - `/sw nation transferoccupation <town> <nation>` - As a king, invite another nation to peacefully occupy a town which you currently occupy.
   - `/sw town inviteoccupation <nation>` - As a mayor, invite a nation to peacefully occupy your town.
 * :peace_symbol: Make Town Peaceful
-  - ***See page history if you wish to find out how this mechanic worked before 0.7.5***
+  - ***See page history if you wish to find out how this mechanic worked before 0.7.4***
   - `/t toggle peaceful` - As a mayor, declare your town to be peaceful. The peaceful state will be confirmed in 5 days (2 if the town is new).
     - *Advantage*
       - Town becomes immune to siege attack.
