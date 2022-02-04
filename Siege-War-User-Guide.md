@@ -185,10 +185,10 @@ number battle points the enemy earned from capping the banner.
    - A town has complete immunity if it gets completely surrounded by the claims of another town.
    - Have rules in place to prevent this before the system is enabled
    - Example: "If you wish to surround a town with another town, the inner one must be peaceful."
-4. Prevent inaccessible attack sieges
-   - For both revolt and liberation sieges, the attacker may be either the town itself, or a friend of the town.
-   - Thus the attacker can technically choose a very inaccessible siege location (e.g. in the middle of a walled town).
-   - Have rules in place to prevent this.
+4. Prevent inaccessible sieges
+   - The siege attacker might try to place the banner on a high sky-platform, or deep underground.
+   - Also, for revolt and liberation sieges, the attacker may may be friends with the town, so they might try to place the siege banner in an unfair location (e.g. in the middle of a friendly walled town).
+   - Have rules in place to ensure players always place siege banners in fair & accessible locations
 5. Know the basics of the system
    - Be familiar with the basic features, actions, and commands of the system, as detailed in this user-guide.
 6. Be aware of common issues
