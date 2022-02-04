@@ -111,8 +111,6 @@ number battle points the enemy earned from capping the banner.
   - `/sw collect` - As a soldier, collect any income due to you from:
     - Plunder
     - Military Salary
-* :dollar: Collect Nation Refund: 
-  - `/sw collect` - As a king, if your nation gets deleted for any reason, including capture of your last town, you will be refunded(80%) of the initial setup cost. This command collects that refund.
 * :peace_symbol: Manage Occupation Peacefully:
   - `/sw nation removeoccupation <town>` - As a king, peacefully remove your nation's occupation of a town.
   - `/sw nation transferoccupation <town> <nation>` - As a king, invite another nation to peacefully occupy a town which you currently occupy.
