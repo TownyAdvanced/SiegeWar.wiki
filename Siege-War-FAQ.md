@@ -121,13 +121,12 @@
 <br>**A.** Options (combine for best effect):
 1. Ensure `keep_inventory_on_siege_death` is true (otherwise large nations usually snowball).
 2. Ensure `map_hiding` is enabled and set to `AUTOMATIC` (enables stealth for all, which benefits smaller nations more).
-3. Enable the "population based points booster" feature (gives smaller nations a direct points boost in battles).
-4. If the larger nations are dominating by force of numbers, rather than skill:
+3. If the larger nations are dominating by force of numbers, rather than skill:
    - Ensure the `banner_control_reversal_bonus` is enabled
    - Increase the modifier for that feature
    - Consider increasing battle session durations.
    - Consider enabling the counterrattack booster
-5. Educate smaller nations on basic military tactics
+4. Educate smaller nations on basic military tactics
    - If an opponent is stronger in overall numbers and skill, then it is not smart to take them on in a 1:1 direct battle.
    - Instead, a smaller nation should:
      - Bring in reinforcements
