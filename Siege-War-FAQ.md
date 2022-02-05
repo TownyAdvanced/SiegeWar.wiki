@@ -1,17 +1,10 @@
 *******
 **Q.** How do I adjust battle sessions so that my players can fight 24/7 ?
 <br>**A.**:
-- Scheduling
-  1. If you allow sieging for 24 hours every day, then opposing teams will have trouble co-ordinating their playtime schedules, thus reducing PVP on your server and making sieges more boring.
-  2. It is recommended to strike a balance between setting up popular battle times (_to help players co-ordinate their playtime schedules_), and facilitating cross-timezone players.
-  3. Some servers get good results from setting up more battle time on weekends, and less on weekdays.
-  4. Some servers get good results from setting the battle session duration to 2 hours, instead of 1.
-  5. If you wish to ignore this recommendation, then the following text, if copied into the configured weekday & weekend scheduled times, will allow for a simple repeating cycle of sessions starting every hour: `00:10,01:10,02:10,03:10,04:10,05:10,06:10,07:10,08:10,09:10,10:10,11:10,12:10,13:10,14:10,15:10,16:10,17:10,18:10,19:10,20:10,21:10,22:10,23:10`
-- Breaks:
-  - It is strongly recommended to keep at least a 5 minute break between each battle session, to take care of player health.
-  - If you wish to ignore this strong recommendation, then set the battle session duration to 60 minutes. Along with the above simple repeating schedule, this will eliminate all breaks in fighting.
+- Copy the following text into the configured weekday & weekend scheduled times. This will allow for a simple repeating cycle of sessions starting every hour: `00:10,01:10,02:10,03:10,04:10,05:10,06:10,07:10,08:10,09:10,10:10,11:10,12:10,13:10,14:10,15:10,16:10,17:10,18:10,19:10,20:10,21:10,22:10,23:10`
+- **WARNING**: If you setup a 24/7 schedule like this, then make sure that the 'Daily Player Battle Session Limits' feature is enabled, to avoid player-burnout, and to mitigate extensive use of the hated night capping tactic.
 ***
-**Q.** Why doesn't an invading nation simply transfer a town into itself, rather than this occupation thing ?
+**Q.** Why doesn't a captured town simply get transferred into the invading nation, rather than this occupation thing ?
 <br>**A.** Multiple Reasons:
 1. **Allows "Shopkeeper players" to have a good experience:**
    - In servers with public nation spawns, but without public town spawns, a nation capital town often serves as a shop. 
@@ -46,20 +39,15 @@
 ***
 **Q.** Why do players not get automatic tax income from occupied towns?
 <br>**A.**:
-- Extracting money from occupied towns is not meant to be as easy as for regular towns (*just like in Real Life*).
-- Instead, occupiers must use some imagination and effort to extract money from occupied towns.
-- In SiegeWar, money is generally extracted from occupied towns through the threat, and application of, **Suppression Sieges**.
-  - Example:  
-    - A tax collector from a nation arrives at an occupied town and demands money (_they can call this **"tax"** or **"tribute"**_)
-    - The occupied town can agree to pay.
-    - Or The taxed town can refuse to pay (*nation begins suppression siege, and will get the tax by force if they win*).
-    - The tax collector can vary the amount requested (*via negotiations with the town*).
-    - If the nation wants to regularize their tax collection, they can do this too, by enticing the town to join them as a regular member (*aka annexation*).
-- Further information on this subject, including technical problems with the idea of an automatic-occupation-tax, can be found [here](https://github.com/TownyAdvanced/SiegeWar/issues/282).
+- At present, the Towny tax system only provides options of flat-tax, or wealth-percentage
+- For an occupied town
+  - A flat tax might either be too low to make any different to larger towns/nations, or too high to allow invaded/subverted towns to enjoy themselves.
+  - A wealth percentage tax would be easily avoidable by an unwilling taxpayer (e.g. by storing the money with a 3rd party)
+- If a tax suitable for occupation were added to Towny in future (e.g. maybe a tax per townblock), then this could be added to SW in future.
+- In the meantime, Nations who wish to extract money from occupied Towns should get creative e.g. threat of suppression sieges / enticements to voluntarily join the nation as full members / annexation.
 ***
 **Q.** Why do players disappear from the dynmap when they are in the wilderness or besieged-towns ?
 <br>**A.** This effect is caused by the `map_hiding` config setting, for these reasons:
-1. No known successful PVP combat game publicly reveals the map-positions of opposing teams. The Minecraft-Dynmap is an extreme outlier.
 2. Without Map-Hiding, a wide variety of normal stealth tactics are impossible, such as secret marches, unexpected reinforcements, and large-scale ambushes.
 3. Without Map-Hiding, the fear and tension natural to war are reduced, as when a players sees the dynmap is clear, they can be confident that no large enemy force is nearby.
 4. Without Map-Hiding, server immersion is reduced, with player attention drawn from the visual experience of the gameworld, and focused instead on the dynmap website.
@@ -96,19 +84,11 @@
 ***
 **Q.** How do I allow players on my server to have a **complete opt-out** from the war system ?
 <br>**A.** 
-- Consequences: Make sure you understand the consequences:
-  - Conquest-Minded players may become furious with you, because territory will become completely immune to military occupation.
-    - Example 1: Consider if Hitler had prepared his army to attack France, only to be told:
-      > "Sorry mein Fuhrer, but it is impossibly to invade France because they have put up a magical protective barrier preventing our soldiers from entering the country."
-    - Example 2: Consider if Hitler had successfully occupied France, only to be told a few weeks later: 
-      > "Sorry mein Fuhrer, but France has removed our occupation, by use of a magical device which teleported all our soldiers back home."
-  - The playerbase will split.
-    - Example 1: France no longer fears occupation of any sort. This will breed an indifference to diplomacy, lack of respect for other nations, and isolationist tendancies.
-    - Example 2: Germany is fully engaged with geopolitics. They will thrive only by careful diplomacy, building respectful alliances, and carefully observing serverwide geopolitical events.
-    - Thus, the server will divide into two groups, each of which is, in many ways, playing different games. The two groups will have little need to talk to each other.
-- How To Enable: 
-  - Edit your config.yml file, and change `guardian_town_plots_requirement` to something very high e.g. 999999,
-  - Thats it -> Now when towns go peaceful, they will no longer be at risk of peaceful-occupation,
+  - Edit your config.yml file, and change `towny_influence_radius` to 0
+  - Now when towns go peaceful, they can no longer be subverted
+- **WARNING**
+  - This configuration may "split" your server community into two (fighters vs non-fighers) by limiting their interactions.
+  - Also it will make world domination effectively impossible, denying that opportunity for would be conquerors.
 ***
 **Q.** Non-official siege participants are trolling in the siege zone. What do I do ?
 <br>**A.** Options:
@@ -154,10 +134,11 @@
    - Enable the keep_inventory_on_siege_death config. (so that a death does not mean a god kit gone)
    - Ensure the equipment degrade-on-death is around 20%. (too low and battles drag on too long, too high and each death is too costly)
    - Keep plunder to 15% or less of the town bank. 
-2. Reduce the daily fight time, by
+2. Reduce the amount of fighting people are doing by  
    - Scheduling fewer battle sessions
    - Scheduling longer battle sessions
    - Scheduling longer break times
+   - Reducing the daily-player-battle-sessions limits (e.g. set to 1 per weekday, and 3 per weekend)
 3. Reduce the number of sieges allowed per nation,
 4. Increase the siege-immunity-time-modifier.
 ***
@@ -166,7 +147,7 @@
    - The true value of plunder is not just an adjustment of bank balances.
    - Rather, the feature works as a 'glue' which allows empires to grow and hold together.
    - A well known example of this in R.L. was the Mongols. Many towns in their path would quickly throw their doors open and surrender without a fight, simply to avoid the threat of plunder. The Mongols would then (generally) peacefully occupy such towns.
-   - Without plunder, aggression levels would be predicted to be higher. Because there would virtually no material cost in losing, then there would be less need for negotiation. Thus towns would be predicted to fight to the bitter end of most sieges (rather than negotiate or surrender early), and revolts would happen more frequently for the same reasons, stifling nation growth and stability.
+   - Without plunder, aggression levels could actually get higher. Because with less material cost to losing a siege, there would be less need for negotiation. Thus towns would more often fight to the bitter end (rather than negotiate or surrender early), and revolts would happen more frequently for the same reasons, stifling nation growth and stability.
 ***
 **Q.** My players are starting to use traps a lot in sieges and it's getting weird. What can I do?
 <br>**A.** Options:
