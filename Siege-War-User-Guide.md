@@ -1,8 +1,24 @@
-## PLAYER ACTIONS 
-* :fire: Start Siege: 
-  - As a king (*or general*), place a non-white standing banner in the wilderness close to a town:
+## :information_source: Introduction
+* In *SiegeWar*, wars are decided by **Sieges**.
+* A siege is a 3-day "King Of The Hill" type of battle, which takes place outside a town.
+* Each siege has 2 sides: Attackers v.s. Defenders. 
+* The siege outcome will either be: Attacker Win, or Defender Win (*no draws/ties*).
+* The siege outcome determines whether the town can be plundered and/or invaded.
+
+## :guard::guard::guard: Assigning Military Ranks
+* In *SiegeWar*, before players go into battle, kings/mayors must assign military ranks.
+* Nation Ranks:
+  * **Soldier** - Can gain battle points, and keeps inventory/levels (*with degrade*) when killed in nation-sieges.
+  * **General** - As per soldier, but can assign nation military ranks, start/abandon/surrender sieges, and plunder/invade after victory.
+  * **King (existing role)** - Same siege-permissions as General
+* Town Ranks:
+  * **Guard** - Can gain battle points, and keeps inventory/levels (*with degrade*) when killed in town-defence-sieges.
+  * **Sheriff** - As per soldier, but can assign town military ranks.
+  * **Mayor (existing role)** - Same siege-permissions as Sheriff, but also can surrender town defences.
+
+## :fire: Starting A Siege
+  - As a nation king or general, place a non-white (*& standing*) banner in the wilderness close to a town:
     - This item is called the **Siege Banner**.
-    - It cannot be destroyed until the siege ends.
     - This action will start a new siege at the town.
   - The attacking nation automatically deposits $20/plot into a **War Chest**:   
     - The War Chest will later be automatically recovered by the eventual winner of the siege.
@@ -17,43 +33,49 @@
     - No lava or water bucket usage.
     - TNT & TNT minecarts will not explode.
   - Each nation can have a maximum of 3 attack sieges at any one time.
-  - If enabled, **complete the SiegeCamp minigame:** Score a number of points (50 by default) over the SiegeCamp session (10 minutes by default) to successfully begin a Siege.
+  - If enabled, complete the **SiegeCamp Minigame:** Score 50 points over the 10 minute SiegeCamp session, to successfully begin the Siege.
+
+## :crossed_swords: Fighting A Siege
 * :timer_clock: Wait for a **Battle Session** to begin:
   - Only while a battle session is active, can **Battle Points** be gained.
-  - Battle Sessions start at 12:10, 14:10, 16:10, 18:10, and 20:10 UTC.
-  - Each Battle Session lasts 50 minutes.
+  - Battle Sessions start at 12:10, 14:10, 16:10, 18:10, and 20:10 UTC, and each one lasts 50 minutes.
   - Each player can fully participate in a maximum of 5 battle sessions per day on weekend-days, and 2 per day on week-days: (***0.7.4+***)
     - If this limit is exceeded, the player can still enter siege-zones and kill enemy players, <br>but they cannot gain battle points.
     - This limit is essential to prevent 'night capping' & 'skipping school to cap'.
-* :world_map: Disappear from *Dynmap*:
+* :no_pedestrians: Disappear from *Dynmap*:
   - Once you enter the **Siege-Zone** (*300 block radius around the Siege-Banner*), or the besieged town, you will disappear from the *Dynmap*.
   - This feature called **Map Hiding**. Use it to your advantage, by executing military tactics (*ambushes etc.*) against your opponents.
-* :crossed_swords: Fight: 
-  - Kill Enemy Players:
-    - Whenever a siege participant of military rank dies in the Siege-Zone (*regardless of cause*), 150 battle points are awarded to the opposing side.
-    - Dead players keep their level and inventory, but their weapon/armour/tool durability is degraded by 20%. 
-  - Gain **Banner Control**: 
-    - The **Timed-Point-Zone** is a 16 block radius around the Siege-Banner.
-    - As a siege participant of military rank, move into the Timed-Point-Zone. A **Banner Control Session** will start
-    - You will be revealed on the Dynmap for the duration of the Banner Control Session.
-    - If an enemy player enters the Timed-Point-Zone while you are in a Banner Control Session, you will glow.
-    - If you remain alive and still within the Timed-Point-Zone, for 7 minutes, you will gain **Banner Control** for your side, or be added to the **Banner Control List**.
+* :100: Capture Banner: 
+    - The **Banner-Capture-Zone** is a 16 block radius around the Siege-Banner.
+    - As a siege participant of military rank, move into the Banner-Capture-Zone. A **Banner Capture Session** will start
+    - You will be revealed on the Dynmap until the capture is complete.
+    - If an enemy player enters the Banner-Capture-Zone while you are there, you will both glow.
+    - If you remain alive for 7 minutes, you will Capture the Banner for your side, and will be added to the **Banner Control List**.
     - Your team will automatically gets 30 Battle Points every minute for each player on the Banner Control List. 
     - If a team steals battle control from the opposing team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the 
 number battle points the enemy earned from capping the banner.
     - Allied nations can fully contribute to each other's banner control.
+* :100: Kill Enemy Players:
+    - As a player, enter the Siege-Zone and kill an enemy siege participant of military rank (*or cause them to die by any means*). 
+    - 150 battle points will be awarded to your side.
+    - Dead players keep their level and inventory, but their weapon/armour/tool durability is degraded by 20%. 
 * :1st_place_medal: Win Battle: 
    - Be the team with the highest Battle Points when the current battle session ends. 
    - The winner gets their Battle Points applied to the **Siege Balance** (*added for attacker; subtracted for defender*).
    - The loser's Battle Points are lost.
 * :fireworks: Win Siege: 
-  - Each siege lasts a maximum of 3 days, but this duration can be cut short if the attacker abandons, or the defender surrenders.
   - When the siege ends, if the Siege Balance is greater than zero, the attacker wins.
   - When the siege ends, if the Siege Balance is zero or less, the defender wins.
   - After the siege ends, the besieged town receives **Siege Immunity**, for x3 times the duration of the siege:
     - This immunity protects the town from further attacks.
   - After the siege ends, the besieged town also receives **Revolt Immunity** for 75% the duration of the Siege Immunity:
     - This immunity stops the town from revolting.
+* :white_flag: Abandon attack: 
+  - As a siege attacker, you can place an all-white banner in the wilderness close to the town to abandon the attack.
+* :white_flag: Surrender defence: 
+  - As a siege defender you can place an all-white banner in the wilderness close the the town to surrender the defence.
+
+## :gift: Post-Siege Actions
 * :moneybag: Plunder town: 
    - This option is available to victorious nations
    - To execute this action, as king or general, place a chest in the wilderness close to the town.
@@ -61,9 +83,9 @@ number battle points the enemy earned from capping the banner.
      - The plunder is divided between the bank of the victorious nation, and the soldiers who contributed to the victory, at a ratio of 3:1.
      - Soldiers contributions are measured by banner control: a soldier receives exactly one share if they gain banner control at least once during a battle.
    - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
-* :guard: Invade town: 
+* :european_castle: Invade town: 
    - This option is available to victorious attacking nations.
-   - To execute this action, as a king/general, place a non-white banner in the wilderness close to the town: 
+   - To execute this action, as a king/general, place a non-white banner in the wilderness near the town: 
      - This action will invade the town, setting the victorious nation to be its occupier.
    - The occupied town remains a full part of the home nation, with the exception of the following areas, where it is counted as part of the occupying nation:
      - 50% of Town Resources, if the recommended [Towny Resources](https://github.com/TownyAdvanced/TownyResources) plugin is installed.       
@@ -71,29 +93,11 @@ number battle points the enemy earned from capping the banner.
      - *Dynmap* town colour.
      - Guardian town effects.
      - /n list rankings.
-   - Occupied towns can free themselves from occupation if they win a **Revolt Siege**. A Revolt Siege starts when the mayor places a non-white banner outside the town. 
-   - The occupying nation can attempt to stamp out rebellion via a **Suppression siege**. A Suppression SIege starts when the occupier places a non-white banner outside the town.
-* :white_flag: Abandon attack: 
-  - As a siege attacker (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close to the town.
-* :white_flag: Surrender town: 
-  - As a siege defender (king/general/mayor, depending on siege type), place an all-white banner in the wilderness close the the town.
-* :camera_flash: Observe Conflicts:
-  - Players who observe conflicts without interfering are known as **Battlefield Observers**.
-  - Siege-War gives special protections to these observers:
-    - First, server staff decide via some process, which players are to be designated as official Battlefield Observers.
-    - Then, server staff assign to such players the permission of `siegewar.battlefield.observer`.
-    - The selected players are now official Battlefield Observers, and receive the following effects:
-      - Benefits:
-        - Notifications from all sieges. (e.g. deaths, banner control etc.)
-        - In Siege-Zone, immune to damage.
-        - In Siege-Zone, immune to war nausea.
-      - Restrictions
-        - Cannot get banner control.
-        - In Siege-Zone, cannot damage other players.
-        - In Siege-Zone, thrown splash/lingering potions have no effect.
-        - In Siege-Zone, any items except tools are dropped & scattered every 20 seconds.
+   - Occupied towns can free themselves from occupation via a :farmer: **Revolt Siege**. As a mayor, must place a non-white banner outside the town. 
+   - A nation opposed to the occupier can free the town from occupation via a :statue_of_liberty: **Liberation Siege**. As a king/general from that nation, place a non-white banner outside the town.
+   - The occupying nation can attempt to stamp out rebellion via a :boot: **Suppression siege**. As a king/general from the occupying nation, place a non-white banner outside the town.
 
-## PLAYER COMMANDS
+## :keyboard: Player Commands
 * :information_source: View Information:
   - Guidebook - `/sw guide` - Opens a book which explains how SiegeWar works, with precise values reflecting the server's SiegeWar configuration file.
   - Siege - `/sw hud [town name]` - Toggle a HUD on/off, to monitor the progress of a particular siege.
@@ -127,7 +131,7 @@ number battle points the enemy earned from capping the banner.
       - Town becomes vulnerable to being **Subverted** by nearby nations.
     - *Player Actions*
       - :peace_symbol: Subvert Peaceful Town
-        - As a king (*or general*), place a non-white standing banner outside a peaceful town.
+        - As a nation king or general, place a non-white banner outside a peaceful town.
         - This action will succeed if the king's nation is the top source of **Towny-Influence** on the town.
         - Peaceful towns are affected by Towny-Influence in a 1500 block radius.
         - Towny-Influence is generated by towns which are:
@@ -137,7 +141,7 @@ number battle points the enemy earned from capping the banner.
           - Not sieged
         - If the action succeeds, the peaceful towns gets Subverted i.e. instant occupation.
       - :peace_symbol: Peacefully Revolt
-        - As a mayor of an occupied peaceful town, place a non-white standing banner outside the town.
+        - As a mayor of an occupied peaceful town, place a non-white banner outside the town.
         - This action will succeed if the town occupier has zero Towny-Influence on the town.
         - If the action succeeds, the peaceful towns **Peacefully Revolts** i.e. instant de-occupation.
 * :peace_symbol: Make Town Not-Peaceful:
@@ -146,7 +150,7 @@ number battle points the enemy earned from capping the banner.
     - Peacefulness & all its effects will be removed.
     - Any occupier the town had, prior to turning peaceful, will be restored.
 
-## ADMIN COMMANDS
+## :keyboard: Admin Commands
 * Reload the SiegeWar config & language files - `/swa reload`.
 * Set siege immunities - `/swa siegeimmuity [alltowns/nation/town] ...`
 * Set revolt immunities - `/swa revoltimmuity [alltowns/nation/town] ...`
@@ -158,7 +162,23 @@ number battle points the enemy earned from capping the banner.
 * Set a town occupier - `/swa town [town name] setoccupier [nation name]`.
 * Remove a town occupier - `/swa town [town name] removeoccupier`.
 
-## ADMIN GUIDE
+## :camera_flash: Observing Sieges:
+  - Players who observe sieges without interfering are known as **Battlefield Observers**.
+  - Often Servers may give these players the ability to go into spectate mode.
+  - However if this is not feasible, *SiegeWar* can give special protections to these observers:
+    - First, server staff assign to such players the permission of `siegewar.battlefield.observer`.
+    - The selected players receive the following effects:
+      - Benefits:
+        - Notifications from all sieges. (e.g. deaths, banner control etc.)
+        - In Siege-Zone, immune to damage.
+        - In Siege-Zone, immune to war nausea.
+      - Restrictions
+        - Cannot get banner control.
+        - In Siege-Zone, cannot damage other players.
+        - In Siege-Zone, thrown splash/lingering potions have no effect.
+        - In Siege-Zone, any items except tools are dropped & scattered every 20 seconds.
+
+## :point_down: Admin Guide
 1. Follow the Installation Guide
    - Follow the [Installation Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-Installation) carefully.
 2. Manage Rollout 
@@ -170,7 +190,7 @@ number battle points the enemy earned from capping the banner.
 5. Be aware of common issues
    - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
-## MODERATOR GUIDE 
+## :point_down: Moderator Guide 
 1. Mitigate Siege-Zone-Grief
    - With siegewar, a small wilderness area next to each besieged town will become an intense battleground.
    - Be prepared for this, and have rules in place before the system is enabled.
@@ -194,5 +214,5 @@ number battle points the enemy earned from capping the banner.
 6. Be aware of common issues
    - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
-### NOTE ON SPECIFIC VALUES IN THIS GUIDE
+## :information_source: NOTE ON SPECIFIC VALUES IN THIS GUIDE
 - Any specific values on this page (e.g. 30%, 2, 70)  are just defaults - Almost all values can be modified in the SiegeWar config.yml file, to suit individual servers.
