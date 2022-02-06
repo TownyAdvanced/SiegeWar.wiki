@@ -1,7 +1,7 @@
 ## :information_source: Introduction
 * In *SiegeWar*, wars are decided by **Sieges**.
 * A siege is a 3-day "King Of The Hill" type of battle, which takes place outside a town.
-* Each siege has 2 sides: Attackers v.s. Defenders. 
+* Each siege has 2 opposing teams: Attackers v.s. Defenders. 
 * The siege outcome will either be: Attacker Win, or Defender Win (*no draws/ties*).
 * The siege outcome determines whether the town can be plundered and/or invaded.
 
@@ -50,14 +50,14 @@
     - As a siege participant of military rank, move into the Banner-Capture-Zone. A **Banner Capture Session** will start
     - You will be revealed on the Dynmap until the capture is complete.
     - If an enemy player enters the Banner-Capture-Zone while you are there, you will both glow.
-    - If you remain alive for 7 minutes, you will Capture the Banner for your side, and will be added to the **Banner Control List**.
+    - If you remain alive for 7 minutes, you will Capture the Banner for your team, and will be added to the **Banner Control List**.
     - Your team will automatically gets 30 Battle Points every minute for each player on the Banner Control List. 
     - If a team steals battle control from the opposing team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the 
 number battle points the enemy earned from capping the banner.
     - Allied nations can fully contribute to each other's banner control.
 * :100: Kill Enemy Players:
     - As a player, enter the Siege-Zone and kill an enemy siege participant of military rank (*or cause them to die by any means*). 
-    - 150 battle points will be awarded to your side.
+    - 150 battle points will be awarded to your team.
     - Dead players keep their level and inventory, but their weapon/armour/tool durability is degraded by 20%. 
 * :1st_place_medal: Win Battle: 
    - Be the team with the highest Battle Points when the current battle session ends. 
