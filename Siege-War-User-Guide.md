@@ -2,8 +2,8 @@
 * In *SiegeWar*, wars are decided by **Sieges**.
 * A siege is a 3-day "King Of The Hill" type of battle, which takes place outside a town.
 * Each siege has 2 opposing teams: **Attackers** v.s. **Defenders**. 
-* The siege outcome will either be: Attacker Win, or Defender Win (*no draws/ties*).
-* The siege outcome determines whether the town can be plundered and/or invaded.
+* The siege outcome will either be: Attacker-Win, or Defender-Win (*no draws/ties*).
+* The siege outcome determines whether the town can be **Plundered** and/or **Invaded**.
 
 ## :guard::guard::guard: Assigning Military Ranks
 * In *SiegeWar*, before players go into battle, kings/mayors must assign military ranks.
