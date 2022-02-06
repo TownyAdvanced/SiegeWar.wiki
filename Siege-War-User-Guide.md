@@ -37,10 +37,10 @@
 
 ## :crossed_swords: Fighting A Siege
 * :timer_clock: Wait for a **Battle Session** to begin:
-  - Only while a battle session is active, can **Battle Points** be gained.
   - Battle Sessions start at 12:10, 14:10, 16:10, 18:10, and 20:10 UTC, and each one lasts 50 minutes.
-  - Each player can fully participate in a maximum of 5 battle sessions per day on weekend-days, and 2 per day on week-days: (***0.7.4+***)
-    - If this limit is exceeded, the player can still enter siege-zones and kill enemy players, <br>but they cannot gain battle points.
+  - A Battle Session must be active for players to gain **Battle Points**.
+  - Each player can fully participate in a maximum of 5 Battle Sessions per day on weekend-days, and 2 per day on week-days: (***0.7.4+***)
+    - If this limit is exceeded, the player can still enter siege-zones and kill enemy players, <br>but they cannot gain Battle Points.
     - This limit is essential to prevent 'night capping' & 'skipping school to cap'.
 * :no_pedestrians: Disappear from *Dynmap*:
   - Once you enter the **Siege-Zone** (*300 block radius around the Siege-Banner*), or the besieged town, you will disappear from the *Dynmap*.
@@ -162,22 +162,6 @@ number battle points the enemy earned from capping the banner.
 * Set a town occupier - `/swa town [town name] setoccupier [nation name]`.
 * Remove a town occupier - `/swa town [town name] removeoccupier`.
 
-## :camera_flash: Observing Sieges:
-  - Players who observe sieges without interfering are known as **Battlefield Observers**.
-  - Often Servers may give these players the ability to go into spectate mode.
-  - However if this is not feasible, *SiegeWar* can give special protections to these observers:
-    - First, server staff assign to such players the permission of `siegewar.battlefield.observer`.
-    - The selected players receive the following effects:
-      - Benefits:
-        - Notifications from all sieges. (e.g. deaths, banner control etc.)
-        - In Siege-Zone, immune to damage.
-        - In Siege-Zone, immune to war nausea.
-      - Restrictions
-        - Cannot get banner control.
-        - In Siege-Zone, cannot damage other players.
-        - In Siege-Zone, thrown splash/lingering potions have no effect.
-        - In Siege-Zone, any items except tools are dropped & scattered every 20 seconds.
-
 ## :point_down: Admin Guide
 1. Follow the Installation Guide
    - Follow the [Installation Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-Installation) carefully.
@@ -209,9 +193,13 @@ number battle points the enemy earned from capping the banner.
    - The siege attacker might try to place the banner on a high sky-platform, or deep underground.
    - Also, for revolt and liberation sieges, the attacker may may be friends with the town, so they might try to place the siege banner in an unfair location (e.g. in the middle of a friendly walled town).
    - Have rules in place to ensure players always place siege banners in fair & accessible locations
-5. Know the basics of the system
+5. Consider allowing for siege observers
+   - Some players may wish to passively observe sieges (e.g. players with online news organizations).
+   - Some servers may already be facilitating these players by giving them spectate mode
+   - However, for cases where the spectate option is not feasible, *SiegeWar* provides a less-OP option, called **Battlefield Observers** - see config file for more details.
+6. Know the basics of the system
    - Be familiar with the basic features, actions, and commands of the system, as detailed in this user-guide.
-6. Be aware of common issues
+7. Be aware of common issues
    - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
 ## :information_source: NOTE ON SPECIFIC VALUES IN THIS GUIDE
