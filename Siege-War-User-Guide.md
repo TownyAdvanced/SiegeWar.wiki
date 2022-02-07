@@ -46,9 +46,10 @@
   - Once you enter the **Siege-Zone** (*300 block radius around the Siege-Banner*), or the besieged town, you will disappear from the *Dynmap*.
   - This feature called **Map Hiding**. Use it to your advantage, by executing military tactics (*ambushes etc.*) against your opponents.
 * :100: Capture Banner: 
-    - The **Banner-Capture-Zone** is a 16 block radius around the Siege-Banner.
-    - As a siege participant of military rank, move into the Banner-Capture-Zone. A **Banner Capture Session** will start
-    - You will be revealed on the Dynmap until the capture is complete.
+    - Any player allied to either team, and with military rank, is considered an **Official Siege Participant**
+    - As a Official Siege Participant of military rank, move into the **Banner-Capture-Zone** (a 16 block radius around the Siege-Banner). 
+    - A **Banner Capture Session** will start. 
+    - You will be revealed on the Dynmap until the Banner Capture Session is finished.
     - If an enemy player enters the Banner-Capture-Zone while you are there, you will both glow.
     - If you remain alive for 7 minutes, you will Capture the Banner for your team, and will be added to the **Banner Control List**.
     - Your team will automatically gets 30 Battle Points every minute for each player on the Banner Control List. 
@@ -58,7 +59,8 @@ number battle points the enemy earned from capping the banner.
 * :100: Kill Enemy Players:
     - As a player, enter the Siege-Zone and kill an enemy siege participant of military rank (*or cause them to die by any means*). 
     - 150 battle points will be awarded to your team.
-    - Dead players keep their level and inventory, but their weapon/armour/tool durability is degraded by 20%. 
+    - Siege participants who die, keep their inventory/levels, but weapon/armour/tool durability, and levels, are all reduced by 20%.
+    - Players who are not allied to either side, and/or are without military rank, are not considered official-siege-participants, and drop all inventory & levels when they die.
 * :1st_place_medal: Win Battle: 
    - Be the team with the highest Battle Points when the current battle session ends. 
    - The winner gets their Battle Points applied to the **Siege Balance** (*added for attacker; subtracted for defender*).
