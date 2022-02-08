@@ -1,5 +1,6 @@
 #### 1. Ensure your server is running *Towny* 0.97.5.0 or newer.
 #### 2. Make changes in your *Towny* config.yml file:
+   - Set `price_town_neutrality` to 0 ... because in *SiegeWar* the state of Neutral/Peaceful is a carefully balanced geopolitical state, not a benefit which requires a cost.
    - Enable `bankruptcy` ... ensures towns don't get deleted or ruined if they are plundered.
    - Enable `town_ruins` ... ensures mayors cannot escape occupation via the "delete + refound" exploit.
    - Set `town_ruins.min_duration_hours` to 24 hours ... anything very low like 4 hours will not work.
