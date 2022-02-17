@@ -89,12 +89,12 @@ number battle points the enemy earned from capping the banner.
    - This option is available to victorious attacking nations.
    - To execute this action, as a king/general, place a non-white banner in the wilderness near the town: 
      - This action will invade the town, setting the victorious nation to be its occupier.
-   - The occupied town remains a full part of the home nation, with the exception of the following areas, where it is counted as part of the occupying nation:
-     - 50% of Town Resources, if the recommended [Towny Resources](https://github.com/TownyAdvanced/TownyResources) plugin is installed.       
-     - Bonus plots contributions.
-     - *Dynmap* town colour.
-     - Guardian town effects.
-     - /n list rankings.
+   - The occupied town remains a full part of the home nation, with the exception of the following items:
+     - On the *Dynmap*, the town colour is that of the occupier.
+     - On the /n list rankings, the town is counted as belonging to the occupier.
+     - For nation bonus plot calculation, the town is counted as belonging to the occupier.
+     - Any Towny Influence the town emits, is for the occupier.
+     - 50% of Town Resources go to the occupier, if the recommended [Towny Resources](https://github.com/TownyAdvanced/TownyResources) plugin is installed.       
    - Occupied towns can free themselves from occupation via a :farmer: **Revolt Siege**. As a mayor, must place a non-white banner outside the town. 
    - A nation opposed to the occupier can free the town from occupation via a :statue_of_liberty: **Liberation Siege**. As a king/general from that nation, place a non-white banner outside the town.
    - The occupying nation can attempt to stamp out rebellion via a :boot: **Suppression siege**. As a king/general from the occupying nation, place a non-white banner outside the town.
