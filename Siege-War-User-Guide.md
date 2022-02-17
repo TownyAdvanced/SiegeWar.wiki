@@ -93,7 +93,7 @@ number battle points the enemy earned from capping the banner.
      - On the *Dynmap*, the town colour is that of the occupier.
      - On the /n list rankings, the town is counted as belonging to the occupier.
      - For nation bonus plot calculation, the town is counted as belonging to the occupier.
-     - Any Towny Influence the town emits, is for the occupier.
+     - Any Towny Influence the town emits, is for the occupier. (This relates to nearby peaceful towns).
      - 50% of Town Resources go to the occupier, if the recommended [Towny Resources](https://github.com/TownyAdvanced/TownyResources) plugin is installed.       
    - Occupied towns can free themselves from occupation via a :farmer: **Revolt Siege**. As a mayor, must place a non-white banner outside the town. 
    - A nation opposed to the occupier can free the town from occupation via a :statue_of_liberty: **Liberation Siege**. As a king/general from that nation, place a non-white banner outside the town.
