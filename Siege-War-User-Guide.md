@@ -20,6 +20,7 @@
   - As a nation king or general, place a non-white (*& standing*) banner in the wilderness close to a town:
     - This item is called the **Siege Banner**.
     - This action will start a new siege at the town.
+    - The **Siege Type** will be **CONQUEST**. See the 'Invade Town' section below to learn about other Siege Types.
   - The attacking nation automatically deposits $20/plot into a **War Chest**:   
     - The War Chest will later be automatically recovered by the eventual winner of the siege.
   - Some restrictions apply to the besieged town:
@@ -78,14 +79,14 @@ number battle points the enemy earned from capping the banner.
   - As a siege defender you can place an all-white banner in the wilderness close the the town to surrender the defence.
 
 ## :gift: Post-Siege Actions
-* :moneybag: Plunder town: 
+* :moneybag: Plunder Town: 
    - This option is available to victorious nations
    - To execute this action, as king or general, place a chest in the wilderness close to the town.
      - This action will rob the town of $40/plot: 
      - The plunder is divided between the bank of the victorious nation, and the soldiers who contributed to the victory, at a ratio of 3:1.
      - Soldiers contributions are measured by banner control: a soldier receives exactly one share if they gain banner control at least once during a battle.
    - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
-* :european_castle: Invade town: 
+* :european_castle: Invade Town: 
    - This option is available to victorious attacking nations.
    - To execute this action, as a king/general, place a non-white banner in the wilderness near the town: 
      - This action will invade the town, setting the victorious nation to be its occupier.
@@ -187,18 +188,18 @@ number battle points the enemy earned from capping the banner.
    - To mitigate these tactics, do one or both of the following: 
      - Create a moderated rule banning fall traps e.g. "no pits more than 5 blocks deep in the Siege-Zone".
      - Enable the `war.siege.switches.trap_warfare_mitigation_enabled` config setting, in combination with a moderated rule banning trap creation *before* placing the siege banner.
+     - Use a 3rd party plugin to nerf knockback (very effective).
 3. Prevent Town-Claim-Surrounding
    - A town has complete immunity if it gets completely surrounded by the claims of another town.
    - Have rules in place to prevent this before the system is enabled
    - Example: "If you wish to surround a town with another town, the inner one must be peaceful."
 4. Prevent inaccessible sieges
    - The siege attacker might try to place the banner on a high sky-platform, or deep underground.
-   - Also, for revolt and liberation sieges, the attacker may may be friends with the town, so they might try to place the siege banner in an unfair location (e.g. in the middle of a friendly walled town).
+   - Also, for revolt and liberation sieges, the attacker may may be friends with the town, so they might try to place the siege banner in an unfair location (e.g. in a walled off wilderness area inside the town).
    - Have rules in place to ensure players always place siege banners in fair & accessible locations
 5. Consider allowing for siege observers
    - Some players may wish to passively observe sieges (e.g. players with online news organizations).
-   - Some servers may already be facilitating these players by giving them spectate mode
-   - However, for cases where the spectate option is not feasible, *SiegeWar* provides a less-OP option, called **Battlefield Observers** - see config file for more details.
+   - In cases where the native *Minecraft* **Spectate** option is not feasible, *SiegeWar* provides a less-OP option, called **Battlefield Observers** - see config file for more details.
 6. Know the basics of the system
    - Be familiar with the basic features, actions, and commands of the system, as detailed in this user-guide.
 7. Be aware of common issues
