@@ -20,7 +20,7 @@
   - As a nation king or general, place a non-white (*& standing*) banner in the wilderness close to a town:
     - This item is called the **Siege Banner**.
     - This action will start a new siege at the town.
-    - The **Siege Type** will be **CONQUEST**. See the 'Invade Town' section below to learn about other Siege Types.
+    - The **Siege Type** will be 'CONQUEST'. See the 'Invade Town' section below to learn about other Siege Types.
   - The attacking nation automatically deposits $20/plot into a **War Chest**:   
     - The War Chest will later be automatically recovered by the eventual winner of the siege.
   - Some restrictions apply to the besieged town:
