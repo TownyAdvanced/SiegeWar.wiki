@@ -15,7 +15,7 @@ Use the /swa installperms commands to add the required ranks and their permissio
    ```
    - Using your permission plugin, give this perm to any players who you think should have the ability to passively observe sieges without interfering (*suitable for battlefield reporters/streamers/researchers etc.*):
    ```
-   - siegewar.battlefield.observer (version 0.6.1+)
+   - siegewar.battlefield.observer
    ```
    - If you want sieges to be restricted by distance-from-nation, it is suggested (*to avoid capitol-switching exploits*), to rearrange nation permissions so that no player has the following:
    ```
