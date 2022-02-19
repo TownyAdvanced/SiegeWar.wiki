@@ -38,9 +38,9 @@
 
 ## :crossed_swords: Fighting A Siege
 * :timer_clock: Wait for a **Battle Session** to begin:
-  - Battle Sessions start at 12:10, 14:10, 16:10, 18:10, and 20:10 UTC, and each one lasts 50 minutes.
+  - Battle Sessions start every hour, at 10 past the hour (***0.7.4+***), and each one lasts 50 minutes.
   - A Battle Session must be active for players to gain **Battle Points**.
-  - Each player can fully participate in a maximum of 5 Battle Sessions per day on weekend-days, and 2 per day on week-days: (***0.7.4+***)
+  - Each player can participate in a maximum of 5 Battle Sessions per day on weekend-days, and 2 per day on week-days: (***0.7.4+***)
     - If this limit is exceeded, the player can still enter siege-zones and kill enemy players, <br>but they cannot gain Battle Points.
     - This limit is essential to prevent 'night capping' & 'skipping school to cap'.
 * :no_pedestrians: Disappear from *Dynmap*:
@@ -96,18 +96,19 @@ number battle points the enemy earned from capping the banner.
      - For nation bonus plot calculation, the town is counted as belonging to the occupier.
      - Any Towny Influence the town emits, is for the occupier. (This relates to nearby Peaceful Towns).
      - 50% of Town Resources go to the occupier, if the recommended [Towny Resources](https://github.com/TownyAdvanced/TownyResources) plugin is installed.       
-   - Occupied towns can free themselves from occupation via a :farmer: **Revolt Siege**:
-     - As a mayor, must place a non-white banner outside the town. 
-     - If the town wins, the occupation will be removed.
-     - If the town loses, the occupier can plunder.
-   - A nation opposed to the occupier can free the town from occupation via a :statue_of_liberty: **Liberation Siege**. 
-     - As a king/general from that nation, place a non-white banner outside the town.
-     - If the Liberator wins, the occupation will be removed. The Liberator can (optionally) plunder and/or invade.
-     - If the Liberator looses, the occupier can plunder and/or invade.
-   - The occupying nation can attempt to stamp out rebellion via a :boot: **Suppression siege**. 
-     - As a king/general from the occupying nation, place a non-white banner outside the town.
-     - If the occupier wins, they can plunder and/or invade, and the revolt timer is reset.
-     - If the occupier loses, the occupation is removed.
+   - Occupation-Related Siege Types:
+     - Occupied towns can free themselves from occupation via a :farmer: **Revolt Siege**:
+       - As a mayor, must place a non-white banner outside the town. 
+       - If the town wins, the occupation will be removed.
+       - If the town loses, the occupier can plunder.
+     - A nation opposed to the occupier can free the town from occupation via a :statue_of_liberty: **Liberation Siege**. 
+       - As a king/general from that nation, place a non-white banner outside the town.
+       - If the Liberator wins, the occupation will be removed. The Liberator can (optionally) plunder and/or invade.
+       - If the Liberator looses, the occupier can plunder and/or invade.
+     - The occupying nation can attempt to stamp out rebellion via a :boot: **Suppression siege**. 
+       - As a king/general from the occupying nation, place a non-white banner outside the town.
+       - If the occupier wins, they can plunder and/or invade, and the revolt timer is reset.
+       - If the occupier loses, the occupation is removed.
 
 ## :keyboard: Player Commands
 * :information_source: View Information:
