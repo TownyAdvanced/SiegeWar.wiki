@@ -1,7 +1,9 @@
 ## :information_source: Introduction
 * In *SiegeWar*, wars are decided by **Sieges**.
 * A siege is a 3-day "King Of The Hill" type of battle, which takes place outside a town.
-* Each siege has 2 opposing teams: **Attackers** v.s. **Defenders**. 
+* Each siege has 2 opposing teams:
+  * **Attackers**: Usually an attacking nation + its allies
+  * **Defenders**: Usually a defending town + its nation + allies.
 * The siege outcome will either be: Attacker-Win, or Defender-Win (*no draws/ties*).
 * The siege outcome determines whether the town can be **Plundered** and/or **Invaded**.
 
@@ -21,6 +23,7 @@
     - This item is called the **Siege Banner**.
     - This action will start a new siege at the town.
     - The **Siege Type** will be 'CONQUEST'. See the 'Invade Town' section below to learn about other Siege Types.
+    - The nation and its allies are the Attackers, the town and its nation & allies are the Defenders.
   - The attacking nation automatically deposits $20/plot into a **War Chest**:   
     - The War Chest will later be automatically recovered by the eventual winner of the siege.
   - Some restrictions apply to the besieged town:
@@ -29,10 +32,6 @@
     - The town cannot recruit new residents.
     - The town cannot claim/unclaim land.
     - The town cannot move its homeblock.
-  - Some restrictions apply to the wilderness around the Siege Banner:
-    - No obsidian or ice placement.
-    - No lava or water bucket usage.
-    - TNT & TNT minecarts will not explode.
   - Each nation can have a maximum of 3 attack sieges at any one time.
   - If enabled, complete the **SiegeCamp Minigame:** Score 50 points over the 10 minute SiegeCamp session, to successfully begin the Siege.
 
@@ -56,7 +55,6 @@
     - Your team will automatically gets 30 Battle Points every minute for each player on the Banner Control List. 
     - If a team steals battle control from the opposing team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the 
 number battle points the enemy earned from capping the banner.
-    - Allied nations can fully contribute to each other's banner control.
 * :100: Kill Enemy Players:
     - As a player, enter the Siege-Zone and kill an enemy siege participant of military rank (*or cause them to die by any means*). 
     - 150 battle points will be awarded to your team.
