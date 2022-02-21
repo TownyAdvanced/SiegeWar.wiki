@@ -3,7 +3,7 @@
 * A siege is a 3-day "King Of The Hill" type of battle, which takes place outside a town.
 * Each siege has 2 opposing teams:
   * **Attackers**: Usually an attacking nation + its allies
-  * **Defenders**: Usually a defending town + its nation + allies.
+  * **Defenders**: Usually a defending town + its nation + its allies.
 * The siege outcome will either be: Attacker-Win, or Defender-Win (*no draws/ties*).
 * The siege outcome determines whether the town can be **Plundered** and/or **Invaded**.
 
