@@ -4,7 +4,7 @@
 * Each siege has 2 opposing teams:
   * **Attackers**: Usually an attacking nation + its allies
   * **Defenders**: Usually a defending town + its nation + its allies.
-* The siege outcome will either be: Attacker-Win, or Defender-Win (*no draws/ties*).
+* The siege outcome will either be: Attacker-Win, or Defender-Win.
 * The siege outcome determines whether the town can be **Plundered** and/or **Invaded**.
 
 ## :guard::guard::guard: Assigning Military Ranks
