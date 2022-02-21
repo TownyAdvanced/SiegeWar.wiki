@@ -23,7 +23,6 @@
     - This item is called the **Siege Banner**.
     - This action will start a new siege at the town.
     - The **Siege Type** will be 'CONQUEST'. See the 'Invade Town' section below to learn about other Siege Types.
-    - The nation and its allies are the Attackers, the town and its nation & allies are the Defenders.
   - The attacking nation automatically deposits $20/plot into a **War Chest**:   
     - The War Chest will later be automatically recovered by the eventual winner of the siege.
   - Some restrictions apply to the besieged town:
@@ -56,10 +55,9 @@
     - If a team steals battle control from the opposing team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the 
 number battle points the enemy earned from capping the banner.
 * :100: Kill Enemy Players:
-    - As a player, enter the Siege-Zone and kill an enemy siege participant of military rank (*or cause them to die by any means*). 
+    - As a player, enter the Siege-Zone and kill an enemy Official Siege Participant of military rank (*or cause them to die by any means*). 
     - 150 battle points will be awarded to your team.
-    - Siege participants who die, keep their inventory/levels, but weapon/armour/tool durability, and levels, are all reduced by 20%.
-    - Players who are not allied to either side, and/or are without military rank, are not considered official-siege-participants, and drop all inventory & levels when they die.
+    - Official Siege Participants who die, keep their inventory/levels, but weapon/armour/tool durability, and levels, are all reduced by 20%.
 * :1st_place_medal: Win Battle: 
    - Be the team with the highest Battle Points when the current battle session ends. 
    - The winner gets their Battle Points applied to the **Siege Balance** (*added for attacker; subtracted for defender*).
