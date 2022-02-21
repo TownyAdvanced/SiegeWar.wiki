@@ -174,40 +174,25 @@ number battle points the enemy earned from capping the banner.
 1. Follow the Installation Guide
    - Follow the [Installation Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-Installation) carefully.
 2. Manage Rollout 
-   - Give players a few days to prepare before enabling the system fully.
-   - This could be done by dropping in the plugin, then using the admin command to set the siege-immunity-times of all towns to a few days, allowing players to setup military ranks or toggle peaceful etc.
-3. Try to schedule the start of server downtimes for when there is no battle session in effect. 
-4. Know the basics of the system
+   - Give players a few days to prepare before enabling the system.
+3. Know the basics of the system
    - Be familiar with the basic features, actions, and commands of the system, as detailed in the this user-guide.
-5. Be aware of common issues
-   - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
+4. Be aware of common issues
+   - If system usability issues are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
 ## :point_down: Moderator Guide 
-1. Mitigate Siege-Zone-Grief
-   - With siegewar, a small wilderness area next to each besieged town will become an intense battleground.
-   - Be prepared for this, and have rules in place before the system is enabled.
-   - Example: "Only moderate-size functional military constructions are allowed in the Siege-Zone (forts, ramps, obstruction etc.). No block changes for other reasons."
-2. Mitigate Fall traps
-   - Fall Traps are very deep pits, typically where an enemy is lured to their deaths. 
-   - These traps can ruin battles, because they take away from face to face (or arrow to face) combat, and can stop attackers escaping if placed in town claims.
-   - To mitigate these tactics, do one or both of the following: 
-     - Create a moderated rule banning fall traps e.g. "no pits more than 5 blocks deep in the Siege-Zone".
-     - Enable the `war.siege.switches.trap_warfare_mitigation_enabled` config setting, in combination with a moderated rule banning trap creation *before* placing the siege banner.
-     - Use a 3rd party plugin to nerf knockback (very effective).
-3. Prevent Town-Claim-Surrounding
-   - A town has complete immunity if it gets completely surrounded by the claims of another town.
-   - Have rules in place to prevent this before the system is enabled
-   - Example: "If you wish to surround a town with another town, the inner one must be peaceful."
-4. Prevent inaccessible sieges
-   - The siege attacker might try to place the banner on a high sky-platform, or deep underground.
-   - Also, for revolt and liberation sieges, the attacker may may be friends with the town, so they might try to place the siege banner in an unfair location (e.g. in a walled off wilderness area inside the town).
-   - Have rules in place to ensure players always place siege banners in fair & accessible locations
-5. Consider allowing for siege observers
-   - Some players may wish to passively observe sieges (e.g. players with online news organizations).
-   - In cases where the native *Minecraft* **Spectate** option is not feasible, *SiegeWar* provides a less-OP option, called **Battlefield Observers** - see config file for more details.
-6. Know the basics of the system
+1. Enable the `war.siege.switches.trap_warfare_mitigation_enabled` config setting.
+2. Use a 3rd party plug to nerf knockback.
+3. Add the following rules for players:
+```
+  - No extensive griefing of the siege zone. Only moderate-size functional military constructions are allowed in the Siege-Zone (towers, ladders, ramps, traps tunnels etc.)
+  - No surrounding of towns with other towns.
+  - Always put the siege banner at the general height of the town, and where the enemy can, absent your army, reach it without difficulty.
+```
+4. If players wish to passively observe battles, if the native *Minecraft* **Spectate** option is not feasible, *SiegeWar* provides a less-OP option, called **Battlefield Observers** - see config file for more details.
+5. Know the basics of the system
    - Be familiar with the basic features, actions, and commands of the system, as detailed in this user-guide.
-7. Be aware of common issues
+6. Be aware of common issues
    - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
 ## :information_source: NOTE ON SPECIFIC VALUES IN THIS GUIDE
