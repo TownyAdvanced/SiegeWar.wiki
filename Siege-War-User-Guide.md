@@ -57,6 +57,18 @@ number battle points the enemy earned from capping the banner.
     - As a player, enter the Siege-Zone and kill an enemy Official Siege Participant of military rank.
     - 150 battle points will be awarded to the opposing team.
     - Official Siege Participants who die, keep their inventory/levels, but weapon/armour/tool durability, and levels, are all reduced by 20%.
+* :european_castle: Breach The Walls (***0.7.7+***):
+  - Let **Breach Points** be Generated
+    - Breach Points are automatically generated while the town-friendly team has Banner Control, at a rate-per-minute of: 0.01 x num-town-blocks x BC-list-size.
+    - Breach Points go into a pool which is shared by the town-hostile-team. Max pool size is 40.
+    - Breach Points get wiped at the end of the current Battle Session.    
+  - Use Breach Bonus
+    - Breach points can be used by the town-hostile team at any time, but only by kings, generals, and players with the `engineer` military rank.
+    - Build: Build siege equipment (wooden planks & ladders) inside the besieged town. Cost: 5 / Block.
+    - Destroy: Break blocks inside the besieged town (except containers or beacons). Cost: 12 / Block.
+  - Get the **Wall-Breach Bonus**:
+    - As a soldier from the hostile-to-town team, first cap the banner THEN get to the homeblock of the besieged town.
+    - If you do this, your team gets an instant Wall-Breach Bonus of +250 Battle Points.
 * :1st_place_medal: Win Battle: 
    - Be the team with the highest Battle Points when the current battle session ends. 
    - The winner gets their Battle Points applied to the **Siege Balance** (*added for attacker; subtracted for defender*).
@@ -81,7 +93,7 @@ number battle points the enemy earned from capping the banner.
      - The plunder is divided between the bank of the victorious nation, and the soldiers who contributed to the victory, at a ratio of 3:1.
      - Soldiers contributions are measured by banner control: a soldier receives exactly one share if they gain banner control at least once during a battle.
    - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
-* :european_castle: Invade Town: 
+* :black_flag: Invade Town: 
    - This option is available to victorious attacking nations.
    - To execute this action, as a king/general, place a non-white banner in the wilderness near the town: 
      - This action will invade the town, setting the victorious nation to be its occupier.
