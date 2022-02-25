@@ -74,7 +74,7 @@ number battle points the enemy earned from capping the banner.
     - Nobody else can fire cannons in SiegeZones.
   - Get the **Wall Breach Bonus**:
     - As a soldier from the hostile-to-town team, first cap the banner, then get to the homeblock of the besieged town.
-    - If you do this, your team gets an instant Wall Breach Bonus of +250 Battle Points.
+    - If you do this, your team gets an instant Wall Breach Bonus of 250 Battle Points.
 * :1st_place_medal: Win Battle: 
    - Be the team with the highest Battle Points when the current battle session ends. 
    - The winner gets their Battle Points applied to the **Siege Balance** (*added for attacker; subtracted for defender*).
