@@ -66,7 +66,7 @@ number battle points the enemy earned from capping the banner.
     - Breach Points get wiped at the end of the current Battle Session.    
   - Build and Destroy in the Town:
     - Build: As a king/general/engineer on the town-hostile side, build siege equipment (wooden planks & ladders) inside the besieged town. Cost: 5 B.P. / Block.
-    - Destroy: As a king/general/engineer on the town-hostile side, Break blocks inside the besieged town (except containers or beacons). Cost: 12 B.P. / Block.
+    - Destroy: As a king/general/engineer on the town-hostile side, break blocks inside the besieged town (except containers or beacons). Cost: 12 B.P. / Block.
   - Use Cannons against the Town:
     - Requires the [*Cannons*](https://www.spigotmc.org/resources/cannons.56764/) plugin to be installed.
     - As a king/general/gunner/guard on the town-friendly side, if you fire a cannon in the SiegeZone, 0.07 B.P. x num-town-blocks will be generated.
