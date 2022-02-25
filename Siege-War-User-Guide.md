@@ -16,7 +16,7 @@
   * **General** - As per soldier, but can assign nation military ranks, start/abandon/surrender sieges, and plunder/invade after victory.
   * **King (existing role)** - Same siege-permissions as General
 * Town Ranks:
-  * **Guard** - Can gain battle points, use cannons, and keeps inventory/levels (*with degrade*) when killed in town-defence-sieges.
+  * **Guard** - Can gain battle points, use cannons in defence of the town, and keeps inventory/levels (*with degrade*) when killed in town-defence-sieges.
   * **Sheriff** - As per soldier, but can assign town military ranks.
   * **Mayor (existing role)** - Same siege-permissions as Sheriff, but also can surrender town defences.
 
