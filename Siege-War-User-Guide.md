@@ -11,7 +11,7 @@
 * In *SiegeWar*, before players go into battle, kings/mayors must assign military ranks.
 * Nation Ranks:
   * **Soldier** - Can gain battle points, and keeps inventory/levels (*with degrade*) when killed in nation-sieges.
-  * **Engineer** (***0.7.7+***) - Can do some limited block/place operations in enemy towns during sieges.
+  * **Engineer** (***0.7.7+***) - Can use block/place operations against enemy towns during sieges.
   * **Gunner** (***0.7.7+***) - Can use cannons against enemy towns during sieges
   * **General** - As per soldier, but can assign nation military ranks, start/abandon/surrender sieges, and plunder/invade after victory.
   * **King (existing role)** - Same siege-permissions as General
