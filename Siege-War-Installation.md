@@ -22,10 +22,6 @@ Use the /swa installperms commands to add the required ranks and their permissio
    - towny.command.nation.set.capitol
    - towny.command.nation.set.king
    ```    
-   - If you have the [Cannons](https://www.spigotmc.org/resources/cannons.56764/) plugin installed and wish to use the SiegeWar integration, add this to the existing town mayor and sheriff ranks (*and possibly guard rank*): 
-   ```
-   - siegewar.town.siege.startcannonsession
-   ```
 #### 5. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
 #### 6. Restart your server.
 #### 7. Visit each world you want Sieges to happen in and use the `/tw toggle warallowed on` command. Use the same command with the `off` command argument to disabled sieging if desired.
@@ -51,9 +47,5 @@ Use the /swa installperms commands to add the required ranks and their permissio
       <br/><span style="font-weight:bold;">Occupier&colon; %occupier%</span>
       ```
   - [*Cannons*](https://www.spigotmc.org/resources/cannons.56764/)
-    - Cannons located in a town cannot be fired unless there is a **Cannon Session** in effect.
-    - A Cannon Session starts/refreshes if a town mayor or sheriff (*or other ranks, depending on configuration*) fires a town cannon.
-    - While a Cannon Session is in effect, all town cannons can be fired, and all *Towny* explosion protections for the town are ignored.
-    - Cannon sessions last 3 minutes by default.
-    - The cannons integration is disabled by default. It can be enabled in the *SiegeWar* config.yml file.
+    - Integrates with the **Wall Breaching** feature, to allow cannons to be used against Towns.
     
