@@ -79,6 +79,7 @@ number battle points the enemy earned from capping the banner.
    - Be the team with the highest Battle Points when the current battle session ends. 
    - The winner gets their Battle Points applied to the **Siege Balance** (*added for attacker; subtracted for defender*).
    - The loser's Battle Points are lost.
+   - The Siege Balance is capped on either end, at -20,000 and +20,000. (***0.7.8+***)
 * :fireworks: Win Siege: 
   - When the siege ends, if the Siege Balance is greater than zero, the attacker wins.
   - When the siege ends, if the Siege Balance is zero or less, the defender wins.
