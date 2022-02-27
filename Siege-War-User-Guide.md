@@ -13,7 +13,7 @@
   * **Private, Sergeant, Lieutenant, Captain, Major, Colonel,  (new roles)** - Can gain battle points, and keeps inventory/levels (*with degrade*) when killed in Siege-Zones.
   * **Engineer (new role)** (***0.7.7+***) - Can use block/place operations against enemy towns during sieges.
   * **Gunner (new role)** (***0.7.7+***) - Can use cannons against enemy towns during sieges
-  * **General (new role)** - As per soldier, but can assign nation military ranks, start/abandon/surrender sieges, and plunder/invade after victory.
+  * **General (new role)** - Can do everything the above ranks can, plus can assign nation military ranks, start/abandon/surrender sieges, and plunder/invade after victory.
   * **King** - Same siege-permissions as General
 * Town Ranks:
   * **Guard (new role)** - Can gain battle points, use cannons in defence of the town, and keeps inventory/levels (*with degrade*) when killed in Siege-Zones.
