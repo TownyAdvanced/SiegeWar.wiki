@@ -10,15 +10,15 @@
 ## :guard::guard::guard: Assigning Military Ranks
 * In *SiegeWar*, before players go into battle, kings/mayors must assign military ranks.
 * Nation Ranks:
-  * **Soldier** - Can gain battle points, and keeps inventory/levels (*with degrade*) when killed in nation-sieges.
-  * **Engineer** (***0.7.7+***) - Can use block/place operations against enemy towns during sieges.
-  * **Gunner** (***0.7.7+***) - Can use cannons against enemy towns during sieges
-  * **General** - As per soldier, but can assign nation military ranks, start/abandon/surrender sieges, and plunder/invade after victory.
-  * **King (existing role)** - Same siege-permissions as General
+  * **Private, Sergeant, Lieutenant, Captain, Major, Colonel,  (new roles)** - Can gain battle points, and keeps inventory/levels (*with degrade*) when killed in Siege-Zones.
+  * **Engineer (new role)** (***0.7.7+***) - Can use block/place operations against enemy towns during sieges.
+  * **Gunner (new role)** (***0.7.7+***) - Can use cannons against enemy towns during sieges
+  * **General (new role)** - As per soldier, but can assign nation military ranks, start/abandon/surrender sieges, and plunder/invade after victory.
+  * **King** - Same siege-permissions as General
 * Town Ranks:
-  * **Guard** - Can gain battle points, use cannons in defence of the town, and keeps inventory/levels (*with degrade*) when killed in town-defence-sieges.
-  * **Sheriff** - As per soldier, but can assign town military ranks.
-  * **Mayor (existing role)** - Same siege-permissions as Sheriff, but also can surrender town defences.
+  * **Guard (new role)** - Can gain battle points, use cannons in defence of the town, and keeps inventory/levels (*with degrade*) when killed in Siege-Zones.
+  * **Sheriff (new role)** - As per soldier, but can assign town military ranks.
+  * **Mayor** - Same siege-permissions as Sheriff, but also can surrender town defences.
 
 ## :fire: Starting A Siege
   - As a nation king or general, place a non-white (*& standing*) banner in the wilderness close to a town:
@@ -41,7 +41,7 @@
   - A Battle Session must be active for players to gain **Battle Points**.
   - Battle Sessions start every hour, at 10 past the hour (***0.7.4+***), and each one lasts 50 minutes.
   - Each player can participate in a maximum of 5 Battle Sessions per day on weekend-days, and 2 per day on week-days: (***0.7.4+***)
-    - If this limit is exceeded, the player can still enter siege-zones and kill enemy players, <br>but they cannot gain Battle Points.
+    - If this limit is exceeded, the player can still enter Siege-Zones and kill enemy players, <br>but they cannot gain Battle Points.
 * :no_pedestrians: Disappear from *Dynmap*:
   - Once you enter the **Siege-Zone** (*300 block radius around the Siege-Banner*), or the besieged town, you will disappear from the *Dynmap*.
   - This feature called **Map Hiding**. Use it to your advantage, by executing military tactics (*ambushes etc.*) against your opponents.
