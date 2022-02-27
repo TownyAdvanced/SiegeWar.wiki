@@ -14,11 +14,11 @@
   * **Engineer (new role)** (***0.7.7+***) - Can use block/place operations against enemy towns during sieges.
   * **Gunner (new role)** (***0.7.7+***) - Can use cannons against enemy towns during sieges
   * **General (new role)** - Can do everything the above ranks can, plus can assign nation military ranks, start/abandon/surrender sieges, and plunder/invade after victory.
-  * **King** - Same siege-permissions as General
+  * **King** - Same permissions as General
 * Town Ranks:
   * **Guard (new role)** - Can gain battle points, use cannons in defence of the town, and keeps inventory/levels (*with degrade*) when killed in Siege-Zones.
-  * **Sheriff (new role)** - As per soldier, but can assign town military ranks.
-  * **Mayor** - Same siege-permissions as Sheriff, but also can surrender town defences.
+  * **Sheriff (new role)** - Same permissions as soldier, plus can assign town military ranks.
+  * **Mayor** - Same permissions as Sheriff, plus can start revolts, and surrender town defences.
 
 ## :fire: Starting A Siege
   - As a nation king or general, place a non-white (*& standing*) banner in the wilderness close to a town:
