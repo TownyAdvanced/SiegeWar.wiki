@@ -21,7 +21,7 @@
   * **Mayor** - Same permissions as Sheriff, plus can start revolts, and surrender town defences.
 
 ## :fire: Starting A Siege
-  - As a nation king or general, place a non-white (*& standing*) banner in the wilderness close to a town:
+  - As a nation king or general, place a non-white banner in the wilderness close to a town:
     - This item is called the **Siege Banner**.
     - This action will start a new siege at the town.
     - The **Siege Type** will be 'CONQUEST'. See the 'Invade Town' section below to learn about other Siege Types.
