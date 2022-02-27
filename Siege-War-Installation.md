@@ -9,18 +9,15 @@
    - siegewar.immune.to.war.nausea
    - towny.admin.spawn
    ```
-   - Using your permission plugin, give this perm to any players who you think should have the ability to passively observe sieges without interfering (*suitable for battlefield reporters/streamers/researchers etc.*):
-   ```
-   - siegewar.battlefield.observer
-   ```
    - If you want sieges to be restricted by distance-from-nation, it is suggested (*to avoid capitol-switching exploits*), to rearrange nation permissions so that no player has the following:
    ```
    - towny.command.nation.set.capitol
    - towny.command.nation.set.king
    ```    
-
-
-
+   - I you want any players to be able to passively observe sieges without interfering (*suitable for battlefield reporters/streamers etc.*), give them this permission:
+   ```
+   - siegewar.battlefield.observer
+   ```
 #### 6. Visit each world you want Sieges to happen in and use the `/tw toggle warallowed on` command. Use the same command with the `off` command argument to disabled sieging if desired.
 #### 7. Run `/ta reload all`.
 #### 8. Run `/swa reload all`.
