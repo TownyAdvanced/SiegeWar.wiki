@@ -96,9 +96,7 @@ number battle points the enemy earned from capping the banner.
 * :moneybag: Plunder Town: 
    - This option is available to victorious nations
    - To execute this action, as king or general, place a chest in the wilderness close to the town.
-     - This action will rob the town of $40/plot: 
-     - The plunder is divided between the bank of the victorious nation, and the soldiers who contributed to the victory, at a ratio of 3:1.
-     - Soldiers contributions are measured by banner control: a soldier receives exactly one share if they gain banner control at least once during a battle.
+   - This action will rob the town of $40/plot, and deposit it in the nation bank.
    - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
 * :black_flag: Invade Town: 
    - This option is available to victorious attacking nations.
