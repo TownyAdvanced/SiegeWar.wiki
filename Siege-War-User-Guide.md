@@ -137,9 +137,7 @@ number battle points the enemy earned from capping the banner.
 * :money_with_wings: Pay Soldiers: 
   - `/sw nation paysoldiers <amount>` - As a king, make a military salary payment to your soldiers. Each soldier receives a share of the money, based on their military rank.
 * :dollar: Collect Military Income: 
-  - `/sw collect` - As a soldier, collect any income due to you from:
-    - Plunder
-    - Military Salary
+  - `/sw collect` - As a soldier, collect any income due to you from Military Salary.
 * :peace_symbol: Manage Occupation Peacefully:
   - `/sw nation removeoccupation <town>` - As a king, peacefully remove your nation's occupation of a town.
   - `/sw nation transferoccupation <town> <nation>` - As a king, invite another nation to peacefully occupy a town which you currently occupy.
