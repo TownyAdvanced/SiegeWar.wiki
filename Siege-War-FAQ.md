@@ -1,9 +1,3 @@
-*******
-**Q.** How do I adjust battle sessions so that my players can fight 24/7 ?
-<br>**A.**:
-- Copy the following text into the configured weekday & weekend scheduled times. This will allow for a simple repeating cycle of sessions starting every hour: `00:10,01:10,02:10,03:10,04:10,05:10,06:10,07:10,08:10,09:10,10:10,11:10,12:10,13:10,14:10,15:10,16:10,17:10,18:10,19:10,20:10,21:10,22:10,23:10`
-- **WARNING**: If you setup a 24/7 schedule like this, then make sure that the 'Daily Player Battle Session Limits' feature is enabled, to avoid player-burnout, and to mitigate extensive use of the hated night capping tactic.
-***
 **Q.** Why doesn't a captured town simply get transferred into the invading nation, rather than this occupation thing ?
 <br>**A.** Multiple Reasons:
 1. **Allows "Shopkeeper players" to have a good experience:**
