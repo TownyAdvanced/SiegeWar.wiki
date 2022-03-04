@@ -142,8 +142,7 @@ number battle points the enemy earned from capping the banner.
   - `/sw nation removeoccupation <town>` - As a king, peacefully remove your nation's occupation of a town.
   - `/sw nation transferoccupation <town> <nation>` - As a king, invite another nation to peacefully occupy a town which you currently occupy.
   - `/sw town inviteoccupation <nation>` - As a mayor, invite a nation to peacefully occupy your town.
-* :peace_symbol: Make Town Neutral
-  - due to be the next to vap.
+* :peace_symbol: Make Town Neutral (***0.7.9***):
   - `/t toggle neutral` - As a mayor, declare your town to be neutral. The neutral state will be confirmed in 5 days (2 if the town is new).
     - *Advantage*
       - Town becomes immune to siege attack.
@@ -167,7 +166,7 @@ number battle points the enemy earned from capping the banner.
         - As a mayor of an occupied neutral town, place a non-white banner outside the town.
         - This action will succeed if the town occupier has zero Towny-Influence on the town.
         - If the action succeeds, the neutral town **Peacefully Revolts** i.e. instant de-occupation.
-* :peace_symbol: Make Town Not-Neutral:
+* :peace_symbol: Make Town Not-Neutral (***0.7.9***):
   - `/t toggle neutral` - As a mayor, declare your town to be not-neutral. The not-neutral state will be confirmed in 5 days (2 if the town is new).
   - Effects:
     - Neutrality & all its effects will be removed.
