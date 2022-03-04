@@ -27,7 +27,7 @@
     - The **Siege Type** will be 'CONQUEST'. See the 'Invade Town' section below to learn about other Siege Types.
   - The attacking nation automatically deposits $20/plot into a **War Chest**:   
     - The War Chest will later be automatically recovered by the eventual winner of the siege.
-  - PVP IS FORCED-ON in a 300 block radius around the Siege Banner m
+  - PVP is force-enabled in a 300 block radius around the Siege Banner (***0.7.9+***). This area is called the **Siege-Zone**.
   - Some restrictions apply to the besieged town:
     - Only residents can spawn/teleport into the town.
     - The town cannot recruit new residents.
@@ -43,14 +43,13 @@
   - Each player can participate in a maximum of 5 Battle Sessions per day on weekend-days, and 2 per day on week-days: (***0.7.4+***)
     - If this limit is exceeded, the player can still enter Siege-Zones and kill enemy players, <br>but they cannot gain Battle Points.
 * :no_pedestrians: Disappear from *Dynmap*:
-  - Once you enter the **Siege-Zone** (*300 block radius around the Siege-Banner*), or the besieged town, you will disappear from the *Dynmap*.
+  - Once you enter the Siege-Zone, or the besieged town, you will disappear from the *Dynmap*.
   - This feature called **Map Hiding**. Use it to your advantage, by executing military tactics (*ambushes etc.*) against your opponents.
 * :100: Capture Banner: 
     - If a player is on one of the teams, and has a military rank, they are considered an **Official Siege Participant**
     - As a Official Siege Participant, move into the **Banner-Capture-Zone** (a 16 block radius around the Siege-Banner). 
-    - A **Banner Capture Session** will start. 
-    - You will be revealed on the Dynmap.
-    - You will glow if your are the player on your team who is closest in time to capping. (***0.7.9***)
+    - A **Banner Capture Session** will start, and you will see a **Capture-Progress-Bar**. 
+    - You will glow if you have the longest Capture-Progress-Bar on your team. (***0.7.9***)
     - If you remain alive for 7 minutes, you will Capture the Banner for your team, and will be added to the **Banner Control List**.
     - Your team will automatically gets 30 Battle Points every minute for each player on the Banner Control List. 
     - If a team steals battle control from the opposing team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the 
@@ -69,9 +68,9 @@ number battle points the enemy earned from capping the banner.
     - Destroy: As a king/general/engineer on the town-hostile side, break blocks inside the besieged town (except containers or beacons). Cost: 12 B.P. / Block.
   - Use Cannons against the Town:
     - Requires the [*Cannons*](https://www.spigotmc.org/resources/cannons.56764/) plugin to be installed.
-    - As a king/general/gunner/guard on the town-friendly side, if you fire a cannon in the SiegeZone, 0.07 B.P. x num-town-blocks will be generated.
+    - As a king/general/gunner/guard on the town-friendly side, if you fire a cannon in the Siege-Zone, 0.07 B.P. x num-town-blocks will be generated.
     - As a king/general/gunner on the town-hostile side, if you fire a cannon against the town, blocks can be destroyed, at a cost of 2 B.P. /Block.
-    - Nobody else can fire cannons in SiegeZones.
+    - Nobody else can fire cannons in Siege-Zones.
   - Get the **Wall Breach Bonus**:
     - As a soldier from the hostile-to-town team, first cap the banner, then get to the homeblock of the besieged town.
     - If you do this, your team gets an instant Wall Breach Bonus of 250 Battle Points.
@@ -196,7 +195,7 @@ number battle points the enemy earned from capping the banner.
 
 ## :point_down: Moderator Guide 
 1. Enable the `war.siege.switches.trap_warfare_mitigation_enabled` config setting.
-2. Use a 3rd party plug to nerf knockback.
+2. Use a 3rd party plugin to nerf knockback.
 3. Add the following rules for players:
 ```
   - No extensive griefing of the siege zone. Only moderate-size functional military constructions are allowed in the Siege-Zone (towers, ladders, ramps, traps tunnels etc.)
