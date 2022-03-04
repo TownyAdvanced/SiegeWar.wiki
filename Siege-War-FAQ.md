@@ -29,7 +29,7 @@
 - Gameplay Reasons
   - If a nonpeaceful town is occupied, it means it has been defeated in a siege and probably plundered.
   - The occupiers, sometimes being young and foolish, may demand to raze the town to the ground, extract even more money, and so forth.
-  - Server owners, however, need to understand that the defeated players are important for server sustainability. Taking even more money from them via occupation taxes is not going to help create a vibrant geopolitics. Rather, required grinding will suck up more time for these defeated players, giving them less ability to rebuild their strength. Some may give up on war altogether and switch to peaceful.
+  - Server owners, however, need to understand that the defeated players are important for server sustainability. Taking even more money from them via occupation taxes is not going to help create a vibrant geopolitics. Rather, required grinding will suck up more time for these defeated players, giving them less ability to rebuild their strength. Some may give up on war altogether and switch to Neutral.
 - Alternatives:
   - The *TownyResources* plugin (see install guide) is recommended, as it gives occupier a tax of material goods, while ensuring occupied towns don't have to grind anything extra for mandatory upkeep money.
 ***
