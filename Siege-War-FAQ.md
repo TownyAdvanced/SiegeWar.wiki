@@ -33,12 +33,17 @@
 ***
 **Q.** Why do players not get automatic tax income from occupied towns?
 <br>**A.**:
-- At present, the Towny tax system only provides options of flat-tax, or wealth-percentage
-- For an occupied town
-  - A flat tax might either be too low to make any different to larger towns/nations, or too high to allow invaded/subverted towns to enjoy themselves.
-  - A wealth percentage tax would be easily avoidable by an unwilling taxpayer (e.g. by storing the money with a 3rd party)
-- If a tax suitable for occupation were added to Towny in future (e.g. maybe a tax per townblock), then this could be added to SW in future.
-- In the meantime, Nations who wish to extract money from occupied Towns should get creative e.g. threat of suppression sieges / enticements to voluntarily join the nation as full members / annexation.
+- Technical Reasons:
+  - At present, the Towny tax system only provides options of flat-tax, or wealth-percentage
+  - For an occupied town
+    - A flat tax might either be too low to make any different to larger towns/nations, or too high to allow invaded/subverted towns to enjoy themselves.
+    - A wealth percentage tax would be easily avoidable by an unwilling taxpayer (e.g. by storing the money with a 3rd party)
+- Gameplay Reasons
+  - If a nonpeaceful town is occupied, it means it has been defeated in a siege and probably plundered.
+  - The occupiers, sometimes being young and foolish, may demand to raze the town to the ground, extract even more money, and so forth.
+  - Server owners however need to understand that the defeated players are important for server sustainability. Taking even more money from them via occupation taxes is not going to help create a vibrant geopolitics. Rather, required grinding will suck up more time for these defeated players, giving them less ability to rebuild their strength. Some may give up on war altogether and switch to peaceful.
+- Alternatives:
+  - The *TownyResources* plugin (see install guide) is recommended, as it gives occupier a tax of material goods, while ensuring occupied towns don't have to grind anything extra for mandatory upkeep money.
 ***
 **Q.** Why do players disappear from the dynmap when they are in the wilderness or besieged-towns ?
 <br>**A.** This effect is caused by the `map_hiding` config setting, for these reasons:
