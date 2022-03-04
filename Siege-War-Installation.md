@@ -2,7 +2,7 @@
 #### 2. Download the SiegeWar plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
 #### 3. Restart your server.
 #### 4. Run `/swa install`. (***0.7.8+***)
-- This command will setup Towny with the required/recommended configs/perms. (*e.g. Military Roles, Ruins, Bankruptcy, Free Peacefulness*)
+- This command will setup Towny with the required/recommended configs/perms. (*e.g. Military Roles, Ruins, Bankruptcy, Tax-Free-Peacefulness*)
 #### 5. Make OPTIONAL changes in your *Towny* townyperms.yml file:
    - Using your permission plugin, add these for your server staff:
    ```
