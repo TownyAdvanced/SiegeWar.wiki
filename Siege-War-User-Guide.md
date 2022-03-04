@@ -17,7 +17,7 @@
   * **King** - Same permissions as General
 * Town Ranks:
   * **Guard (new role)** - Can gain battle points, use cannons in defence of the town, and keeps inventory/levels (*with degrade*) when killed in Siege-Zones.
-  * **Sheriff (new role)** - Same permissions as soldier, plus can assign town military ranks.
+  * **Sheriff** (new role) - Same permissions as soldier, plus can assign town military ranks.
   * **Mayor** - Same permissions as Sheriff, plus can start revolts, and surrender town defences.
 
 ## :fire: Starting A Siege
@@ -27,8 +27,8 @@
     - The **Siege Type** will be 'CONQUEST'. See the 'Invade Town' section below to learn about other Siege Types.
   - The attacking nation automatically deposits $20/plot into a **War Chest**:   
     - The War Chest will later be automatically recovered by the eventual winner of the siege.
+  - PVP IS FORCED-ON in a 300 block radius around the Siege Banner m
   - Some restrictions apply to the besieged town:
-    - PVP is forced on.
     - Only residents can spawn/teleport into the town.
     - The town cannot recruit new residents.
     - The town cannot claim/unclaim land.
