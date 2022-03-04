@@ -17,18 +17,6 @@
      - Rather, the nation has done a deal with a nearby powerful nation.
      - This deal involved changing colour and some other diplomatic arrangements also.
      - In return the nation is now vassal, or protectorate if the more powerful nation.
-4. **Players can still extract money from occupied towns:**
-   - Some players may be upset that they are not immediately granted a regular flow of tax money after they occupy a town.
-   - These players need to understand that taxing an occupied territory is not easy in either RL or SW.
-   - Instead they should exploit the benefits of military occupation:
-     - The nation now occupies the town indefinitely. 
-     - The nation can attack and plunder the town again (suppression siege).
-     - If the town revolts and loses, the nation can plunder again.
-     - Thus by threats/bribery/negotiation, irregular payments of tribute can be extracted, and/or the town can be persuaded to join the nation voluntarily to provide a more regular (*but probably thinner*) flow of income.
-   - Extracting tribute from occupied territories was a fine art in ancient Rome. Lucrative rewards are available for those who put a little effort in.
-5. **Not enough developer time to support two very different occupation systems**
-   - In theory we would like to support a simple town-transfer system in addition to the occupation system.
-   - However this is too much work (in terms of ongoing code maintenance and user support), for the relatively small and working-basically-for-free dev team.
 
 ***
 **Q.** Why do players not get automatic tax income from occupied towns?
@@ -41,7 +29,7 @@
 - Gameplay Reasons
   - If a nonpeaceful town is occupied, it means it has been defeated in a siege and probably plundered.
   - The occupiers, sometimes being young and foolish, may demand to raze the town to the ground, extract even more money, and so forth.
-  - Server owners however need to understand that the defeated players are important for server sustainability. Taking even more money from them via occupation taxes is not going to help create a vibrant geopolitics. Rather, required grinding will suck up more time for these defeated players, giving them less ability to rebuild their strength. Some may give up on war altogether and switch to peaceful.
+  - Server owners, however, need to understand that the defeated players are important for server sustainability. Taking even more money from them via occupation taxes is not going to help create a vibrant geopolitics. Rather, required grinding will suck up more time for these defeated players, giving them less ability to rebuild their strength. Some may give up on war altogether and switch to peaceful.
 - Alternatives:
   - The *TownyResources* plugin (see install guide) is recommended, as it gives occupier a tax of material goods, while ensuring occupied towns don't have to grind anything extra for mandatory upkeep money.
 ***
