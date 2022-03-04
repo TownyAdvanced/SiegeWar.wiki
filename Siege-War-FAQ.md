@@ -86,14 +86,13 @@
 ***
 **Q**. A handful of large nations are starting to dominate my server. What can I do ?
 <br>**A.** Options (combine for best effect):
-1. Ensure `keep_inventory_on_siege_death` is true (otherwise large nations usually snowball).
-2. Ensure `map_hiding` is enabled and set to `AUTOMATIC` (enables stealth for all, which benefits smaller nations more).
-3. If the larger nations are dominating by force of numbers, rather than skill:
-   - Ensure the `banner_control_reversal_bonus` is enabled
-   - Increase the modifier for that feature
-   - Consider increasing battle session durations.
-   - Consider enabling the counterrattack booster
-4. Educate smaller nations on basic military tactics
+- Ensure `keep_inventory_on_siege_death` is true (otherwise large nations usually snowball).
+- Reduce the `siege_balance_cap`. This will benefit smaller nations.
+- Ensure the `banner_control_reversal_bonus` is enabled
+- Increase the modifier for that feature
+- Consider enabling the counterrattack booster feature.
+- Ensure `map_hiding` is enabled and set to `AUTOMATIC` (enables stealth for all, which benefits smaller nations more).
+- Educate small nations on basic military tactics
    - If an opponent is stronger in overall numbers and skill, then it is not smart to take them on in a 1:1 direct battle.
    - Instead, a smaller nation should:
      - Bring in reinforcements
@@ -104,8 +103,9 @@
 **Q.** Players are griefing the siegezone. What can I do ?
 <br>**A.** Options: 
 1. Ensure that the following configs are enabled. These configs will automatically prevent obsidian and cobble monsters:
-       war.siege.zone_block_placement_restrictions.enabled
-       war.siege.zone_bucket_usage_restrictions.enabled
+ `war.siege.zone_block_placement_restrictions.enabled`
+   `war.siege.zone_bucket_usage_restrictions.enabled`
+
 2. Apply moderation, and create a rule(s) for siegezone changes e.g.
        "No major terraforming is allowed at the siegezone." 
        "Only small forts, ramps and barriers are allowed."
