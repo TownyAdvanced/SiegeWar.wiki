@@ -49,7 +49,7 @@
     - If a player is on one of the teams, and has a military rank, they are considered an **Official Siege Participant**
     - As a Official Siege Participant, move into the **Banner-Capture-Zone** (a 16 block radius around the Siege-Banner). 
     - A **Banner Capture Session** will start, and you will see a **Capture-Progress-Bar**. 
-    - You will glow if you have the longest Capture-Progress-Bar on your team. (***0.7.9***)
+    - You will glow if you have the longest Capture-Progress-Bar on your team. (***0.7.9+***)
     - If you remain alive for 7 minutes, you will Capture the Banner for your team, and will be added to the **Banner Control List**.
     - Your team will automatically gets 30 Battle Points every minute for each player on the Banner Control List. 
     - If a team steals battle control from the opposing team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the 
