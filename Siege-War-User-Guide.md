@@ -189,18 +189,20 @@ number battle points the enemy earned from capping the banner.
    - If system usability issues are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
 ## :point_down: Moderator Guide 
-1. Enable the `war.siege.switches.trap_warfare_mitigation_enabled` config setting.
-2. Use a 3rd party plugin to nerf knockback.
-3. Add the following rules for players:
+1. If traps/pits become a problem at the SiegeZone:
+   - Use a 3rd party plugin to nerf knockback.   
+   - Enable the `war.siege.switches.trap_warfare_mitigation_enabled` config.
+   - Enable the `war.siege.wall_breaching.enabled` config.
+2. Add the following rules for players:
 ```
   - No extensive griefing of the siege zone. Only moderate-size functional military constructions are allowed in the Siege-Zone (towers, ladders, ramps, traps tunnels etc.)
   - No surrounding of towns with other towns.
   - Always put the siege banner at the general height of the town, and where the enemy can, absent your army, reach it without difficulty.
 ```
-4. If players wish to passively observe battles, if the native *Minecraft* **Spectate** option is not feasible, *SiegeWar* provides a less-OP option, called **Battlefield Observers** - see config file for more details.
-5. Know the basics of the system
+3. If players wish to passively observe battles, if the native *Minecraft* **Spectate** option is not feasible, *SiegeWar* provides a less-OP option, called **Battlefield Observers** - see config file for more details.
+4. Know the basics of the system
    - Be familiar with the basic features, actions, and commands of the system, as detailed in this user-guide.
-6. Be aware of common issues
+5. Be aware of common issues
    - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
 ## :information_source: NOTE ON SPECIFIC VALUES IN THIS GUIDE
