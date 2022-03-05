@@ -1,59 +1,54 @@
 ## :information_source: Introduction
 * In *SiegeWar*, wars are decided by **Sieges**.
-* A siege is a 3-day "King Of The Hill" type of battle, which takes place outside a town.
+* A siege is a 3-day "King Of The Hill" battle, which takes place outside a town.
 * Each siege has 2 opposing teams:
   * **Attackers**: Usually an attacking nation + its allies
   * **Defenders**: Usually a defending town + its nation + its allies.
-* The siege outcome will either be: Attacker-Win, or Defender-Win.
-* The siege outcome determines whether the town can be **Plundered** and/or **Invaded**.
+* Depending on which team wins the siege, **Plunder** and/or **Invasion** of the town may be possible.
 
 ## :guard::guard::guard: Assigning Military Ranks
-* In *SiegeWar*, before players go into battle, kings/mayors must assign military ranks.
+* Before players go to war, kings/mayors must assign military ranks.
 * Nation Ranks:
-  * **Private, Sergeant, Lieutenant, Captain, Major, Colonel,  (new roles)** - Can gain battle points, and keeps inventory/levels (*with degrade*) when killed in Siege-Zones.
-  * **Engineer (new role)** (***0.7.7+***) - Can use block/place operations against enemy towns during sieges.
-  * **Gunner (new role)** (***0.7.7+***) - Can use cannons against enemy towns during sieges
-  * **General (new role)** - Can do everything the above ranks can, plus can assign nation military ranks, start/abandon/surrender sieges, and plunder/invade after victory.
+  * **Private, Sergeant, Lieutenant, Captain, Major, Colonel,  (*new roles*)** - Can gain battle points, and keeps inventory/levels (*with degrade*) when killed in Siege-Zones.
+  * **Engineer (*new role*)** (***0.7.7+***) - Can use block/place operations against enemy towns during sieges.
+  * **Gunner (*new role*)** (***0.7.7+***) - Can use cannons against enemy towns during sieges
+  * **General (*new role*)** - Can do everything the above ranks can, plus can assign nation military ranks, start/abandon/surrender sieges, and plunder/invade after victory.
   * **King** - Same permissions as General
 * Town Ranks:
-  * **Guard (new role)** - Can gain battle points, use cannons in defence of the town, and keeps inventory/levels (*with degrade*) when killed in Siege-Zones.
-  * **Sheriff** (new role) - Same permissions as soldier, plus can assign town military ranks.
+  * **Guard (*new role*)** - Can gain battle points, use cannons in defence of the town, and keeps inventory/levels (*with degrade*) when killed in Siege-Zones.
+  * **Sheriff** - Same permissions as guard , plus can assign town military ranks.
   * **Mayor** - Same permissions as Sheriff, plus can start revolts, and surrender town defences.
 
 ## :fire: Starting A Siege
-  - As a nation king or general, place a non-white banner in the wilderness close to a town:
-    - This item is called the **Siege Banner**.
+  - As a nation king or general, place a non-white banner (the **Siege Banner**) in the wilderness close to a town:
     - This action will start a new siege at the town.
     - The **Siege Type** will be 'CONQUEST'. See the 'Invade Town' section below to learn about other Siege Types.
-  - The attacking nation automatically deposits $20/plot into a **War Chest**:   
-    - The War Chest will later be automatically recovered by the eventual winner of the siege.
-  - PVP is force-enabled in a 300 block radius around the Siege Banner (***0.7.9+***). This area is called the **Siege-Zone**.
+    - Each nation can have a maximum of 3 offensive sieges at any one time.
+  - The nation deposits $20/plot into a **War Chest**:   
+    - This money will be automatically recovered later, by the eventual winner of the siege.
+  - PVP is force-enabled in a 300 block radius around the Siege Banner (the **Siege Zone**) (***0.7.9+***). 
   - Some restrictions apply to the besieged town:
-    - Only residents can spawn/teleport into the town.
     - The town cannot recruit new residents.
     - The town cannot claim/unclaim land.
     - The town cannot move its homeblock.
-  - Each nation can have a maximum of 3 attack sieges at any one time.
+    - Only residents can spawn/teleport into the town.
   - If enabled, complete the **SiegeCamp Minigame:** Score 50 points over the 10 minute SiegeCamp session, to successfully begin the Siege.
 
 ## :crossed_swords: Fighting A Siege
 * :timer_clock: Wait for a **Battle Session** to begin:
   - A Battle Session must be active for players to gain **Battle Points**.
   - Battle Sessions start every hour, at 10 past the hour (***0.7.4+***), and each one lasts 50 minutes.
-  - Each player can participate in a maximum of 5 Battle Sessions per day on weekend-days, and 2 per day on week-days: (***0.7.4+***)
-    - If this limit is exceeded, the player can still enter Siege-Zones and kill enemy players, <br>but they cannot gain Battle Points.
 * :no_pedestrians: Disappear from *Dynmap*:
   - Once you enter the Siege-Zone, or the besieged town, you will disappear from the *Dynmap*.
   - This feature called **Map Hiding**. Use it to your advantage, by executing military tactics (*ambushes etc.*) against your opponents.
 * :100: Capture Banner: 
-    - If a player is on one of the teams, and has a military rank, they are considered an **Official Siege Participant**
-    - As a Official Siege Participant, move into the **Banner-Capture-Zone** (a 16 block radius around the Siege-Banner). 
+    - As a **Official Siege Participant** (*i.e. a military-ranked member of one of the teams*), walk into the **Banner Capture Zone** (a 16 block radius around the Siege-Banner). 
     - A **Banner Capture Session** will start, and you will see a **Capture-Progress-Bar**. 
-    - You will glow if you have the longest Capture-Progress-Bar on your team. (***0.7.9+***)
     - If you remain alive for 7 minutes, you will Capture the Banner for your team, and will be added to the **Banner Control List**.
-    - Your team will automatically gets 30 Battle Points every minute for each player on the Banner Control List. 
-    - If a team steals battle control from the opposing team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the 
+    - If a team steals battle control from the enemy team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the 
 number battle points the enemy earned from capping the banner.
+    - Each player is limited in how many times/day they can capture the banner: In 5 Battle Sessions on weekend-days, and in 2 on week-days (***0.7.4+***)
+    - Your team will automatically gets 30 Battle Points every minute for each player on the Banner Control List. 
 * :100: Kill Enemy Players:
     - As a player, enter the Siege-Zone and kill an enemy Official Siege Participant of military rank.
     - 150 battle points will be awarded to the opposing team.
