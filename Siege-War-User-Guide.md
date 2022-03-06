@@ -28,10 +28,10 @@
     - This money will be automatically recovered later, by the eventual winner of the siege.
   - ⚔️ PVP is force-enabled in a 300 block radius around the Siege Banner (the **Siege Zone**) (***0.7.9+***). 
   - ⛓ Some restrictions apply to the besieged town:
-    - The town cannot recruit new residents.
-    - The town cannot claim/unclaim land.
-    - The town cannot move its homeblock.
-    - Only residents can spawn/teleport into the town.
+    - Recruitment disabled.
+    - Claim/unclaim disabled
+    - Homeblock-move disabled.
+    - Incoming teleports disabled for non-residents.
   - ⛺  If enabled, complete the **SiegeCamp Minigame:** Score 50 points over the 10 minute SiegeCamp session, to successfully begin the Siege.
 
 ## :crossed_swords: Fighting A Siege
