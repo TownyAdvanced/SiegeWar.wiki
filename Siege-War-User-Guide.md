@@ -1,10 +1,10 @@
 ## :information_source: Introduction
-* In *SiegeWar*, wars are decided by **Sieges**.
-* A siege is a 3-day "King Of The Hill" battle, which takes place outside a town.
-* Each siege has 2 opposing teams:
+* 🔥 In *SiegeWar*, wars are decided by **Sieges**.
+* ⚔️ A siege is a 3-day "King Of The Hill" battle, which takes place outside a town.
+* 🥊 Each siege has 2 opposing teams:
   * **Attackers**: Usually an attacking nation + its allies
   * **Defenders**: Usually a defending town + its nation + its allies.
-* Depending on which team wins the siege, **Plunder** and/or **Invasion** of the town may be possible.
+* 🎲  Depending on which team wins the siege, **Plunder** and/or **Invasion** of the town may be possible.
 
 ## 🛡️ Assigning Military Ranks
 * 👉 Before players go to war, kings/mayors must assign military ranks.
