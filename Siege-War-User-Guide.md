@@ -38,8 +38,8 @@
   - Once you enter the Siege-Zone, or the besieged town, you will disappear from the *Dynmap*.
   - This feature called **Map Hiding**. Use it to your advantage, by executing military tactics (*ambushes etc.*) against your opponents.
 * :100: Capture Banner: 
-    - As a **Official Siege Participant** (*i.e. a military-ranked member of one of the teams*), walk into the **Banner Capture Zone** (a 16 block radius around the Siege-Banner). A **Banner Capture Session** will start, and you will see a **Capture-Progress-Bar**. 
-    - If you remain alive for 7 minutes, you will Capture the Banner for your team, and will be added to the **Banner Control List**.
+    - As a **Official Siege Participant** (*a military-ranked member of one of the teams*), walk into the **Banner Capture Zone** (a 16 block radius around the Siege-Banner). A **Banner Capture Session** will start. 
+    - Remain alive for 7 minutes, then you will Capture the Banner for your team, and will be added to the **Banner Control List**.
     - Your team will automatically gets 30 Battle Points every minute for each player on the Banner Control List. 
     - If a team steals battle control from the enemy team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the 
 number battle points the enemy earned from capping the banner.
