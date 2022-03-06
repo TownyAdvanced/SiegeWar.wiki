@@ -4,7 +4,7 @@
 4. Run `/swa install`. (***0.7.8+***)
    - This command will setup Towny with the required/recommended configs/perms. (*e.g. Military Roles, Ruins, Bankruptcy, Tax-Free-Peacefulness*)
 5. Visit each world you want Sieges to happen in and use the `/tw toggle warallowed on` command. Use the same command with the `off` command argument to disabled sieging if desired.
-6. Make OPTIONAL changes to permissions:
+6. Make OPTIONAL permission changes:
    - Using your permission plugin, add these for your server staff:
    ```
    - siegewar.immune.to.war.nausea
