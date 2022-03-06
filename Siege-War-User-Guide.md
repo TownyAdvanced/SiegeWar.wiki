@@ -42,16 +42,14 @@
   - Once you enter the Siege-Zone, or the besieged town, you will disappear from the *Dynmap*.
   - This feature called **Map Hiding**. Use it to your advantage, by executing military tactics (*ambushes etc.*) against your opponents.
 * :100: Capture Banner: 
-    - As a **Official Siege Participant** (*i.e. a military-ranked member of one of the teams*), walk into the **Banner Capture Zone** (a 16 block radius around the Siege-Banner). 
-    - A **Banner Capture Session** will start, and you will see a **Capture-Progress-Bar**. 
+    - As a **Official Siege Participant** (*i.e. a military-ranked member of one of the teams*), walk into the **Banner Capture Zone** (a 16 block radius around the Siege-Banner). A **Banner Capture Session** will start, and you will see a **Capture-Progress-Bar**. 
     - If you remain alive for 7 minutes, you will Capture the Banner for your team, and will be added to the **Banner Control List**.
+    - Your team will automatically gets 30 Battle Points every minute for each player on the Banner Control List. 
     - If a team steals battle control from the enemy team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the 
 number battle points the enemy earned from capping the banner.
     - Each player is limited in how many times/day they can capture the banner: In 5 Battle Sessions on weekend-days, and in 2 on week-days (***0.7.4+***)
-    - Your team will automatically gets 30 Battle Points every minute for each player on the Banner Control List. 
 * :100: Kill Enemy Players:
-    - As a player, enter the Siege-Zone and kill an enemy Official Siege Participant of military rank.
-    - 150 battle points will be awarded to the opposing team.
+    - As a soldier in the Siege-Zone, kill an enemy Official Siege Participant of military rank, for a reward of 150 Battle Points.
     - Official Siege Participants who die, keep their inventory/levels, but weapon/armour/tool durability, and levels, are all reduced by 20%.
 * :european_castle: :ladder: :100: Breach Walls (***0.7.7+***):
   - Let **Breach Points** be Generated:
