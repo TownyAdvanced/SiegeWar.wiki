@@ -1,6 +1,6 @@
 ## :information_source: Introduction
-* :fire: In *SiegeWar*, wars are decided by **Sieges**.
-* :collision: A siege is a 3-day "King Of The Hill" battle, which takes place outside a town.
+* :fire: In *SiegeWar*, wars are decided by **Sieges**:
+  * A siege is a 3-day "King Of The Hill" battle, which takes place outside a town.
 * :crossed_swords: Each siege has 2 opposing teams:
   * **Attackers**: Usually an attacking nation + its allies
   * **Defenders**: Usually a defending town + its nation + its allies.
@@ -53,22 +53,21 @@ number battle points the enemy earned from capping the banner.
     - As a player, enter the Siege-Zone and kill an enemy Official Siege Participant of military rank.
     - 150 battle points will be awarded to the opposing team.
     - Official Siege Participants who die, keep their inventory/levels, but weapon/armour/tool durability, and levels, are all reduced by 20%.
-* 🏰 :ladder: :100: Breach Walls (***0.7.7+***):
+* :european_castle: :ladder: :100: Breach Walls (***0.7.7+***):
   - Let **Breach Points** be Generated:
-    - Breach Points get generated automatically when the town-friendly team has Banner Control, at a rate-per-minute of: 0.01 x num-town-blocks x BC-list-size.
-    - Breach Points go into a pool which is shared by the town-hostile-team. Max pool size is 40.
-    - Breach Points get wiped at the end of the current Battle Session.    
-  - Build and Destroy in the Town:
+    - Breach Points are generated automatically when the town-friendly team has Banner Control, at a rate-per-minute of: 0.01 x num-town-blocks x BC-list-size.
+    - Breach Points go into a pool which is shared by the town-hostile-team. Max pool size is 40.  
+  - Defeat the block-defences of the town:
     - Build: As a king/general/engineer on the town-hostile side, build siege equipment (wooden planks & ladders) inside the besieged town. Cost: 5 B.P. / Block.
     - Destroy: As a king/general/engineer on the town-hostile side, break blocks inside the besieged town (except containers or beacons). Cost: 12 B.P. / Block.
-  - Use Cannons against the Town:
+  - Get the **Wall Breach Bonus**:
+    - As a soldier from the hostile-to-town team, first cap the banner, then get to the homeblock of the besieged town.
+    - If you do this, your team gets an instant Wall Breach Bonus of 250 Battle Points.
+  - Use Cannons to support your attack:
     - Requires the [*Cannons*](https://www.spigotmc.org/resources/cannons.56764/) plugin to be installed.
     - As a king/general/gunner/guard on the town-friendly side, if you fire a cannon in the Siege-Zone, 0.07 B.P. x num-town-blocks will be generated.
     - As a king/general/gunner on the town-hostile side, if you fire a cannon against the town, blocks can be destroyed, at a cost of 2 B.P. /Block.
     - Nobody else can fire cannons in Siege-Zones.
-  - Get the **Wall Breach Bonus**:
-    - As a soldier from the hostile-to-town team, first cap the banner, then get to the homeblock of the besieged town.
-    - If you do this, your team gets an instant Wall Breach Bonus of 250 Battle Points.
 * :1st_place_medal: Win Battle: 
    - Be the team with the highest Battle Points when the current battle session ends. 
    - The winner gets their Battle Points applied to the **Siege Balance** (*added for attacker; subtracted for defender*).
