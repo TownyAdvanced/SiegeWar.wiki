@@ -62,17 +62,17 @@ number battle points the enemy earned from capping the banner.
     - As a king/general/gunner on the town-hostile side, if you fire a cannon against the town, blocks can be destroyed, at a cost of 2 B.P. /Block.
     - Nobody else can fire cannons in Siege-Zones.
 * :1st_place_medal: Win Battle: 
-   - Be the team with the highest Battle Points when the current battle session ends. 
-   - The winner gets their Battle Points applied to the **Siege Balance** (*added for attacker; subtracted for defender*).
-   - The loser's Battle Points are lost.
+   - When the Battle Session ends:
+     - The team with the best Battle Points score is declared the battle winner, and their Battle Points are applied to the **Siege Balance*.
+     - The losing team's Battle Points are lost.
    - The Siege Balance is capped on either end, at -20,000 and +20,000. (***0.7.8+***)
 * :fireworks: Win Siege: 
-  - When the siege ends, the winner is declared:
-    - If the Siege Balance is greater than zero, the attacker wins.
-    - If the Siege Balance is zero or less, the defender wins.
-  - After the siege ends, the besieged town receives **Siege Immunity**, for x3 times the duration of the siege:
+  - When the siege ends:
+    - If the Siege Balance is greater than zero, the attacker is declared the winner.
+    - If the Siege Balance is zero or less, the defender is declared the winner.
+    - The besieged town receives **Siege Immunity**, for x3 times the duration of the siege:
     - This immunity protects the town from further attacks.
-  - After the siege ends, the besieged town also receives **Revolt Immunity** for 75% the duration of the Siege Immunity:
+    - The besieged town also receives **Revolt Immunity** for 75% the duration of the Siege Immunity:
     - This immunity stops the town from revolting.
 * :white_flag: Abandon attack: 
   - As a siege attacker, you can place an all-white banner in the wilderness close to the town to abandon the attack.
