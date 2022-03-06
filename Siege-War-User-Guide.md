@@ -70,10 +70,8 @@ number battle points the enemy earned from capping the banner.
   - When the siege ends:
     - If the Siege Balance is greater than zero, the attacker is declared the winner.
     - If the Siege Balance is zero or less, the defender is declared the winner.
-    - The besieged town receives **Siege Immunity**, for x3 times the duration of the siege:
-    - This immunity protects the town from further attacks.
-    - The besieged town also receives **Revolt Immunity** for 75% the duration of the Siege Immunity:
-    - This immunity stops the town from revolting.
+    - The besieged town receives **Siege Immunity**, for x3 times the duration of the siege. Sumiege immunity protects the town from further attacks.
+    - The besieged town also receives **Revolt Immunity** for 75% the duration of the Siege Immunity. Revolt Immunity stops the town from revolting.
 * :white_flag: Abandon attack: 
   - As a siege attacker, you can place an all-white banner in the wilderness close to the town to abandon the attack.
 * :white_flag: Surrender defence: 
