@@ -39,7 +39,7 @@
 * :100: Capture Banner: 
     - As a **Official Siege Participant** (*a military-ranked member of one of the teams*), walk into the **Banner Capture Zone** (a 16 block radius around the Siege-Banner). A **Banner Capture Session** will start. 
     - Remain alive for 7 minutes, then you will Capture the Banner for your team, and will be added to the **Banner Control List**.
-    - Your team will automatically gets 30 Battle Points every minute for each player on the Banner Control List. 
+    - Your team will automatically get 30 Battle Points each minute for each player on the Banner Control List. 
     - If a team steals battle control from the enemy team, the stealing team get an instant **Banner Control Reversal Bonus**, equal to twice the 
 number battle points the enemy earned from capping the banner.
     - Each player is limited in how many times/day they can capture the banner: In 5 Battle Sessions on weekend-days, and in 2 on week-days (***0.7.4+***)
@@ -51,13 +51,12 @@ number battle points the enemy earned from capping the banner.
     - Breach Points are generated automatically when the town-friendly team has Banner Control, at a rate-per-minute of: 0.01 x num-town-blocks x BC-list-size.
     - Breach Points go into a pool which is shared by the town-hostile-team. Max pool size is 40.  
   - Defeat the block-defences of the town:
-    - Build: As a king/general/engineer on the town-hostile side, build siege equipment (wooden planks & ladders) inside the besieged town. Cost: 5 B.P. / Block.
-    - Destroy: As a king/general/engineer on the town-hostile side, break blocks inside the besieged town (except containers or beacons). Cost: 12 B.P. / Block.
+    - As a king/general/engineer on the town-hostile side, build siege equipment (wooden planks & ladders) inside the besieged town. Cost: 5 B.P. / Block.
+    - As a king/general/engineer on the town-hostile side, break blocks inside the besieged town (except containers or beacons). Cost: 12 B.P. / Block.
   - Get the **Wall Breach Bonus**:
     - As a soldier from the hostile-to-town team, first cap the banner, then get to the homeblock of the besieged town.
     - If you do this, your team gets an instant Wall Breach Bonus of 250 Battle Points.
-  - Use Cannons to support the attack:
-    - Requires the [*Cannons*](https://www.spigotmc.org/resources/cannons.56764/) plugin to be installed.
+  - Use Cannons (requires the [*Cannons*](https://www.spigotmc.org/resources/cannons.56764/) plugin) to support the attack:
     - As a king/general/gunner/guard on the town-friendly side, if you fire a cannon in the Siege-Zone, 0.07 B.P. x num-town-blocks will be generated.
     - As a king/general/gunner on the town-hostile side, if you fire a cannon against the town, blocks can be destroyed, at a cost of 2 B.P. /Block.
 * :1st_place_medal: Win Battle: 
