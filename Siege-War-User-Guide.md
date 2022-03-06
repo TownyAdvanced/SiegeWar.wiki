@@ -54,26 +54,24 @@ number battle points the enemy earned from capping the banner.
     - As a king/general/engineer on the town-hostile side, build siege equipment (wooden planks & ladders) inside the besieged town. Cost: 5 B.P. / Block.
     - As a king/general/engineer on the town-hostile side, break blocks inside the besieged town (except containers or beacons). Cost: 12 B.P. / Block.
   - Get the **Wall Breach Bonus**:
-    - As a soldier from the hostile-to-town team, first cap the banner, then get to the homeblock of the besieged town.
-    - If you do this, your team gets an instant Wall Breach Bonus of 250 Battle Points.
+    - As a soldier from the hostile-to-town team, first cap the banner, then get to the homeblock of the besieged town. Your team will get an instant Wall Breach Bonus of 250 Battle Points.
   - Use Cannons (requires the [*Cannons*](https://www.spigotmc.org/resources/cannons.56764/) plugin) to support the attack:
     - As a king/general/gunner/guard on the town-friendly side, if you fire a cannon in the Siege-Zone, 0.07 B.P. x num-town-blocks will be generated.
     - As a king/general/gunner on the town-hostile side, if you fire a cannon against the town, blocks can be destroyed, at a cost of 2 B.P. /Block.
 * :1st_place_medal: Win Battle: 
    - When the Battle Session ends:
-     - The team with the best Battle Points score is declared the battle winner, and their Battle Points are applied to the **Siege Balance*.
+     - The team with the best Battle Points score is declared the battle-winner, and their Battle Points are applied to the **Siege Balance**.
      - The losing team's Battle Points are lost.
    - The Siege Balance is capped on either end, at -20,000 and +20,000. (***0.7.8+***)
 * :fireworks: Win Siege: 
   - When the siege ends:
-    - If the Siege Balance is greater than zero, the attacker is declared the winner.
-    - If the Siege Balance is zero or less, the defender is declared the winner.
+    - If the Siege Balance is greater than zero, the attacker is declared the siege-winner, otherwise the defender is declared the siege-winner.
     - The besieged town receives **Siege Immunity**, for x3 times the duration of the siege. Sumiege immunity protects the town from further attacks.
     - The besieged town also receives **Revolt Immunity** for 75% the duration of the Siege Immunity. Revolt Immunity stops the town from revolting.
 * :white_flag: Abandon attack: 
   - As a siege attacker, you can place an all-white banner in the wilderness close to the town to abandon the attack.
 * :white_flag: Surrender defence: 
-  - As a siege defender you can place an all-white banner in the wilderness close the the town to surrender the defence.
+  - As a siege defender, you can place an all-white banner in the wilderness close the the town to surrender the defence.
 
 ## :gift: Post-Siege Actions
 * :moneybag: Plunder Town: 
