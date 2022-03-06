@@ -6,7 +6,7 @@
   * **Defenders**: Usually a defending town + its nation + its allies.
 * Depending on which team wins the siege, **Plunder** and/or **Invasion** of the town may be possible.
 
-## :guard::guard::guard: Assigning Military Ranks
+## 🛡️ Assigning Military Ranks
 * Before players go to war, kings/mayors must assign military ranks.
 * Nation Ranks:
   * **Private, Sergeant, Lieutenant, Captain, Major, Colonel,  (*new roles*)** - Can gain battle points, and keeps inventory/levels (*with degrade*) when killed in Siege-Zones.
