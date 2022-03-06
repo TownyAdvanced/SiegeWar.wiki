@@ -6,7 +6,7 @@
   * **Defenders**: Usually a defending town + its nation + its allies.
 * 🎲 Depending on which team wins the siege, **Plunder** and/or **Invasion** of the town may be possible.
 
-## 🛡️ Assigning Military Ranks
+## :shield: Assigning Military Ranks
 * 👉 Before players go to war, kings/mayors must assign military ranks.
 * 💂 Nation Ranks:
   * **Private, Sergeant, Lieutenant, Captain, Major, Colonel,  (*new roles*)** - Can gain battle points, and keeps inventory/levels (*with degrade*) when killed in Siege-Zones.
@@ -53,7 +53,7 @@ number battle points the enemy earned from capping the banner.
     - As a player, enter the Siege-Zone and kill an enemy Official Siege Participant of military rank.
     - 150 battle points will be awarded to the opposing team.
     - Official Siege Participants who die, keep their inventory/levels, but weapon/armour/tool durability, and levels, are all reduced by 20%.
-* 🏰 🪜 : 💯 Breach Walls (***0.7.7+***):
+* 🏰 :ladder: 💯 Breach Walls (***0.7.7+***):
   - Let **Breach Points** be Generated:
     - Breach Points get generated automatically when the town-friendly team has Banner Control, at a rate-per-minute of: 0.01 x num-town-blocks x BC-list-size.
     - Breach Points go into a pool which is shared by the town-hostile-team. Max pool size is 40.
