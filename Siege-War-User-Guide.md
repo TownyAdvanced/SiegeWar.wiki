@@ -60,7 +60,6 @@ number battle points the enemy earned from capping the banner.
     - Requires the [*Cannons*](https://www.spigotmc.org/resources/cannons.56764/) plugin to be installed.
     - As a king/general/gunner/guard on the town-friendly side, if you fire a cannon in the Siege-Zone, 0.07 B.P. x num-town-blocks will be generated.
     - As a king/general/gunner on the town-hostile side, if you fire a cannon against the town, blocks can be destroyed, at a cost of 2 B.P. /Block.
-    - Nobody else can fire cannons in Siege-Zones.
 * :1st_place_medal: Win Battle: 
    - When the Battle Session ends:
      - The team with the best Battle Points score is declared the battle winner, and their Battle Points are applied to the **Siege Balance*.
