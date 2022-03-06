@@ -20,19 +20,19 @@
   * **Mayor** - Same permissions as Sheriff, plus can start revolts, and surrender town defences.
 
 ## :fire: Starting A Siege
-  - As a nation king or general, place a non-white banner (the **Siege Banner**) in the wilderness close to a town:
+  - 🏴 As a nation king or general, place a non-white banner (the **Siege Banner**) in the wilderness close to a town:
     - This action will start a new siege at the town.
     - The **Siege Type** will be 'CONQUEST'. See the 'Invade Town' section below to learn about other Siege Types.
     - Each nation can have a maximum of 3 offensive sieges at any one time.
-  - The nation deposits $20/plot into a **War Chest**:   
+  - 💰 The nation deposits $20/plot into a **War Chest**:   
     - This money will be automatically recovered later, by the eventual winner of the siege.
-  - PVP is force-enabled in a 300 block radius around the Siege Banner (the **Siege Zone**) (***0.7.9+***). 
-  - Some restrictions apply to the besieged town:
+  - ⚔️ PVP is force-enabled in a 300 block radius around the Siege Banner (the **Siege Zone**) (***0.7.9+***). 
+  - ⛓️ Some restrictions apply to the besieged town:
     - The town cannot recruit new residents.
     - The town cannot claim/unclaim land.
     - The town cannot move its homeblock.
     - Only residents can spawn/teleport into the town.
-  - If enabled, complete the **SiegeCamp Minigame:** Score 50 points over the 10 minute SiegeCamp session, to successfully begin the Siege.
+  - ⛺  If enabled, complete the **SiegeCamp Minigame:** Score 50 points over the 10 minute SiegeCamp session, to successfully begin the Siege.
 
 ## :crossed_swords: Fighting A Siege
 * :timer_clock: Wait for a **Battle Session** to begin:
