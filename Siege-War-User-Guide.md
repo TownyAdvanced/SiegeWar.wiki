@@ -1,20 +1,20 @@
 ## :information_source: Introduction
-* 🔥 In *SiegeWar*, wars are decided by **Sieges**.
-* ⚔️ A siege is a 3-day "King Of The Hill" battle, which takes place outside a town.
-* 🤼‍♂️ Each siege has 2 opposing teams:
+* :fire: In *SiegeWar*, wars are decided by **Sieges**.
+* :crossed_swords: A siege is a 3-day "King Of The Hill" battle, which takes place outside a town.
+* :collision: Each siege has 2 opposing teams:
   * **Attackers**: Usually an attacking nation + its allies
   * **Defenders**: Usually a defending town + its nation + its allies.
-* 🎲 Depending on which team wins the siege, **Plunder** and/or **Invasion** of the town may be possible.
+* :game_die: Depending on which team wins the siege, **Plunder** and/or **Invasion** of the town may be possible.
 
 ## :shield: Assigning Military Ranks
-* 👉 Before players go to war, kings/mayors must assign military ranks.
-* 💂 Nation Ranks:
+* :point_right: Before players go to war, kings/mayors must assign military ranks.
+* :guard: Nation Ranks:
   * **Private, Sergeant, Lieutenant, Captain, Major, Colonel,  (*new roles*)** - Can gain battle points, and keeps inventory/levels (*with degrade*) when killed in Siege-Zones.
   * **Engineer (*new role*)** (***0.7.7+***) - Can use block/place operations against enemy towns during sieges.
   * **Gunner (*new role*)** (***0.7.7+***) - Can use cannons against enemy towns during sieges
   * **General (*new role*)** - Can do everything the above ranks can, plus can assign nation military ranks, start/abandon/surrender sieges, and plunder/invade after victory.
   * **King** - Same permissions as General
-* 💂 Town Ranks:
+* :guard: Town Ranks:
   * **Guard (*new role*)** - Can gain battle points, use cannons in defence of the town, and keeps inventory/levels (*with degrade*) when killed in Siege-Zones.
   * **Sheriff** - Same permissions as guard , plus can assign town military ranks.
   * **Mayor** - Same permissions as Sheriff, plus can start revolts, and surrender town defences.
