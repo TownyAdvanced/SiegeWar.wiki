@@ -1,7 +1,7 @@
 ## :information_source: Introduction
 * :fire: In *SiegeWar*, wars are decided by **Sieges**.
-* :crossed_swords: A siege is a 3-day "King Of The Hill" battle, which takes place outside a town.
-* :collision: Each siege has 2 opposing teams:
+* :collision: A siege is a 3-day "King Of The Hill" battle, which takes place outside a town.
+* :crossed_swords: Each siege has 2 opposing teams:
   * **Attackers**: Usually an attacking nation + its allies
   * **Defenders**: Usually a defending town + its nation + its allies.
 * :game_die: Depending on which team wins the siege, **Plunder** and/or **Invasion** of the town may be possible.
@@ -20,19 +20,19 @@
   * **Mayor** - Same permissions as Sheriff, plus can start revolts, and surrender town defences.
 
 ## :fire: Starting A Siege
-  - 🚩 As a nation king or general, place a non-white banner (the **Siege Banner**) in the wilderness close to a town:
+  - :triangular_flag_on_post: As a nation king or general, place a non-white banner (the **Siege Banner**) in the wilderness close to a town:
     - This action will start a new siege at the town.
     - The **Siege Type** will be 'CONQUEST'. See the 'Invade Town' section below to learn about other Siege Types.
     - Each nation can have a maximum of 3 offensive sieges at any one time.
-  - 💰 The nation deposits $20/plot into a **War Chest**:   
+  - :moneybag: The nation deposits $20/plot into a **War Chest**:   
     - This money will be automatically recovered later, by the eventual winner of the siege.
-  - ⚔️ PVP is force-enabled in a 300 block radius around the Siege Banner (the **Siege Zone**) (***0.7.9+***). 
-  - ⛓ Restrictions apply to the besieged town:
+  - :crossed_swords: PVP is force-enabled in a 300 block radius around the Siege Banner (the **Siege Zone**) (***0.7.9+***). 
+  - :chains: Restrictions apply to the besieged town:
     - Recruitment disabled.
     - Claim/unclaim disabled
     - Homeblock-move disabled.
     - Incoming teleports disabled for non-residents.
-  - ⛺  If enabled, complete the **SiegeCamp Minigame:** Score 50 points over the 10 minute SiegeCamp session, to successfully begin the Siege.
+  - :tent: If enabled, complete the **SiegeCamp Minigame:** Score 50 points over the 10 minute SiegeCamp session, to successfully begin the Siege.
 
 ## :crossed_swords: Fighting A Siege
 * :timer_clock: Wait for a **Battle Session** to begin:
@@ -92,7 +92,7 @@ number battle points the enemy earned from capping the banner.
    - To execute this action, as king or general, place a chest in the wilderness close to the town.
    - This action will rob the town of $40/plot, and deposit it in the nation bank.
    - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
-* 🚩 Invade Town: 
+* :triangular_flag_on_post: Invade Town: 
    - This option is available to victorious attacking nations.
    - To execute this action, as a king/general, place a non-white banner in the wilderness near the town: 
      - This action will invade the town, setting the victorious nation to be its occupier.
