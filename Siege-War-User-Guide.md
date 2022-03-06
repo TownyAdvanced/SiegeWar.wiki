@@ -27,7 +27,7 @@
   - 💰 The nation deposits $20/plot into a **War Chest**:   
     - This money will be automatically recovered later, by the eventual winner of the siege.
   - ⚔️ PVP is force-enabled in a 300 block radius around the Siege Banner (the **Siege Zone**) (***0.7.9+***). 
-  - ⛓️ Some restrictions apply to the besieged town:
+  - ⛓ Some restrictions apply to the besieged town:
     - The town cannot recruit new residents.
     - The town cannot claim/unclaim land.
     - The town cannot move its homeblock.
