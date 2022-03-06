@@ -63,7 +63,7 @@ number battle points the enemy earned from capping the banner.
   - Get the **Wall Breach Bonus**:
     - As a soldier from the hostile-to-town team, first cap the banner, then get to the homeblock of the besieged town.
     - If you do this, your team gets an instant Wall Breach Bonus of 250 Battle Points.
-  - Use Cannons to support your attack:
+  - Use Cannons to support the attack:
     - Requires the [*Cannons*](https://www.spigotmc.org/resources/cannons.56764/) plugin to be installed.
     - As a king/general/gunner/guard on the town-friendly side, if you fire a cannon in the Siege-Zone, 0.07 B.P. x num-town-blocks will be generated.
     - As a king/general/gunner on the town-hostile side, if you fire a cannon against the town, blocks can be destroyed, at a cost of 2 B.P. /Block.
