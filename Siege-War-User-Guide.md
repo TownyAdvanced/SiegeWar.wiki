@@ -1,10 +1,10 @@
 ## :information_source: Introduction
 * 🔥 In *SiegeWar*, wars are decided by **Sieges**.
 * ⚔️ A siege is a 3-day "King Of The Hill" battle, which takes place outside a town.
-* 🥊 Each siege has 2 opposing teams:
+* 🤼‍♂️ Each siege has 2 opposing teams:
   * **Attackers**: Usually an attacking nation + its allies
   * **Defenders**: Usually a defending town + its nation + its allies.
-* 🎲  Depending on which team wins the siege, **Plunder** and/or **Invasion** of the town may be possible.
+* 🎲 Depending on which team wins the siege, **Plunder** and/or **Invasion** of the town may be possible.
 
 ## 🛡️ Assigning Military Ranks
 * 👉 Before players go to war, kings/mayors must assign military ranks.
@@ -20,7 +20,7 @@
   * **Mayor** - Same permissions as Sheriff, plus can start revolts, and surrender town defences.
 
 ## :fire: Starting A Siege
-  - 🏴 As a nation king or general, place a non-white banner (the **Siege Banner**) in the wilderness close to a town:
+  - 🚩 As a nation king or general, place a non-white banner (the **Siege Banner**) in the wilderness close to a town:
     - This action will start a new siege at the town.
     - The **Siege Type** will be 'CONQUEST'. See the 'Invade Town' section below to learn about other Siege Types.
     - Each nation can have a maximum of 3 offensive sieges at any one time.
@@ -92,7 +92,7 @@ number battle points the enemy earned from capping the banner.
    - To execute this action, as king or general, place a chest in the wilderness close to the town.
    - This action will rob the town of $40/plot, and deposit it in the nation bank.
    - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
-* :black_flag: Invade Town: 
+* 🚩 Invade Town: 
    - This option is available to victorious attacking nations.
    - To execute this action, as a king/general, place a non-white banner in the wilderness near the town: 
      - This action will invade the town, setting the victorious nation to be its occupier.
