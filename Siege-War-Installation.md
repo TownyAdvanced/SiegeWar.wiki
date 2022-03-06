@@ -1,21 +1,21 @@
-1. Ensure your server is running *Towny* 0.98.0.0 or newer. (***0.7.10+***)
-2. Download the *SiegeWar* plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
-3. Restart your server.
+1. Ensure server is running *Towny* 0.98.0.0 or newer. (***0.7.10+***)
+2. Download the *SiegeWar* plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into server plugins folder.
+3. Restart server.
 4. Run `/swa install`. (***0.7.8+***)
    - This command will setup Towny with the required/recommended configs/perms. (*e.g. Military Roles, Ruins, Bankruptcy, Tax-Free-Peacefulness*)
 5. Visit each world you want Sieges to happen in and use the `/tw toggle warallowed on` command. Use the same command with the `off` command argument to disabled sieging if desired.
 6. Make OPTIONAL permission changes:
-   - Using your permission plugin, add these for your server staff:
+   - Using permissions plugin, add these for server staff:
    ```
    - siegewar.immune.to.war.nausea
    - towny.admin.spawn
    ```
-   - If you want sieges to be restricted by distance-from-nation, it is suggested (*to avoid capitol-switching exploits*), to rearrange nation permissions so that no player has the following:
+   - To restrict sieges by distance-from-nation, it is suggested (*to avoid capitol-switching exploits*), to rearrange nation permissions so that no player has the following:
    ```
    - towny.command.nation.set.capitol
    - towny.command.nation.set.king
    ```    
-   - I you want any players to be able to passively observe sieges without interfering (*suitable for battlefield reporters/streamers etc.*), give them this permission:
+   - To allow players to passively observe sieges without interfering (*suitable for battlefield reporters/streamers etc.*), give them this permission:
    ```
    - siegewar.battlefield.observer
    ```
