@@ -27,11 +27,7 @@
   - :moneybag: The nation deposits $20/plot into a **War Chest**:   
     - This money will be automatically recovered later, by the eventual winner of the siege.
   - :crossed_swords: PVP is force-enabled in a 300 block radius around the Siege Banner (the **Siege Zone**) (***0.7.9+***). 
-  - :chains: Restrictions apply to the besieged town:
-    - Recruitment disabled.
-    - Claim/unclaim disabled
-    - Homeblock-move disabled.
-    - Incoming teleports disabled for non-residents.
+  - :chains: Restrictions apply to the besieged town: Recruitment disabled, claim/unclaim disabled, homeblock-move disabled, incoming teleports disabled for non-residents.
   - :tent: If enabled, complete the **SiegeCamp Minigame:** Score 50 points over the 10 minute SiegeCamp session, to successfully begin the Siege.
 
 ## :crossed_swords: Fighting A Siege
@@ -85,13 +81,11 @@ number battle points the enemy earned from capping the banner.
 
 ## :gift: Post-Siege Actions
 * :moneybag: Plunder Town: 
-   - This option is available to victorious nations
-   - To execute this action, as king or general, place a chest in the wilderness close to the town.
+   - As king or general whose nation has won a siege, place a chest in the wilderness close to the town.
    - This action will rob the town of $40/plot, and deposit it in the nation bank.
    - A plundered town cannot fall due to the money loss (it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment).
 * :triangular_flag_on_post: Invade Town: 
-   - This option is available to victorious attacking nations.
-   - To execute this action, as a king/general, place a non-white banner in the wilderness near the town: 
+   - As king or general whose nation has won a siege, place a non-white banner in the wilderness near the town: 
      - This action will invade the town, setting the victorious nation to be its occupier.
    - The occupied town remains a full part of the home nation, with the exception of the following items:
      - On the *Dynmap*, the town colour is that of the occupier.
