@@ -67,8 +67,9 @@ number battle points the enemy earned from capping the banner.
    - The loser's Battle Points are lost.
    - The Siege Balance is capped on either end, at -20,000 and +20,000. (***0.7.8+***)
 * :fireworks: Win Siege: 
-  - When the siege ends, if the Siege Balance is greater than zero, the attacker wins.
-  - When the siege ends, if the Siege Balance is zero or less, the defender wins.
+  - When the siege ends, the winner is declared:
+    - If the Siege Balance is greater than zero, the attacker wins.
+    - If the Siege Balance is zero or less, the defender wins.
   - After the siege ends, the besieged town receives **Siege Immunity**, for x3 times the duration of the siege:
     - This immunity protects the town from further attacks.
   - After the siege ends, the besieged town also receives **Revolt Immunity** for 75% the duration of the Siege Immunity:
