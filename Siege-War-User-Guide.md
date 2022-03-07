@@ -33,9 +33,6 @@
 * :timer_clock: Wait for a **Battle Session** to begin:
   - A Battle Session must be active for players to gain **Battle Points**.
   - Battle Sessions start every hour, at 10 past the hour (***0.7.4+***), and each one lasts 50 minutes.
-* :no_pedestrians: Disappear from *Dynmap*:
-  - Once you enter the Siege-Zone, or the besieged town, you will disappear from the *Dynmap*.
-  - This feature called **Map Hiding**. Use it to your advantage, by executing military tactics (*ambushes etc.*) against your opponents.
 * :100: Capture Banner: 
     - As a **Official Siege Participant** (*a military-ranked member of one of the teams*), walk into the **Banner Capture Zone** (a 16 block radius around the Siege-Banner). A **Banner Capture Session** will start. 
     - Remain alive for 7 minutes, then you will Capture the Banner for your team, and will be added to the **Banner Control List**.
