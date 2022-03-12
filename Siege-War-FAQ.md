@@ -72,7 +72,7 @@
 **Q.** How do I allow players on my server to have a **complete opt-out** from the war system ?
 <br>**A.** 
   - Edit your config.yml file, and change `towny_influence_radius` to 0
-  - Now when towns go peaceful, they can no longer be subverted
+  - Now when towns go neutral, they can no longer be subverted
 - **WARNING**
   - This configuration may "split" your server community into two (fighters vs non-fighers) by limiting their interactions.
   - Also it will make world domination effectively impossible, denying that opportunity for would be conquerors.
