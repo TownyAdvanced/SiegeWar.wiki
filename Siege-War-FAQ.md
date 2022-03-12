@@ -75,7 +75,7 @@
   - Now when towns go neutral, they can no longer be subverted
 - **WARNING**
   - This configuration may "split" your server community into two (fighters vs non-fighers) by limiting their interactions.
-  - Also it will make world domination effectively impossible, denying that opportunity for would be conquerors.
+  - Also it will make full regional and world domination impossible, denying that opportunity for would be conquerors.
 ***
 **Q.** Non-official siege participants are trolling in the siege zone. What do I do ?
 <br>**A.** Options:
