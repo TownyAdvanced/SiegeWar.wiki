@@ -42,16 +42,16 @@
 * :100: Kill Enemy Players:
     - As a soldier in the Siege-Zone, kill an enemy Official Siege Participant of military rank, for a reward of 150 Battle Points.
     - Official Siege Participants who die, keep their inventory/levels, but weapon/armour/tool durability, and levels, are all reduced by 20%.
-* :european_castle: :ladder: :100: Breach Walls (***0.7.7+***):
-  - Let **Breach Points** be Generated:
+* :european_castle: :ladder: :100: Breach Walls (***0.7.11+***):
+  - Enter the besieged town to claim the **Wall Breach Bonus**:
+    - As a soldier from the hostile-to-town team, get to the homeblock of the besieged town. Your team will get an instant Wall Breach Bonus of 250 Battle Points.
+  - If the town is inconveniencing you with fortifications, let **Breach Points** be Generated:
     - Breach Points are generated automatically when the town-friendly team has Banner Control, at a rate-per-minute of: 0.01 x num-town-blocks x BC-list-size.
     - Breach Points go into a pool which is shared by the town-hostile-team. Max pool size is 40.  
-  - Defeat the block-defences of the town:
+  - Defeat the town's fortifications:
     - As a king/general/engineer on the town-hostile side, build siege equipment (wooden planks & ladders) inside the besieged town. Cost: 5 B.P. / Block.
     - As a king/general/engineer on the town-hostile side, break blocks inside the besieged town (except containers or beacons). Cost: 12 B.P. / Block.
-  - Get the **Wall Breach Bonus**:
-    - As a soldier from the hostile-to-town team, first cap the banner, then get to the homeblock of the besieged town. Your team will get an instant Wall Breach Bonus of 250 Battle Points.
-  - Use Cannons (requires the [*Cannons*](https://www.spigotmc.org/resources/cannons.56764/) plugin) to support the attack:
+  - Enhance your attack with Cannons (requires the [*Cannons*](https://www.spigotmc.org/resources/cannons.56764/) plugin):
     - As a king/general/gunner/guard on the town-friendly side, if you fire a cannon in the Siege-Zone, 0.07 B.P. x num-town-blocks will be generated.
     - As a king/general/gunner on the town-hostile side, if you fire a cannon against the town, blocks can be destroyed, at a cost of 2 B.P. /Block.
 * :1st_place_medal: Win Battle: 
