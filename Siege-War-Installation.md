@@ -40,6 +40,5 @@
      - Integrates with the Wall Breaching feature, to allow cannons to be used against Towns.
    - Knockback Nerfing 
      - To prevent extensive trap-warfare, it is recommended to find a plugin to nerf knockback effects, so players cannot be easily knocked into traps.
-   - Respawn protection 
-     - To prevent players being 'spawn killed' during sieges, it is recommended to find a plugin which adds some respawn protection (e.g. temporary damage immunity after respawn).
+
     
