@@ -33,12 +33,12 @@
 * :timer_clock: Wait for a **Battle Session** to begin:
   - A Battle Session must be active for players to gain **Battle Points**.
   - Battle Sessions start every hour, at 10 past the hour (***0.7.4+***), and each one lasts 50 minutes.
+  - Each player is limited in how many Battle Sessions they can participate in each day: 3 on Weekdays, 6 on Weekend-days. (***0.7.12***)
 * :100: Capture Banner: 
     - As a **Official Siege Participant** (*a military-ranked member of one of the teams*), walk into the **Banner Capture Zone** (a 16 block radius around the Siege-Banner). A **Banner Capture Session** will start. 
     - Remain alive for 7 minutes, then you will Capture the Banner for your team, and will be added to the **Banner Control List**.
     - Your team will automatically get 30 Battle Points each minute for each player on the Banner Control List. 
     - If a team steals battle control from the enemy team, this is called a **Banner Control Reversal**, and the reversing team has their base timed-point-generation rate multiplied 3. (***0.7.10***)
-    - Each player is limited in how many times/day they can capture the banner: In 5 Battle Sessions on weekend-days, and in 2 on week-days (***0.7.4+***)
 * :100: Kill Enemy Players:
     - As a soldier in the Siege-Zone, kill an enemy Official Siege Participant of military rank, for a reward of 150 Battle Points.
     - Official Siege Participants who die, keep their inventory/levels, but weapon/armour/tool durability, and levels, are all reduced by 20%.
