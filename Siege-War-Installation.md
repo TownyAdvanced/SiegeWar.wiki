@@ -2,9 +2,11 @@
 2. Download the *SiegeWar* plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
 3. Restart server.
 4. Run `/swa install` (***0.7.8+***). 
-   - This command will setup *Towny* with the required/recommended configs/perms. (*e.g. Military Roles, Ruins, Bankruptcy, etc.*)
-5. Visit each world you want Sieges to happen in and use the `/tw toggle warallowed on` command. Use the same command with the `off` command argument to disabled sieging if desired.
-6. Make OPTIONAL permission changes:
+   - This command will setup *Towny* with the required/recommended configs/perms. 
+   - e.g. *Military Roles, Ruins, Bankruptcy, etc.*
+5. Visit each world you want Sieges to happen in and use the `/tw toggle warallowed on` command. 
+   - Use the same command with the `off` command argument to disabled sieging if desired.
+6. Make ***optional*** permission changes:
    - Using permissions plugin, add these for server staff:
    ```
    - siegewar.immune.to.war.nausea
