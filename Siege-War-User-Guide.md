@@ -9,13 +9,13 @@
 ## :shield: Assigning Military Ranks
 * :point_right: Before players go to war, kings/mayors must assign military ranks.
 * :guard: Nation Ranks:
-  * **Private, Sergeant, Lieutenant, Captain, Major, Colonel,  (*new roles*)** - Can gain battle points, and keeps inventory/levels (*with degrade*) when killed in Siege-Zones.
+  * **Private, Sergeant, Lieutenant, Captain, Major, Colonel,  (*new roles*)** - Can gain battle points, and keeps inventory/levels (*with degrade*) when killed in any Siege-Zone.
   * **Engineer (*new role*)** (***0.7.7+***) - Can use block/place operations against enemy towns during sieges.
   * **Gunner (*new role*)** (***0.7.7+***) - Can use cannons against enemy towns during sieges
   * **General (*new role*)** - Can do everything the above ranks can, plus can assign nation military ranks, start/abandon/surrender sieges, and plunder/invade after victory.
   * **King** - Same permissions as General
 * :guard: Town Ranks:
-  * **Guard (*new role*)** - Can gain battle points, use cannons in defence of the town, and keeps inventory/levels (*with degrade*) when killed in Siege-Zones.
+  * **Guard (*new role*)** - Can gain battle points, use cannons in defence of the town, and keeps inventory/levels (*with degrade*) when killed in defence of the town.
   * **Sheriff** - Same permissions as guard , plus can assign town military ranks.
   * **Mayor** - Same permissions as Sheriff, plus can start revolts, and surrender town defences.
 
