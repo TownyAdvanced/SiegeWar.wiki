@@ -27,7 +27,7 @@
   - :moneybag: The nation deposits $20/plot into a **War Chest**:   
     - This money will be automatically recovered later, by the eventual winner of the siege.
   - :crossed_swords: PVP is force-enabled in a 300 block radius around the Siege Banner (the **Siege Zone**) (***0.7.9+***). 
-  - :tent: If enabled, complete the **SiegeCamp Minigame:** Score 50 points over the 10 minute SiegeCamp session, to successfully begin the Siege.
+  - :tent: If enabled, complete the **SiegeAssembly Minigame:** Score 50 points over 10 minutes, to successfully begin the Siege.
 
 ## :crossed_swords: Fighting A Siege
 * :timer_clock: Wait for a **Battle Session** to begin:
