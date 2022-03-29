@@ -171,7 +171,6 @@
 1. If traps/pits become a problem at the SiegeZone:
    - Use a 3rd party plugin to nerf knockback.   
    - Enable the `war.siege.switches.trap_warfare_mitigation_enabled` config.
-   - Enable the `war.siege.wall_breaching.enabled` config.
 2. Add the following rules for players:
 ```
   - No extensive griefing of the siege zone. Only moderate-size functional military constructions are allowed in the Siege-Zone (towers, ladders, ramps, traps tunnels etc.)
