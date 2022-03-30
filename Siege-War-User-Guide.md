@@ -9,15 +9,15 @@
 ## :shield: Assigning Military Ranks
 * :point_right: Before players go to war, kings/mayors must assign military ranks.
 * :guard: Nation Ranks:
-  * **Private, Sergeant, Lieutenant, Captain, Major, Colonel,  (*new roles*)** - Can gain battle points, and keeps inventory/levels (*with degrade*) when killed in Siege-Zones.
-  * **Engineer (*new role*)** (***0.7.7+***) - Can use block/place operations against enemy towns during sieges.
-  * **Gunner (*new role*)** (***0.7.7+***) - Can use cannons against enemy towns during sieges
+  * **Private, Sergeant, Lieutenant, Captain, Major, Colonel,  (*new roles*)** - Can gain Battle Points.
+  * **Engineer (*new role*)** (***0.7.7+***) - Can gain Battle Points, and can also use block/place operations against enemy towns during sieges.
+  * **Gunner (*new role*)** (***0.7.7+***) - Can gain Battle Points, and can also use cannons against enemy towns during sieges
   * **General (*new role*)** - Can do everything the above ranks can, plus can assign nation military ranks, start/abandon/surrender sieges, and plunder/invade after victory.
   * **King** - Same permissions as General
 * :guard: Town Ranks:
-  * **Guard (*new role*)** - Can gain battle points, use cannons in defence of the town, and keeps inventory/levels (*with degrade*) when killed in defence of the town.
-  * **Sheriff** - Same permissions as guard , plus can assign town military ranks.
-  * **Mayor** - Same permissions as Sheriff, plus can start revolts, and surrender town defences.
+  * **Guard (*new role*)** - Can gain battle points, and use cannons in defence of the town.
+  * **Sheriff** - As above, plus can assign town military ranks.
+  * **Mayor** - As above, plus can start revolts, and surrender town defences.
 
 ## :fire: Starting A Siege
   - :triangular_flag_on_post: As a nation king or general, place a non-white banner (the **Siege Banner**) in the wilderness close to a town:
@@ -41,7 +41,6 @@
     - If a team steals battle control from the enemy team, this is called a **Banner Control Reversal**, and the reversing team has their base timed-point-generation rate multiplied 3. (***0.7.10***)
 * :100: Kill Enemy Players:
     - As a soldier in the Siege-Zone, kill an enemy Official Siege Participant of military rank, for a reward of 150 Battle Points.
-    - Official Siege Participants who die, keep their inventory/levels, but weapon/armour/tool durability, and levels, are all reduced by 20%.
 * :european_castle: :ladder: :100: Breach Walls (***0.7.11+***):
   - Enter the besieged town to claim the **Wall Breach Bonus**:
     - As a soldier from the hostile-to-town team, get to the homeblock of the besieged town. Your team will get an instant Wall Breach Bonus of 250 Battle Points.
