@@ -24,7 +24,7 @@
 7. Run `/ta reload all`.
 8. Run `/swa reload all`.
 9. Install Supporting Plugins:
-   - [*TownyCombat](https://github.com/TownyAdvanced/TownyCombat)
+   - [*TownyCombat*](https://github.com/TownyAdvanced/TownyCombat)
      - This plugin provides essential low level battle/pvp features which SW needs to work properly. Install it.
    - [*Dynmap*](https://www.spigotmc.org/resources/dynmap.274/)
      - Little :fire: icons appear on the map, at the position of each Siege Banner. 
