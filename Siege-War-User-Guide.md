@@ -41,7 +41,7 @@
     - Each player is limited in how many Battle Sessions they can cap-at each day: 3 on Weekdays, 6 on Weekend-days. (***0.7.12***)
 * :100: Kill Enemy Players:
     - As a soldier in the Siege-Zone, kill an enemy Official Siege Participant of military rank, for a reward of 150 Battle Points.
-* :european_castle: :ladder: :100: Breach Walls (***0.7.11+***):
+* :european_castle: :climbing_man: :100: Breach Walls (***0.7.11+***):
   - Enter the besieged town to claim the **Wall Breach Bonus**:
     - As a soldier from the hostile-to-town team, get to the homeblock of the besieged town. Your team will get an instant Wall Breach Bonus of 250 Battle Points.
   - If the town is inconveniencing you with fortifications, let **Breach Points** be Generated:
