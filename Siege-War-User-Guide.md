@@ -55,8 +55,8 @@
     - As a king/general/gunner on the town-hostile side, if you fire a cannon against the town, blocks can be destroyed, at a cost of 2 B.P. /Block.
 * :1st_place_medal: Win Battle: 
    - When the Battle Session ends:
-     - The team with the best Battle Points score is declared the battle-winner, and their Battle Points are applied to the **Siege Balance**.
-     - The losing team's Battle Points are lost.
+     - The team with the best Battle Points score is declared the battle-winner.
+     - Both teams get their battle points applied to the **Siege Balance**.
    - The Siege Balance is capped on either end, at -20,000 and +20,000. (***0.7.8+***)
 * :fireworks: Win Siege: 
   - When the siege ends:
