@@ -17,10 +17,6 @@
    - towny.command.nation.set.capitol
    - towny.command.nation.set.king
    ```    
-   - To allow players to passively observe sieges without interfering (*suitable for battlefield reporters/streamers etc.*), give them this permission:
-   ```
-   - siegewar.battlefield.observer
-   ```
 7. Run `/ta reload all`.
 8. Run `/swa reload all`.
 9. Install Supporting Plugins:
