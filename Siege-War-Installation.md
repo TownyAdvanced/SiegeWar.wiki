@@ -38,9 +38,4 @@
    - [*TownyResources*](https://github.com/TownyAdvanced/TownyResources)
      - *TownyResources* is an important supporting plugin for *SiegeWar*, because it provides a non-toxic, strategic reason for players to start wars.
      - It does this by giving every town a set of automatically-generated resources, 50% of which are received by the owner/occupier nation as tax/tribute.
-   - [*Cannons*](https://www.spigotmc.org/resources/cannons.56764/)
-     - Integrates with the Wall Breaching feature, to allow cannons to be used against Towns.
-   - Knockback Nerfing 
-     - To prevent extensive trap-warfare, it is recommended to find a plugin to nerf knockback effects, so players cannot be easily knocked into traps.
-
     
