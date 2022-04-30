@@ -134,8 +134,8 @@
 
 ## :keyboard: Admin Commands
 * Reload the SiegeWar config & language files - `/swa reload`.
-* Set siege immunities - `/swa siegeimmuity [alltowns/nation/town] ...`
-* Set revolt immunities - `/swa revoltimmuity [alltowns/nation/town] ...`
+* Set siege immunities - `/swa siegeimmunity [alltowns/nation/town] ...`
+* Set revolt immunities - `/swa revoltimmunity [alltowns/nation/town] ...`
 * End a siege (Siege ends, and winner is decided by current Siege Balance) - `/swa siege [town name] end`.
 * Remove a siege (Siege is removed with no winner) - `/swa siege [town_name] remove`
 * Set Siege Balance - `/swa siege [town name] setbalance [balance]`.
