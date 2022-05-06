@@ -1,4 +1,4 @@
-## :information_source: Introduction
+## :information_source: Overview
 * :fire: In *SiegeWar*, wars are decided by **Sieges**:
   * A siege is a 3-day "King Of The Hill" battle, which takes place outside a town.
 * :crossed_swords: Each siege has 2 opposing teams:
@@ -6,7 +6,7 @@
   * **Defenders**: Usually a defending town + its nation + its allies.
 * :game_die: Depending on which team wins the siege, **Plunder** and/or **Invasion** of the town may be possible.
 
-## :shield: Assigning Military Ranks
+## :shield: Assign Military Ranks
 * :point_right: Before players go to war, kings/mayors must assign military ranks.
 * :guard: Nation Ranks:
   * **Private, Sergeant, Lieutenant, Captain, Major, Colonel,  (*new roles*)** - Can gain Battle Points.
@@ -19,7 +19,7 @@
   * **Sheriff** - As above, plus can assign town military ranks.
   * **Mayor** - As above, plus can start revolts, and surrender town defences.
 
-## :fire: Starting A Siege
+## :fire: Start a Siege
   - :triangular_flag_on_post: As a nation king or general, place a non-white banner (the **Siege Banner**) in the wilderness close to a town:
     - This action will start a new siege at the town.
     - The **Siege Type** will be 'CONQUEST'. See the 'Invade Town' section below to learn about other Siege Types.
@@ -29,7 +29,7 @@
   - :crossed_swords: PVP is force-enabled in a 300 block radius around the Siege Banner (the **Siege Zone**) (***0.7.9+***). 
   - :tent: If enabled, complete the **SiegeAssembly Minigame:** Score 50 points over 10 minutes, to successfully begin the Siege.
 
-## :crossed_swords: Fighting A Siege
+## :crossed_swords: Fight a Siege
 * :timer_clock: Wait for a **Battle Session** to begin:
   - A Battle Session must be active for players to gain **Battle Points**.
   - Battle Sessions start every hour, at 10 past the hour (***0.7.4+***), and each one lasts 50 minutes.
@@ -56,7 +56,7 @@
 * :white_flag: Surrender defence: 
   - As a siege defender, you can place an all-white banner in the wilderness close the the town to surrender the defence.
 
-## :gift: Post-Siege Actions
+## :gift: Invade + Plunder
 * :moneybag: Plunder Town: 
    - As king or general whose nation has won a siege, place a chest in the wilderness close to the town.
    - This action will rob the town of $40/plot, and deposit it in the nation bank.
@@ -83,6 +83,18 @@
        - As a king/general from the occupying nation, place a non-white banner outside the town.
        - If the occupier wins, they can plunder and/or invade, and the revolt timer is reset.
        - If the occupier loses, the occupation is removed.
+
+## :earth_africa: Dominate the Server ***(0.7.15+)***
+* :muscle: Rise through the nation ranks:
+  - As a king, grow your nation until it becomes one of the top 7 nations on the server (*Enter `/n list` to see your current position*).
+* :trophy: Collect a **Global Domination Award**:
+  - If your nation becomes one of the top 7 nations on the server, it will be due for a Global Domination Award.
+  - These awards are granted every Saturday, on Towny-New-Day.
+  - Each award comes with money, and a few overpowered, non-repairable, magical items known as **Artefacts**.
+    - The money goes into your nation bank.
+    - The Artefacts are deposited into chests at your capital homeblock.
+    - Chests marked with "Artefacts" or "Artifacts" will be preferred.
+  - Higher placed nations receive more money and more+better Artefacts.
 
 ## :keyboard: Player Commands
 * :information_source: View Information:
