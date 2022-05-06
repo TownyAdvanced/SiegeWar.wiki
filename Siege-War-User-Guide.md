@@ -56,7 +56,7 @@
 * :white_flag: Surrender defence: 
   - As a siege defender, you can place an all-white banner in the wilderness close the the town to surrender the defence.
 
-## :gift: Invade + Plunder
+## :gift: Plunder + Invade
 * :moneybag: Plunder Town: 
    - As king or general whose nation has won a siege, place a chest in the wilderness close to the town.
    - This action will rob the town of $40/plot, and deposit it in the nation bank.
