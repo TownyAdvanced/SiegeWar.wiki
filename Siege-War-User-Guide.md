@@ -168,8 +168,8 @@
 
 ## :point_down: Moderator Guide 
 1. If traps/pits become a problem at the SiegeZone:
-   - Use a 3rd party plugin to nerf knockback.   
-   - Enable the `war.siege.switches.trap_warfare_mitigation_enabled` config.
+   - Ensure the `war.siege.switches.trap_warfare_mitigation_enabled` config is enabled.
+   - Nerf the effects of knockback using [TownyCombat](https://github.com/TownyAdvanced/TownyCombat).
 2. Add the following rules for players:
   - :scroll: No extensive griefing of the siege zone. Only moderate-size functional military constructions are allowed in the Siege-Zone (towers, ladders, ramps, traps tunnels etc.)
   - :scroll: No surrounding of towns with other towns.
