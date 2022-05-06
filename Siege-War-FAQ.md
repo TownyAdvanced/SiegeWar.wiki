@@ -31,43 +31,8 @@
   - The occupiers, sometimes being young and foolish, may demand to raze the town to the ground, extract even more money, and so forth.
   - Server owners, however, need to understand that the defeated players are important for server sustainability. Taking even more money from them via occupation taxes is not going to help create a vibrant geopolitics. Rather, required grinding will suck up more time for these defeated players, giving them less ability to rebuild their strength. Some may give up on war altogether and switch to Neutral.
 - Alternatives:
-  - The *TownyResources* plugin (see install guide) is recommended, as it gives occupier a tax of material goods, while ensuring occupied towns don't have to grind anything extra for mandatory upkeep money.
-***
-**Q.** Why do players disappear from the dynmap when they are in the wilderness or besieged-towns ?
-<br>**A.** This effect is caused by the `map_hiding` config setting, for these reasons:
-2. Without Map-Hiding, a wide variety of normal stealth tactics are impossible, such as secret marches, unexpected reinforcements, and large-scale ambushes.
-3. Without Map-Hiding, the fear and tension natural to war are reduced, as when a players sees the dynmap is clear, they can be confident that no large enemy force is nearby.
-4. Without Map-Hiding, server immersion is reduced, with player attention drawn from the visual experience of the gameworld, and focused instead on the dynmap website.
-5. Map-hiding does makes navigation slightly more difficult, because of course the player cannot see their own position on the dynmap at all times. However this problem is heavily mitigated, because the player can still navigate effectively using multiple methods:
-   - Always see position on dynmap while in any non-besieged town.
-   - Press F3, get the XYZ information, and compare it to the dynmap.
-   - Observe nearby visible landmarks, and compare them to the dynmap.
-   - Use native minecraft maps, where the player position is visually marked.
-   - Use a client minimap (if allowed).
-***
-**Q.** Why do players in sieges keep equipment when they die ?
-<br>**A.** This effect is caused by the `keep_inventory_on_siege_death` config setting, for these reasons:
-1. **Allows "Casual Players" To have A good experience:** 
-   - Combat-equipment is a critical asset on most Minecraft-War servers (*especially Netherite/Diamond God-Sets*).
-   - Casual players find it difficult to acquire essential equipment (*e.g. God-Sets + many potions*).
-   - Casual players die quickly in PVP combat.
-   - Therefore, in servers without the keep-inventory-with-degrade feature:
-     - Many armies refuse to allow casual players into direct combat for their own team, because:
-       - If the player is equipped by the army, that equipment will soon be lost by the team, and gained by the enemy.
-       - If the player brings their own equipment, that equipment will soon be gained by the enemy.
-       - If the player brings no equipment, that player will die very quickly and incur a siege-point loss.
-     - Some armies sometimes allow casual players in indirect roles e.g. carrying potions.
-     - Many casual players refuse to enter the war system under these conditions, because their involvement is highly limited, and simply not as much fun as other combat games where they can fight straight away (_e.g. COD_).
-2. **Avoids a Quick Server Reset:**
-   - The Minecraft playerbase is quite young, and anecdotally, we see that:
-     - Nations rarely surrender a siege, even when it would be sensible for their long-term prospects to do so.
-     - Rather, nations often keep fighting a siege until they can no longer fight.
-   - Therefore, in servers without this feature:
-     - The two opposing siege-teams keep fighting until the losing team transfers all its god sets to the winning team (via deaths).
-     - The winning team ends up with more equipment than it started with.
-     - This extra equipment helps the winning team win its next siege, giving it even more equipment and even better chance to win again. Rinse & Repeat.
-     - Therefore, large teams skilled in PVP often "snowball", until they have large stores of god-sets, while opposing teams find themselves with vastly fewer sets, and with no chance at all to resist resist effectively.
-     - Therefore, like Factions, a few months after such a server starts, a "winner" nation or coalition often emerges, initiating a period of geopolitical staleness which is unacceptable to the playerbase, and a reset is usually executed to avoid server decline. 
+  - The top alternative is the **Global Domination Rewards** feature, where the server generates money and magical artefacts, and grant them to the top nations.
+  - The *TownyResources* plugin (see install guide) gives occupier a tax of material goods, but be aware that sometimes these goods are not so valuable, which won't be fixed until TR adds demand.
 ***
 **Q.** How do I allow players on my server to have a **complete opt-out** from the war system ?
 <br>**A.** 
@@ -78,20 +43,18 @@
   - Also it will make full regional and world domination impossible, denying that opportunity for would be conquerors.
 ***
 **Q.** Non-official siege participants are trolling in the siege zone. What do I do ?
-<br>**A.** Options:
-1. Ensure the `keep_inventory_on_siege_death` setting is set to true
-   - This setting strongly discourages non-ranked players in the siege zone, because unlike soldiers, such participants take a huge hit on death by losing their inventory
-2. Consider setting the `punish_non_siege_participants_in_siege_zone` to true.
-   - WARNING: Be aware that severe restrictions on non-official participants will punish certain legitimate types of siege participants, such as nomads who want to help one side, non-nation town members, mercenaries, secret allies, battlefield reporters, and explorers/traders/builders who just happen to be passing through the area
+<br>**A.** 
+- Leave the `punish_non_siege_participants_in_siege_zone` to true.
+  - WARNING: Be aware that restrictions on non-official participants will punish certain legitimate types of siege participants, such as nomads who want to help one side, non-nation town members, mercenaries, secret allies, battlefield reporters, and explorers/traders/builders who just happen to be passing through the area
 ***
 **Q**. A handful of large nations are starting to dominate my server. What can I do ?
 <br>**A.** Options (combine for best effect):
-- Ensure `keep_inventory_on_siege_death` is true (otherwise large nations usually snowball).
+- Ensure keep-inventory is enabled in TownyCombat (otherwise large nations usually snowball).
 - Reduce the `siege_balance_cap`. This will benefit smaller nations.
 - Ensure the `banner_control_reversal_bonus` is enabled
 - Increase the modifier for that feature
 - Consider enabling the counterrattack booster feature.
-- Ensure `map_hiding` is enabled and set to `AUTOMATIC` (enables stealth for all, which benefits smaller nations more).
+- Enable `map_hiding` in TownyCombat and set to `AUTOMATIC` (enables stealth for all, which benefits smaller nations more).
 - Educate small nations on basic military tactics
    - If an opponent is stronger in overall numbers and skill, then it is not smart to take them on in a 1:1 direct battle.
    - Instead, a smaller nation should:
@@ -102,32 +65,34 @@
 ***
 **Q.** Players are griefing the siegezone. What can I do ?
 <br>**A.** Options: 
-1. Ensure that the following configs are enabled. These configs will automatically prevent obsidian and cobble monsters:
+1. Enable the anti-trap-warfare mitigation
+2. Ensure that the following configs are enabled. These configs will automatically prevent obsidian and cobble monsters:
  `war.siege.zone_block_placement_restrictions.enabled`
    `war.siege.zone_bucket_usage_restrictions.enabled`
-
-2. Apply moderation, and create a rule(s) for siegezone changes e.g.
+3. Apply moderation, and create a rule(s) for siegezone changes e.g.
        "No major terraforming is allowed at the siegezone." 
        "Only small forts, ramps and barriers are allowed."
 ***
 **Q.** Some large towns believe that war costs (like plunder) are meaningless for them because they are so rich. What can I do ?
-<br>**A.** Enable the following setting: 'extra_money_percentage_per_town_level'
+<br>**A1.** Ensure the Global Domination Rewards are enabled
+<br>**A2.** Enable the following setting: 'extra_money_percentage_per_town_level'
    This setting increases all siege moneys by a configured percentage for each town level.
    Thus large towns will pay proportionally more, restoring the relevance of war costs to them.
 ***
 **Q.** The server is getting very toxic, with too much aggression and smack-talk. What can I do ?
 <br>**A.** Options: 
-1. Reduce the costs of war. Games with low failure costs (such as chess), tend to be a lot less toxic, compared games where weeks of work can be lost due to a single death or battle loss.
+1. Ensure the Global Domination Rewards are enabled
+2. Reduce the costs of war. Games with low failure costs (such as chess), tend to be a lot less toxic, compared games where weeks of work can be lost due to a single death or battle loss.
    - Enable the keep_inventory_on_siege_death config. (so that a death does not mean a god kit gone)
    - Ensure the equipment degrade-on-death is around 20%. (too low and battles drag on too long, too high and each death is too costly)
    - Keep plunder to 15% or less of the town bank. 
-2. Reduce the amount of fighting people are doing by  
+3. Reduce the amount of fighting people are doing by  
    - Scheduling fewer battle sessions
    - Scheduling longer battle sessions
    - Scheduling longer break times
    - Reducing the daily-player-battle-sessions limits (e.g. set to 1 per weekday, and 3 per weekend)
-3. Reduce the number of sieges allowed per nation,
-4. Increase the siege-immunity-time-modifier.
+4. Reduce the number of sieges allowed per nation,
+5. Increase the siege-immunity-time-modifier.
 ***
 **Q.** I am concerned the plunder money steal will create toxicity. Will it create a more relaxed server experience if I disable it?.
 <br>**A.** No. If you disable it, it will more likely create a LESS relaxed server experience. Reasons:
