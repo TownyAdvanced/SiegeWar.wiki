@@ -69,7 +69,7 @@
      - Any Towny Influence the town emits, is for the occupier. (This relates to nearby Peaceful Towns).
      - 50% of Town Resources go to the occupier, if [Towny Resources](https://github.com/TownyAdvanced/TownyResources) is installed.       
 
-## :statue_of_liberty: Escape Occupation (*Options for Occupied Towns*)
+## :statue_of_liberty: Escape Occupation
    - :farmer: As the mayor of an occupied town, free yourself via a **Revolt Siege**:
        - Place a non-white banner outside the town. 
        - If the town wins, the occupation will be removed.
