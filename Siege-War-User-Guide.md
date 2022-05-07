@@ -70,7 +70,8 @@
      - 50% of Town Resources go to the occupier, if [Towny Resources](https://github.com/TownyAdvanced/TownyResources) is installed.       
 
 ## :statue_of_liberty: Escape Occupation
-   - :farmer: As the mayor of an occupied town, free yourself via a **Revolt Siege**:
+   - :point_right: As the mayor of a town which has been defeated in a siege and invaded, you have a few options.
+   - :farmer: Free yourself via a **Revolt Siege**:
        - Place a non-white banner outside the town. 
        - If the town wins, the occupation will be removed.
        - If the town loses, the occupier can plunder.
@@ -84,7 +85,7 @@
        - If the occupier wins, they can plunder and/or invade, and the revolt timer is reset.
        - If the occupier loses, the occupation is removed.
    - :peace_symbol: Go **Neutral**
-       - As described in the **Player Commands** section below, the town can go Neutral.
+       - As described in the **Player Commands** section below, you can take the town Neutral.
        - In this way, it may escape occupation.
        - *WARNING*: If the town ever switches back to non-neutral, it will get automatically reoccupied by the original occupier.
 
