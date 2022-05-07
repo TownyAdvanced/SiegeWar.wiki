@@ -86,7 +86,7 @@
 
 ## :earth_africa: Dominate the Server ***(0.7.15+)***
 * :muscle: Rise through the nation ranks:
-  - As a king, grow your nation until it becomes one of the top 7 nations on the server (*Enter `/n list` to see your current position*).
+  - As a king, grow your nation until it becomes one of the top 7 nations on the server (*Use `/n list` to see current position*).
 * :medal_sports: Collect a **Global Domination Award**:
   - If your nation becomes one of the top 7 nations on the server, it will be due for a Global Domination Award.
   - These awards are granted every Saturday, on Towny-New-Day.
