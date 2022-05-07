@@ -1,7 +1,7 @@
 ## :information_source: Overview
 * :fire: In *SiegeWar*, wars are decided by **Sieges**:
   * A siege is a 3-day "King Of The Hill" battle, which takes place outside a town.
-* :crossed_swords: Each siege has 2 opposing teams:
+* :men_wrestling: Each siege has 2 opposing teams:
   * **Attackers**: Usually an attacking nation + its allies
   * **Defenders**: Usually a defending town + its nation + its allies.
 * :game_die: Depending on which team wins the siege, **Plunder** and/or **Invasion** of the town may be possible.
@@ -26,7 +26,7 @@
     - Each nation can have a maximum of 3 offensive sieges at any one time.
   - :moneybag: The nation deposits $20/plot into a **War Chest**:   
     - This money will be automatically recovered later, by the eventual winner of the siege.
-  - :crossed_swords: PVP is force-enabled in a 300 block radius around the Siege Banner (the **Siege Zone**) (***0.7.9+***). 
+  - :person_fencing: PVP is force-enabled in a 300 block radius around the Siege Banner (the **Siege Zone**) (***0.7.9+***). 
   - :tent: If enabled, complete the **SiegeAssembly Minigame:** Score 50 points over 10 minutes, to successfully begin the Siege.
 
 ## :crossed_swords: Fight a Siege
@@ -41,7 +41,7 @@
     - Each player is limited in how many Battle Sessions they can cap-at each day: 3 on Weekdays, 6 on Weekend-days. (***0.7.12***)
 * :100: Kill Enemy Players:
     - As a soldier in the Siege-Zone, kill an enemy Official Siege Participant of military rank, for a reward of 150 Battle Points.
-* :1st_place_medal: Win Battle: 
+* :gorilla: Win Battle: 
    - When the Battle Session ends:
      - The team with the best Battle Points score is declared the battle-winner.
      - Both teams get their battle points applied to the **Siege Balance**.
