@@ -87,7 +87,7 @@
 ## :earth_africa: Dominate the Server ***(0.7.15+)***
 * :muscle: Rise through the nation ranks:
   - As a king, grow your nation until it becomes one of the top 7 nations on the server (*Enter `/n list` to see your current position*).
-* :trophy: Collect a **Global Domination Award**:
+* :medal_sports: Collect a **Global Domination Award**:
   - If your nation becomes one of the top 7 nations on the server, it will be due for a Global Domination Award.
   - These awards are granted every Saturday, on Towny-New-Day.
   - Each award comes with money, and a few overpowered, non-repairable, magical items known as **Artefacts**.
