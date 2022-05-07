@@ -1,5 +1,5 @@
 ## :information_source: Overview
-* :fire: In *SiegeWar*, wars are decided by **Sieges**:
+* :crossed_swords: In *SiegeWar*, wars are decided by **Sieges**:
   * A siege is a 3-day "King Of The Hill" battle, which takes place outside a town.
 * :men_wrestling: Each siege has 2 opposing teams:
   * **Attackers**: Usually an attacking nation + its allies
