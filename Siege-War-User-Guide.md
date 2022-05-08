@@ -1,5 +1,5 @@
 ## :information_source: Overview
-* :bulb: In *SiegeWar*, the primary reason for wars is geopolitical domination.
+* :bulb: In *SiegeWar*, the main reason for wars is geopolitical domination.
   * The top 7 nations receive awards of money and Artefacts.
 * :crossed_swords: Wars are decided by **Sieges**:
   * A siege is a 3-day "King Of The Hill" battle, which takes place outside a town.
