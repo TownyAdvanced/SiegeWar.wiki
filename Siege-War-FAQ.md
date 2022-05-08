@@ -50,6 +50,7 @@
 **Q**. A handful of large nations are starting to dominate my server. What can I do ?
 <br>**A.** Options (combine for best effect):
 - Ensure keep-inventory is enabled in TownyCombat (otherwise large nations usually snowball).
+- Configure the Global Domination Awards, maybe to give less stuff to those at the top, and/or more to those in lower positions. Also consider increasing the number of nations which get awards (e.g 1-10).
 - Reduce the `siege_balance_cap`. This will benefit smaller nations.
 - Ensure the `banner_control_reversal_bonus` is enabled
 - Increase the modifier for that feature
