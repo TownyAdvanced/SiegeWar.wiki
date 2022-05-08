@@ -1,5 +1,7 @@
 ## :information_source: Overview
-* :crossed_swords: In *SiegeWar*, wars are decided by **Sieges**:
+* :bulb: In *SiegeWar*, the primary reason for wars is geopolitical domination.
+  * The top 7 nations will be awarded with money and artefacts.
+* :crossed_swords: Wars are decided by **Sieges**:
   * A siege is a 3-day "King Of The Hill" battle, which takes place outside a town.
 * :men_wrestling: Each siege has 2 opposing teams:
   * **Attackers**: Usually an attacking nation + its allies
@@ -7,11 +9,11 @@
 * :game_die: Depending on which team wins the siege, **Plunder** and/or **Invasion** of the town may be possible.
 
 ## :earth_africa: Plan for a Global Domination Award ***(0.7.15+)***
-* :bulb: This is the reason ***why*** you siege.
 * :muscle: Rise through the nation ranks:
-  - As a king, when you conquer and invade a town via a Siege, that town is counted as part of your nation for the purposes of these awards.
-* :medal_sports: Collect a **Global Domination Award**:
-  - If your nation becomes one of the top 7 nations on the server (see `/n list`), it will be due for a Global Domination Award.
+  - As a king, if you conquer and invade a town via a Siege, that town is counted as part of your nation for the purposes of these awards.
+* :crown: Become one of the top 7 nations on the server:
+  - If your nation achieves this objective (*use `/n list` to check*), it will be due for a **Global Domination Award**.
+* :medal_sports: Collect a Global Domination Award:
   - These awards are granted every Saturday, on Towny-New-Day.
   - Each award comes with money, and a few overpowered, non-repairable, magical items known as **Artefacts**.
     - The money goes into your nation bank.
@@ -131,24 +133,24 @@
       - Residents cannot receive nation-military ranks. 
       - Residents are afflicted by war sickness if they enter a Siege-Zone. 
       - Town becomes vulnerable to being **Subverted** by nearby nations.
-    - *Player Actions*
-      - :peace_symbol: Subvert neutral Town.
-        - As a nation king or general, become the nation with the highest **Towny-Influence** in a 1500 radius of the target Neutral town.
-        - Towny influence is generated at a rate of 1 point for every townblock you own:
-          - Your Neutral towns do not contribute.
-          - Your sieged towns do not contribute.
-          - Your towns which are under foreign occupation, do not contribute.
-          - Foreign towns which are under your occupation, do contribute.
-        - Place a non-white banner outside the target Neutral town, which will instantly get Subverted and occupied by your nation.
-      - :peace_symbol: Peacefully Revolt
-        - As a mayor of an occupied neutral town, place a non-white banner outside the town.
-        - This action will succeed if the town occupier has zero Towny-Influence on the town.
-        - If the action succeeds, the neutral town **Peacefully Revolts** i.e. instant de-occupation.
 * :peace_symbol: Make Town Not-Neutral (***0.7.9+***):
   - `/t toggle neutral` - As a mayor, declare your town to be not-neutral. The not-neutral state will be confirmed in 5 days (2 if the town is new).
   - Effects:
     - Neutrality & all its effects will be removed.
     - Any occupier the town had, prior to turning neutral, will be restored.
+* :peace_symbol: Neutrality Related Actions (***0.7.9+***):
+  - Subvert neutral Town.
+    - As a nation king or general, become the nation with the highest **Towny-Influence** in a 1500 radius of the target Neutral town.
+    - Place a non-white banner outside the target Neutral town, which will instantly get Subverted and occupied by your nation.
+    - Note: Towny influence is generated at a rate of 1 point for every townblock you own:
+      - Your Neutral towns do not contribute.
+      - Your sieged towns do not contribute.
+      - Your towns which are under foreign occupation, do not contribute.
+      - Foreign towns which are under your occupation, do contribute.
+   - Peacefully Revolt
+     - As a mayor of an occupied neutral town, place a non-white banner outside the town.
+     - This action will succeed if the town occupier has zero Towny-Influence on the town.
+     - If the action succeeds, the neutral town **Peacefully Revolts** i.e. instant de-occupation.
 
 ## :keyboard: Admin Commands
 * Reload the SiegeWar config & language files - `/swa reload`.
