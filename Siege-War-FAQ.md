@@ -31,7 +31,7 @@
   - The occupiers, sometimes being young and foolish, may demand to raze the town to the ground, extract even more money, and so forth.
   - Server owners, however, need to understand that the defeated players are important for server sustainability. Taking even more money from them via occupation taxes is not going to help create a vibrant geopolitics. Rather, required grinding will suck up more time for these defeated players, giving them less ability to rebuild their strength. Some may give up on war altogether and switch to Neutral.
 - Alternatives:
-  - The top alternative is the **Global Domination Rewards** feature, where the server generates money and magical artefacts, and grant them to the top nations.
+  - The top alternative is the **Global Domination Rewards** feature, where the server generates money and magical artefacts, and grants them to the top nations.
   - The *TownyResources* plugin (see install guide) gives occupier a tax of material goods, but be aware that sometimes these goods are not so valuable, which won't be fixed until TR adds demand.
 ***
 **Q.** How do I allow players on my server to have a **complete opt-out** from the war system ?
@@ -44,7 +44,7 @@
 ***
 **Q.** Non-official siege participants are trolling in the siege zone. What do I do ?
 <br>**A.** 
-- Leave the `punish_non_siege_participants_in_siege_zone` to true.
+- Set `punish_non_siege_participants_in_siege_zone` to true.
   - WARNING: Be aware that restrictions on non-official participants will punish certain legitimate types of siege participants, such as nomads who want to help one side, non-nation town members, mercenaries, secret allies, battlefield reporters, and explorers/traders/builders who just happen to be passing through the area
 ***
 **Q**. A handful of large nations are starting to dominate my server. What can I do ?
@@ -107,12 +107,9 @@
 2. disable obsidian in siege zones (for easier trap destruction/escape)
 3. disable string in siege zones (for easier trap escape)
 4. disable fence gates in siege zones (for easier trap escape)
-5. disable knockback 1 and 2 on all swords and possibly on bows too (should be highly effective in reducing the instances of players getting knocked by opponents into traps)
+5. Use TownyCombat to reduce the effect of knockback.
 6. Allow enderpearl usage (for easier trap escape) ... consider a cooldown on each usage though
 7. Allow spawning out from enemy claims (so that escape from unattended traps is not impossible)
-***
-**Q.** Everyone is block-glitching these days. Doesn't this make walls useless?
-<br>**A.** No. Walls will slow enemy movements and help you control the battlefield, while also giving you an elevated firing position (for bows).
 ***
 **Q.** Can I add special protections for nation capitals ?
 <br>**A.** Yes.
