@@ -119,14 +119,3 @@
      - If the king is liked and respected, the attack might have the exact opposite effect as the attacker intended, bringing the entire nation and its allies together to defend (or later retake) the capital, and giving them a thirst for revenge.
      - If the king is disliked, then few may answer the call to arms, the battle may be lost, and this dynamic drives a pattern of King's generally working to maintain the loyalty of their subjects and allies.
 ***
-**Q.** (***0.7.7+***) Why does the Wall Breaching feature gives the town the CHOICE of being at risk of (*some*) destruction ?
-<br>**A.** To resolve this issue, ask this question: *Do you want to give towns a choice of being at risk ?*
-   - If NO: Then towns can be destroyed while the owner's team is offline. 
-     - This doesn't appeal to me.
-   - If YES: Then how will the choice operate ?
-     - A. In the given feature, the choice is: "Capture the banner and risk destruction, or do not and risk losing the siege".
-           - Both choices allow players to keep playing on the server.
-     - B. A theoretical alternative is: "Come online and risk destruction, or stay offline and risk lose the siege".
-           - This mechanism would require players to stop playing on the server to make one of the choices.
-           - This option seems less appealing than A.
-
