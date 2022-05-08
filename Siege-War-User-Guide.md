@@ -6,6 +6,19 @@
   * **Defenders**: Usually a defending town + its nation + its allies.
 * :game_die: Depending on which team wins the siege, **Plunder** and/or **Invasion** of the town may be possible.
 
+## :earth_africa: Plan for a Global Domination Award ***(0.7.15+)***
+* :bulb: This is the reason ***why*** you siege.
+* :muscle: Rise through the nation ranks:
+  - As a king, when you conquer and invade a town via a Siege, that town is counted as part of your nation for the purposes of these awards.
+* :medal_sports: Collect a **Global Domination Award**:
+  - If your nation becomes one of the top 7 nations on the server (see `/n list`), it will be due for a Global Domination Award.
+  - These awards are granted every Saturday, on Towny-New-Day.
+  - Each award comes with money, and a few overpowered, non-repairable, magical items known as **Artefacts**.
+    - The money goes into your nation bank.
+    - The Artefacts are deposited into chests at your capital homeblock.
+    - Chests marked with "Artefacts" or "Artifacts" will be preferred.
+  - Higher placed nations receive more money and more+better Artefacts.
+
 ## :shield: Assign Military Ranks
 * :point_right: Before players go to war, kings/mayors must assign military ranks.
 * :guard: Nation Ranks:
@@ -88,18 +101,6 @@
        - As described in the **Player Commands** section below, you can take the town Neutral.
        - In this way, it may escape occupation.
        - *WARNING*: If the town ever switches back to non-neutral, it will get automatically reoccupied by the original occupier.
-
-## :earth_africa: Dominate the Server ***(0.7.15+)***
-* :muscle: Rise through the nation ranks:
-  - As a king, grow your nation until it becomes one of the top 7 nations on the server (*`/n list` shows current position*).
-* :medal_sports: Collect a **Global Domination Award**:
-  - If your nation becomes one of the top 7 nations on the server, it will be due for a Global Domination Award.
-  - These awards are granted every Saturday, on Towny-New-Day.
-  - Each award comes with money, and a few overpowered, non-repairable, magical items known as **Artefacts**.
-    - The money goes into your nation bank.
-    - The Artefacts are deposited into chests at your capital homeblock.
-    - Chests marked with "Artefacts" or "Artifacts" will be preferred.
-  - Higher placed nations receive more money and more+better Artefacts.
 
 ## :keyboard: Player Commands
 * :information_source: View Information:
