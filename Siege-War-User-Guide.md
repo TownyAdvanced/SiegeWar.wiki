@@ -178,6 +178,7 @@
 1. Add the following rules for players:
   - :scroll: No surrounding of towns with other towns.
   - :scroll: Always put the siege banner at the general height of the town, and where the enemy can, absent your army, reach it without difficulty.
+  - :scroll: No griefing at the SiegeZone, but small military constructions like walls & small-forts are ok.
 2. Know the basics of the system
    - Be familiar with the basic features, actions, and commands of the system, as detailed in this user-guide.
 3. Be aware of common issues
