@@ -175,16 +175,12 @@
    - If system usability issues are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
 ## :point_down: Moderator Guide 
-1. If traps/pits become a problem at the SiegeZone:
-   - Ensure the `war.siege.switches.trap_warfare_mitigation_enabled` config is enabled.
-   - Nerf the effects of knockback using [TownyCombat](https://github.com/TownyAdvanced/TownyCombat).
-2. Add the following rules for players:
-  - :scroll: No extensive griefing of the siege zone. Only moderate-size functional military constructions are allowed in the Siege-Zone (towers, ladders, ramps, traps tunnels etc.)
+1. Add the following rules for players:
   - :scroll: No surrounding of towns with other towns.
   - :scroll: Always put the siege banner at the general height of the town, and where the enemy can, absent your army, reach it without difficulty.
-3. Know the basics of the system
+2. Know the basics of the system
    - Be familiar with the basic features, actions, and commands of the system, as detailed in this user-guide.
-4. Be aware of common issues
+3. Be aware of common issues
    - If system usability issue are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
 ## :information_source: NOTE ON SPECIFIC VALUES IN THIS GUIDE
