@@ -33,7 +33,8 @@
   * **Mayor** - As above, plus can start revolts, and surrender town defences.
 
 ## :fire: Start a Siege
-  - :golf: As a nation king or general, place a non-white banner (the **Siege Banner**) in the wilderness close to a town:
+  - :golf: As a nation king or general, place a non-white banner in the wilderness close to a town:
+    - This is the **Siege Banner**.
     - This action will start a new siege at the town.
     - The **Siege Type** will be 'CONQUEST'. See the 'Invade Town' section below to learn about other Siege Types.
     - Each nation can have a maximum of 3 offensive sieges at any one time.
