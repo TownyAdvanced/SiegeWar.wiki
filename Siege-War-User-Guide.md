@@ -170,10 +170,6 @@
    - Follow the [Installation Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-Installation) carefully.
 2. Manage Rollout 
    - Give players a few days to prepare before enabling the system.
-3. Know the basics of the system
-   - Be familiar with the basic features, actions, and commands of the system, as detailed in the this user-guide.
-4. Be aware of common issues
-   - If system usability issues are encountered, then before requesting discord support or logging a ticket on the github issues board, consult the [FAQ](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-FAQ).
 
 ## :point_down: Moderator Guide 
 1. Add the following rules for players:
