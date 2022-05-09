@@ -33,14 +33,14 @@
   * **Mayor** - As above, plus can start revolts, and surrender town defences.
 
 ## :fire: Start a Siege
-  - :triangular_flag_on_post: As a nation king or general, place a non-white banner (the **Siege Banner**) in the wilderness close to a town:
+  - :golf: As a nation king or general, place a non-white banner (the **Siege Banner**) in the wilderness close to a town:
     - This action will start a new siege at the town.
     - The **Siege Type** will be 'CONQUEST'. See the 'Invade Town' section below to learn about other Siege Types.
     - Each nation can have a maximum of 3 offensive sieges at any one time.
   - :moneybag: The nation deposits $20/plot into a **War Chest**:   
     - This money will be automatically recovered later, by the eventual winner of the siege.
   - :person_fencing: PVP is force-enabled in a 300 block radius around the Siege Banner (the **Siege Zone**) (***0.7.9+***). 
-  - :tent: If enabled, complete the **SiegeAssembly Minigame:** Score 50 points over 10 minutes, to successfully begin the Siege.
+  - :camping: If enabled, complete the **SiegeAssembly Minigame:** Score 50 points over 10 minutes, to successfully begin the Siege.
 
 ## :crossed_swords: Fight a Siege
 * :timer_clock: Wait for a **Battle Session** to begin:
