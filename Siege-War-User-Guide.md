@@ -1,12 +1,12 @@
 ## :information_source: Overview
-* :earth_africa: In *SiegeWar*, the general purpose of wars is geopolitical domination.
+* :earth_africa: :muscle: In *SiegeWar*, the general purpose of wars is geopolitical domination.
   * The top 7 nations receive awards of money and Artefacts.
-* :crossed_swords: Wars are decided by **Sieges**:
+* :fire: :crossed_swords: Wars are decided by **Sieges**:
   * A siege is a 3-day "King Of The Hill" battle, which takes place outside a town.
-* :men_wrestling: Each siege has 2 opposing teams:
+* :wrestling: Each siege has 2 opposing teams:
   * **Attackers**: Usually an attacking nation + its allies
   * **Defenders**: Usually a defending town + its nation + its allies.
-* :game_die: Depending on which team wins the siege, **Plunder** and/or **Invasion** of the town may be possible.
+* :moneybag: :triangular_flag_on_post: Depending on which team wins the siege, **Plunder** and/or **Invasion** of the town may be possible.
 
 ## :earth_africa: Plan for a Global Domination Award ***(0.7.15+)***
 * :muscle: Rise through the nation ranks:
