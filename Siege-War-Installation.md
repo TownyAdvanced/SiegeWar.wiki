@@ -11,11 +11,6 @@
    - siegewar.immune.to.war.nausea
    - towny.admin.spawn
    ```
-   - To restrict sieges by distance-from-nation, it is suggested (*to avoid capitol-switching exploits*), to rearrange nation permissions so that no player has the following:
-   ```
-   - towny.command.nation.set.capitol
-   - towny.command.nation.set.king
-   ```    
 7. Run `/ta reload all`.
 8. Run `/swa reload all`.
 9. Install Supporting Plugins:
