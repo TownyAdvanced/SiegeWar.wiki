@@ -1,11 +1,10 @@
-1. Ensure your server is running *Towny* 0.98.0.0 or newer. (***0.7.10+***)
+1. Ensure your server has *Towny* 0.98.0.0 or newer. (***0.7.10+***)
 2. Download the *SiegeWar* plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
-3. Restart server.
+3. Restart your server.
 4. Run `/swa install` (***0.7.8+***). 
-   - This command will setup *Towny* with the required/recommended configs/perms. 
-   - e.g. *Military Roles, Ruins, Bankruptcy, etc.*
-5. Visit each world you want Sieges to happen in and use the `/tw toggle warallowed on` command. 
-   - Use the same command with the `off` command argument to disabled sieging if desired.
+   - This command will setup *Towny* with the required/recommended configs & perms. 
+5. Visit each world you want Sieges to be allowed in, and use the `/tw toggle warallowed on` command. 
+   - Similarly, in world where you want sieging disabled, run `/two toggle warallowed off`.
 6. Make ***optional*** permission changes:
    - Using permissions plugin, add these for server staff:
    ```
@@ -24,7 +23,7 @@
      - This plugin provides essential low level battle/pvp features which SW needs to work properly. Install it.
    - [*Dynmap*](https://www.spigotmc.org/resources/dynmap.274/)
      - Little :fire: icons appear on the map, at the position of each Siege Banner. 
-     - The fire icons get replaced with little :crossed_swords: icons, whenever battles are active i.e. when a team starts to get banner control, or achieves any kills in the current Battle Session.
+     - Whenever a battle is active, the respective fire icon gets replaced with a little :crossed_swords: icon.
    - [*Dynmap-Towny*](https://github.com/TownyAdvanced/Dynmap-Towny/releases)
      - The map-colour of towns changes to the colour of the occupying nation.
      - The occupying nation is shown on the town info popup. To enable this feature, add the following text to the 'infowindow' section of your *Dynmap-Towny* config file:
