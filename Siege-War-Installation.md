@@ -4,7 +4,7 @@
 4. Run `/swa install` (***0.7.8+***). 
    - This command will setup *Towny* with the required/recommended configs & perms. 
 5. Visit each world you want Sieges to be allowed in, and use the `/tw toggle warallowed on` command. 
-   - Similarly, in world where you want sieging disabled, run `/two toggle warallowed off`.
+   - In worlds where you want sieging disabled, run `/two toggle warallowed off`.
 6. Make ***optional*** permission changes:
    - Using permissions plugin, add these for server staff:
    ```
