@@ -32,6 +32,6 @@
        <br/><span style="font-weight:bold;">Occupier&colon; %occupier%</span>
        ```
    - [*TownyResources*](https://github.com/TownyAdvanced/TownyResources)
-     - Although the main driver of healthy war goals is the Global Domination Awards, TownyResources can also help in this regard.
+     - Although the main driver of healthy war goals is the Global Domination Awards, *TownyResources* can also help in this regard.
      - It does so by giving every town a set of automatically-generated resources, 50% of which are received by the owner/occupier nation as tax/tribute.
     
