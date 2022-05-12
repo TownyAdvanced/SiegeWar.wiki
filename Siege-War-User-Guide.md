@@ -15,11 +15,14 @@
   - If your nation achieves this objective (*use `/n list` to check*), it will be due for a **Global Domination Award**.
 * :medal_sports: Collect a Global Domination Award:
   - These awards are granted every Saturday, on Towny-New-Day.
-  - Each award comes with money, and a few overpowered, non-repairable, magical items known as **Artefacts**.
-    - The money goes into your nation bank.
-    - The Artefacts are deposited into chests at your capital homeblock.
-    - Chests marked with "Artefacts" or "Artifacts" will be preferred.
-  - Higher placed nations receive more money and more+better Artefacts.
+  - Each award comes with:
+    - Money, which goes into your nation bank.
+    - A few overpowered magical items known as **Artefacts**:
+      - Artefacts get deposited into chests at your capital homeblock, preferably in chests signed with "Artefacts" or "Artifacts".
+      - Artefacts cannot be repaired.
+      - Artefacts cannot have additional enchantments added.
+      - Artefacts expire explosively after 7 days. ***(0.8.0)***
+   - Higher placed nations receive more money and more+better Artefacts.
 
 ## :shield: Assign Military Ranks
 * :point_right: Before players go to war, kings/mayors must assign military ranks.
