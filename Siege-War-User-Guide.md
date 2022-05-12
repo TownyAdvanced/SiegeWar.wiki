@@ -81,12 +81,13 @@
 * :triangular_flag_on_post: Invade Town: 
    - As king or general whose nation has won a siege, place a non-white banner in the wilderness near the town: 
      - This action will invade the town, setting the victorious nation to be its occupier.
-   - The occupied town remains a full part of the home nation, with the exception of the following items:
-     - On the *Dynmap*, the town colour is that of the occupier.
-     - On the /n list rankings, the town is counted as belonging to the occupier.
-     - For nation bonus plot calculation, the town is counted as belonging to the occupier.
-     - Any Towny Influence the town emits, is for the occupier. (This relates to nearby Peaceful Towns).
-     - 50% of Town Resources go to the occupier, if [Towny Resources](https://github.com/TownyAdvanced/TownyResources) is installed.       
+   - The occupied town remains a full part of the home nation, except for the following areas, where it is considered a part of the occupying nation:
+     - *Dynmap* colour.
+     - Nation rankings (*/n list*).
+     - Global Domination Awards.
+     - Nation bonus plot generation.
+     - Towny Influence on nearby Peaceful Towns.
+     - [Towny Resources](https://github.com/TownyAdvanced/TownyResources), if installed.       
 
 ## :statue_of_liberty: Escape Occupation
    - :point_right: As the mayor of a town which has been defeated in a siege and invaded, you have a few options.
