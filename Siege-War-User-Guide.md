@@ -21,7 +21,7 @@
       - Deposited into chests at your capital homeblock. (*Those signed with "Artefacts/"Artifacts" are preferred.*)
       - Cannot be repaired.
       - Cannot receive additional enchantments.
-      - Expire explosively after 7 days. ***(0.8.0+)***
+      - Expire explosively after 7 days. ***(0.7.16+)***
    - Higher placed nations receive more money and more+better Artefacts.
 
 ## :shield: Assign Military Ranks
