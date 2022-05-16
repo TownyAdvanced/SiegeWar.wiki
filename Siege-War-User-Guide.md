@@ -159,6 +159,7 @@
 
 ## :keyboard: Admin Commands
 * Reload the SiegeWar config & language files - `/swa reload`.
+* Grant Global Domination Awards immediately - `/swa dominationawards giveglobal`
 * Set siege immunities - `/swa siegeimmunity [alltowns/nation/town] ...`
 * Set revolt immunities - `/swa revoltimmunity [alltowns/nation/town] ...`
 * End a siege (Siege ends, and winner is decided by current Siege Balance) - `/swa siege [town name] end`.
