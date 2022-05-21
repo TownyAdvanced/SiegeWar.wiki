@@ -18,7 +18,7 @@
   - Each award comes with:
     - Money, which goes into your nation bank.
     - A few overpowered magical items known as **Artefacts**:
-      - Deposited into chests at your capital homeblock. (*Those signed with "Artefacts/"Artifacts" are preferred.*)
+      - Deposited into chests at your capital homeblock. (*Chests signed with "Artefacts/"Artifacts" are preferred.*)
       - Cannot be repaired.
       - Cannot receive additional enchantments.
       - Expire explosively after 7 days. ***(0.7.16+)***
