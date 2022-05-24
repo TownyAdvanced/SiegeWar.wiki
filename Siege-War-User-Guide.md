@@ -8,7 +8,7 @@
   * **Defenders**: Usually a defending town + its nation + its allies.
 * :moneybag: :triangular_flag_on_post: Depending on which team wins the siege, **Plunder** and/or **Invasion** of the town may be possible.
 
-## :earth_africa: Plan for a Global Domination Award ***(0.7.15+)***
+## :earth_africa: Plan for a Global Domination Award
 * :muscle: Rise through the nation ranks:
   - As a king, if you conquer and invade a town via a Siege, that town is counted as part of your nation for the purposes of these awards.
 * :crown: Become one of the top 7 nations on the server:
@@ -21,8 +21,8 @@
       - Deposited into chests at your capital homeblock. (*Chests signed with "Artefacts/"Artifacts" are preferred.*)
       - Cannot be repaired.
       - Cannot receive additional enchantments.
-      - Expire explosively after 7 days. ***(0.7.16+)***
-   - Higher placed nations receive more money and more+better Artefacts.
+      - Expire explosively after 7 days.
+   - Higher placed nations receive more money and more + better Artefacts.
 
 ## :shield: Assign Military Ranks
 * :point_right: Before players go to war, kings/mayors must assign military ranks.
@@ -43,26 +43,26 @@
     - Each nation can have a maximum of 3 offensive sieges at any one time.
   - :moneybag: The nation deposits $20/plot into a **War Chest**:   
     - This money will be automatically recovered later, by the eventual winner of the siege.
-  - :person_fencing: PVP is force-enabled in a 300 block radius around the Siege Banner (the **Siege Zone**) (***0.7.9+***). 
+  - :person_fencing: PVP is force-enabled in a 300 block radius around the Siege Banner (the **Siege Zone**). 
   - :camping: If enabled, complete the **SiegeAssembly Minigame:** Score 50 points over 10 minutes, to successfully begin the Siege.
 
 ## :crossed_swords: Fight a Siege
 * :timer_clock: Wait for a **Battle Session** to begin:
   - A Battle Session must be active for players to gain **Battle Points**.
-  - Battle Sessions start every hour, at 10 past the hour (***0.7.4+***), and each one lasts 50 minutes.
+  - Battle Sessions start every hour, at 10 past the hour, and each one lasts 50 minutes.
 * :100: Capture Banner: 
     - As a **Official Siege Participant** (*a military-ranked member of one of the teams*), walk into the **Banner Capture Zone** (a 16 block radius around the Siege-Banner). A **Banner Capture Session** will start. 
     - Remain alive for 7 minutes, then you will Capture the Banner for your team, and will be added to the **Banner Control List**.
     - Your team will automatically get 30 Battle Points each minute for each player on the Banner Control List. 
-    - If a team steals battle control from the enemy team, this is called a **Banner Control Reversal**, and the reversing team has their base timed-point-generation rate multiplied 3. (***0.7.10***)
-    - Each player is limited in how many Battle Sessions they can cap-at each day: 3 on Weekdays, 6 on Weekend-days. (***0.7.12***)
+    - If a team steals battle control from the enemy team, this is called a **Banner Control Reversal**, and the reversing team has their base timed-point-generation rate multiplied 3.
+    - Each player is limited in how many Battle Sessions they can cap-at each day: 3 on Weekdays, 6 on Weekend-days.
 * :100: Kill Enemy Players:
     - As a soldier in the Siege-Zone, kill an enemy Official Siege Participant of military rank, for a reward of 150 Battle Points.
 * :gorilla: Win Battle: 
    - When the Battle Session ends:
      - The team with the best Battle Points score is declared the battle-winner.
      - Both teams get their battle points applied to the **Siege Balance**.
-   - The Siege Balance is capped on either end, at -20,000 and +20,000. (***0.7.8+***)
+   - The Siege Balance is capped on either end, at -20,000 and +20,000.
 * :fireworks: Win Siege: 
   - When the siege ends:
     - If the Siege Balance is greater than zero, the attacker is declared the siege-winner, otherwise the defender is declared the siege-winner.
@@ -129,7 +129,7 @@
   - `/sw nation removeoccupation <town>` - As a king, peacefully remove your nation's occupation of a town.
   - `/sw nation transferoccupation <town> <nation>` - As a king, invite another nation to peacefully occupy a town which you currently occupy.
   - `/sw town inviteoccupation <nation>` - As a mayor, invite a nation to peacefully occupy your town.
-* :peace_symbol: Make Town Neutral (***0.7.9+***):
+* :peace_symbol: Make Town Neutral:
   - `/t toggle neutral` - As a mayor, declare your town to be neutral. The neutral state will be confirmed in 5 days (2 if the town is new).
     - *Advantage*
       - Town becomes immune to siege attack.
@@ -138,12 +138,12 @@
       - Residents cannot receive nation-military ranks. 
       - Residents are afflicted by war sickness if they enter a Siege-Zone. 
       - Town becomes vulnerable to being **Subverted** by nearby nations.
-* :peace_symbol: Make Town Not-Neutral (***0.7.9+***):
+* :peace_symbol: Make Town Not-Neutral:
   - `/t toggle neutral` - As a mayor, declare your town to be not-neutral. The not-neutral state will be confirmed in 5 days (2 if the town is new).
   - Effects:
     - Neutrality & all its effects will be removed.
     - Any occupier the town had, prior to turning neutral, will be restored.
-* :peace_symbol: Neutrality Related Actions (***0.7.9+***):
+* :peace_symbol: Neutrality Related Actions:
   - Subvert neutral Town.
     - As a nation king or general, become the nation with the highest **Towny-Influence** in a 1500 radius of the target Neutral town.
     - Place a non-white banner outside the target Neutral town, which will instantly get Subverted and occupied by your nation.
