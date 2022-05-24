@@ -2,7 +2,7 @@
 1. Ensure your server has *Towny 0.98.0.0* or newer.
 2. Download the *SiegeWar* plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
 3. Restart your server.
-4. Run `/swa install` (***0.7.8+***). 
+4. Run `/swa install`. 
    - This command will setup *Towny* with the required/recommended configs & perms. 
 5. Visit each world you want Sieges to be allowed in, and use the `/tw toggle warallowed on` command. 
    - In worlds where you want sieging disabled, run `/two toggle warallowed off`.
