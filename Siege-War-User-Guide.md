@@ -17,12 +17,37 @@
   - These awards are granted every Saturday, on Towny-New-Day.
   - Each award comes with:
     - Money, which goes into your nation bank.
-    - A few overpowered magical items known as **Artefacts**:
-      - Deposited into chests at your capital homeblock. (*Chests signed with "Artefacts/"Artifacts" are preferred.*)
+    - A few powerful magical items called **Artefacts**:
+      - Weapons/Armour are made from Gold.
       - Cannot be repaired.
       - Cannot receive additional enchantments.
+      - Deposited into chests at your capital homeblock. (*Chests signed with "Artefacts/"Artifacts" are preferred.*)
       - Expire explosively after 7 days.
-   - Higher placed nations receive more money and more + better Artefacts.
+      - List of vanilla artefacts:
+        - **Tier 1:** :hammer_and_pick: Cobble Eater - Dia pickaxe, Eff 8 :hammer_and_pick: Tree Feller - Dia axe, Eff 8 :hammer_and_pick: Ground Digger - Dia spade, Eff 8 :dagger: Sword of Searing - Fire Aspect 5 :dagger: Poison blade - Poison 1 :tropical_drink: 3 Potions of Enhanced Regeneration - Regen 4 for 1 minute
+:tropical_drink: 3 Potions of Enhanced Strength - Str 4 for 2 minutes
+:tropical_drink: 3 Potions of enhanced Absorbtion - Absorb 4 for 2 minutes
+        - **Tier 2:** :tropical_drink: 3 Potions of True Invisibility - Invis without bubbles from 3 minutes
+:tropical_drink: 3 Splash Potions of Enhanced Regeneration - Regen 4 for 1 minute
+:tropical_drink: 3 Splash Potions of Enhanced Strength - Str 4 for 2 minutes
+:tropical_drink: 3 Splash Potions of enhanced Absorbtion - Absorb 4 for 2 minutes
+        - **Tier 3:** :bow_and_arrow: 5 Arrows of Enhanced Hunger - Hunger 12 for 50 seconds
+:tropical_drink: 3 Potions of Great Resistance - Resist 5 for 30 seconds
+:tropical_drink: 3 Splash Potions of True Invisibility - Invis without bubbles from 3 minutes
+:bow_and_arrow:  5 Arrows of Knockup - Levitation 21 for 1 second
+:military_helmet: Super Spiky Helmet - Thorns 9
+:hammer_and_pick: : Bountiful Pickaxe - dia, Fortune 6 + Eff 9
+        - **Tier 4 (*max 6 on server*)** :dagger: Sword of Immolation - Fire Aspect 8
+:axe: Axe of The Berserker - Sharp 11 + Eff 11
+:bow_and_arrow: Bow of displacement - Punch 8
+:dagger: Blade of the Viper - Poison 4 + Slow 1
+        - **Tier 5 (*max 3 on server*)** :bow_and_arrow: 5 Arrow of Doom - Harm 21
+:dagger: Vorpal Sword - Sharpness 16
+:bow_and_arrow: Chicago Typewriter - Quick Charge 6
+:trident: Trident of Zeus - Lightning on hit
+:trident: Trident of Poseidon - Riptide 13
+:military_helmet: Chestplate of Mars - Protection 11
+:tropical_drink: 1 Antimatter Potion - Devastating explosion of drinker after 7 seconds
 
 ## :shield: Assign Military Ranks
 * :point_right: Before players go to war, kings/mayors must assign military ranks.
