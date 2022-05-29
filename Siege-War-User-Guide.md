@@ -17,7 +17,7 @@
   - These awards are granted every Saturday, on Towny-New-Day.
   - Each award comes with:
     - Money, which goes into your nation bank.
-    - A few powerful magical items called **Artefacts**:
+    - A few powerful but fragile/consumable magical items called **Artefacts**:
       - Weapons/Armour are made from Gold.
       - Cannot be repaired.
       - Cannot receive additional enchantments.
