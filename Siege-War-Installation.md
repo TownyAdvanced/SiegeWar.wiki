@@ -16,7 +16,7 @@
 8. Run `/swa reload all`.
 9. Install Supporting Plugins:
    - [*TownyCombat*](https://github.com/TownyAdvanced/TownyCombat)
-     - Critical Supporting Plugin
+     - Essential Supporting Plugin
      - Install, and keep the following features enabled:
        - Keep Inventory with degrade
        - Anti-block glitching
