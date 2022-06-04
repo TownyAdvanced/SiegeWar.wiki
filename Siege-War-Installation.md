@@ -18,9 +18,9 @@
    - [*TownyCombat*](https://github.com/TownyAdvanced/TownyCombat)
      - Essential Supporting Plugin
      - Install, and keep the following features enabled:
-       - Keep Inventory with degrade
-       - Anti-block glitching
-       - Horse teleporting
+       - Keep Inventory with degrade (***Critical to prevent nations snowballing on stolen kits***)
+       - Anti-block glitching (***Critical for reliable wall defences***)
+       - Horse teleporting (***Critical for cavalry usage***)
    - [*Dynmap*](https://www.spigotmc.org/resources/dynmap.274/)
      - Essential Supporting Plugin
      - Little :fire: icons appear on the map, at the position of each Siege Banner. 
