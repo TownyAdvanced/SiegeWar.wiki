@@ -17,7 +17,7 @@
 9. Install Supporting Plugins:
    - [*TownyCombat*](https://github.com/TownyAdvanced/TownyCombat)
      - Essential Supporting Plugin
-     - Install, and keep the following features enabled:
+     - Keep the following features enabled:
        - Keep Inventory with degrade (***Critical to prevent nations snowballing on stolen kits***)
        - Anti-block glitching (***Critical for reliable wall defences***)
        - Horse teleporting (***Critical for cavalry usage***)
