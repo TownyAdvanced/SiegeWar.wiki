@@ -16,20 +16,24 @@
 8. Run `/swa reload all`.
 9. Install Supporting Plugins:
    - [*TownyCombat*](https://github.com/TownyAdvanced/TownyCombat)
-     - It is highly recommended to install TownyCombat, and leave the following features enabled:
+     - Critical Supporting Plugin
+     - Install, and keep the following features enabled:
        - Keep Inventory with degrade
        - Anti-block glitching
        - Horse teleporting
    - [*Dynmap*](https://www.spigotmc.org/resources/dynmap.274/)
+     - Essential Supporting Plugin
      - Little :fire: icons appear on the map, at the position of each Siege Banner. 
      - Whenever a battle is active, the respective fire icon gets replaced with a little :crossed_swords: icon.
    - [*Dynmap-Towny*](https://github.com/TownyAdvanced/Dynmap-Towny/releases)
+     - Essential Supporting Plugin
      - The map-colour of towns changes to the colour of the occupying nation.
      - The occupying nation is shown on the town info popup. To enable this feature, add the following text to the 'infowindow' section of your *Dynmap-Towny* config file:
        ```
        <br/><span style="font-weight:bold;">Occupier&colon; %occupier%</span>
        ```
    - [*TownyResources*](https://github.com/TownyAdvanced/TownyResources)
+     - Important Supporting Plugin
      - Although the main driver of healthy war goals is the Global Domination Awards, *TownyResources* can also help in this regard.
      - It does so by giving every town a set of automatically-generated resources, 50% of which are received by the owner/occupier nation as tax/tribute.
     
