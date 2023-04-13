@@ -29,7 +29,7 @@
 
 ## :crossed_swords: Fight Siege
 * :timer_clock: Wait for a **Battle Session** to begin:
-  - Each siege has a maximum duration of 7 Battle Sessions
+  - Each siege has a maximum duration of 7 Battle Sessions.
   - A Battle Session must be active for players to gain **Battle Points**.
   - There are 7 battle sessions spread over the course of each weekend.
   - Each battle session lasts 1 hour.
