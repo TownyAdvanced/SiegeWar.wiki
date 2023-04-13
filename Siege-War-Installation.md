@@ -11,7 +11,7 @@
 6. Run `/ta reload all`.
 7. Run `/swa reload`.
 8. Make ***optional*** permission changes:
-   - Using permissions plugin, add these for server staff:
+   - Using permissions plugin, add this for server staff:
    ```
    - siegewar.immune.to.war.nausea
    ```
