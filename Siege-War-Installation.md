@@ -9,7 +9,7 @@
 5. Visit each world you want Sieges to be allowed in, and use the `/tw toggle warallowed on` command. 
    - In worlds where you want sieging disabled, run `/two toggle warallowed off`.
 6. Run `/ta reload all`.
-7. Run `/swa reload all`.
+7. Run `/swa reload`.
 8. Make ***optional*** permission changes:
    - Using permissions plugin, add these for server staff:
    ```
