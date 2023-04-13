@@ -14,7 +14,6 @@
    - Using permissions plugin, add these for server staff:
    ```
    - siegewar.immune.to.war.nausea
-   - towny.admin.spawn
    ```
 9. Install ***optional*** supporting plugins
    - [*Dynmap*](https://www.spigotmc.org/resources/dynmap.274/)
