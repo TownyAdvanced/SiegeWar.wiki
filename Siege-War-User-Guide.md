@@ -125,11 +125,11 @@
   - Nation - `/n rank add [player name] [rank]` - As a king, assign any nation military rank e.g. `private`, `sergeant`, `lieutenant`, `captain`, `major`, `colonel`, or `general`. As a general, assign any of these except `general`. 
 * :money_with_wings: Pay Soldiers: 
   - `/sw nation paysoldiers <amount>` - As a king, make a military salary payment to your soldiers. Each soldier receives a share of the money, based on their military rank.
+* :dollar: Collect Money: 
+  - `/sw collect` - As a soldier, collect any income due to you from Military Salary or Nation Refunds.
 * :money_mouth_face: Set Occupation Tax:
   - `/n set occupationtax <rate>` - As a king, set your nation's occupation tax-rate. Generally you don't need to run this command, as your nation will automatically use the highest rate. Once you run this command, your nation's rate will no longer track the server configured maximum.
   - `/n set occupationtax max` - As a king, set your nation's occupation tax to track the server configured maximum.
-* :dollar: Collect Money: 
-  - `/sw collect` - As a soldier, collect any income due to you from Military Salary or Nation Refunds.
 * :peace_symbol: Make Town Peaceful:
   - `/swa town togglepeacefulness` - As a mayor, declare your town to be peaceful. The peaceful state will be confirmed in 7 days (2 if the town is new).
     - *Advantage:*
