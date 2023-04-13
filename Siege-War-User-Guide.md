@@ -125,7 +125,7 @@
   - Nation - `/n rank add [player name] [rank]` - As a king, assign any nation military rank e.g. `private`, `sergeant`, `lieutenant`, `captain`, `major`, `colonel`, or `general`. As a general, assign any of these except `general`. 
 * :money_with_wings: Pay Soldiers: 
   - `/sw nation paysoldiers <amount>` - As a king, make a military salary payment to your soldiers. Each soldier receives a share of the money, based on their military rank.
-* :money_mouth_face: Set Occupation Tax
+* :money_mouth_face: Set Occupation Tax:
   - `/n set occupationtax <rate>` - As a king, set your nation's occupation tax-rate. Generally you don't need to run this command, as your nation will automatically use the highest rate. Once you run this command, your nation's rate will no longer track the server configured maximum.
   - `/n set occupationtax max` - As a king, set your nation's occupation tax to track the server configured maximum.
   - NOTE: Generally, you don't need to do this! ... because it will track the configured maximum rate.
