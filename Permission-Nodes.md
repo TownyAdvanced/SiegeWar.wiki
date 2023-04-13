@@ -14,7 +14,6 @@
     - `siegewar.command.siegewar.nation.paysoldiers`
   - `siegewar.command.siegewar.collect`
   - `siegewar.command.siegewar.hud`
-  - `siegewar.command.siegewar.guide`
   - `siegewar.command.siegewar.preference`
 
 - `siegewar.command.siegewaradmin.*` - Gives players permission for all /siegewaradmin commands.
