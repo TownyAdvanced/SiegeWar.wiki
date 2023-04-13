@@ -126,7 +126,7 @@
 * :money_with_wings: Pay Soldiers: 
   - `/sw nation paysoldiers <amount>` - As a king, make a military salary payment to your soldiers. Each soldier receives a share of the money, based on their military rank.
 * :dollar: Collect Money: 
-  - `/sw collect` - As a soldier, collect any income due to you from Military Salary or Natoin Refunds.
+  - `/sw collect` - As a soldier, collect any income due to you from Military Salary or Nation Refunds.
 * :peace_symbol: Make Town Peaceful:
   - `/swa town togglepeacefulness` - As a mayor, declare your town to be peaceful. The peaceful state will be confirmed in 7 days (2 if the town is new).
     - *Advantage:*
@@ -135,7 +135,7 @@
       - Town cannot move homeblock.
       - Residents cannot receive nation-military ranks. 
       - Town becomes vulnerable to being **Subverted** by nearby nations.
-    - *How Subversion Works:*
+    - *How Subverting Works:*
       - The largest (*by num-townblocks*), non-sieged, non-peaceful, town within 1,200 blocks of your peaceful town is your **Guardian Town**
       - Whichever nation owns that Guardian Town, can instantly subvert and capture your peaceful town, by placing a non-white banner on your town border.
 * :peace_symbol: Make Town Non-Peaceful:
