@@ -33,6 +33,9 @@
   - A Battle Session must be active for players to gain **Battle Points**.
   - There are 7 battle sessions spread over the course of each weekend.
   - Each battle session lasts 1 hour.
+* :green_apple: Be aware of temporary chat restrictions to reduce toxicity:
+  - General Chat, /lc, and /tell are disabled during the Battle Session (and for 10 minutes after).
+  - /tc, /nc, /ac are not affected, so that players can continue to chat with their battlefield team-mates.
 * :100: Capture Banner: 
     - As a **Official Siege Participant** (*a military-ranked player on one of the teams*), move close to the Siege Banner.
     - A **Banner Capture Session** will start. 
@@ -41,6 +44,7 @@
     - If a team steals battle control from the enemy team, this is a **Banner Control Reversal**. The reversing team get an x3 boost to their timed-point-generation rate.
 * :100: Kill Enemy Players:
     - As a soldier in the Siege-Zone, kill an enemy Official Siege Participant of military rank, for a reward of 150 Battle Points.
+    - When a player dies in a SiegeZone, their equipment does not drop, but degrades by 5%.
 * :gorilla: Win Battle: 
    - When the Battle Session ends:
      - The team with the best Battle Points score is declared the battle-winner.
