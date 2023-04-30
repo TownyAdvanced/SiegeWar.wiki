@@ -19,7 +19,7 @@
   * **Guard**: Can gain battle points.
 
 ## :fire: Start Siege
-  - :golf: Anytime on Thursday, as a nation king or general, place a non-white banner in the wilderness close to a town:
+  - :golf: Anytime on Thursday, as a nation king or general, place a non-white banner in the wilderness next to a town:
     - This is the **Siege Banner**.
     - This action will start a new siege at the town.
     - Each nation can have a maximum of 3 offensive sieges at any one time.
