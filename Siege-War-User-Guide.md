@@ -19,7 +19,7 @@
   * **Guard**: Can gain battle points.
 
 ## :fire: Start Siege
-  - :golf: Anytime on Thursday, as a nation king or general, place a non-white banner in the wilderness next to a town:
+  - :golf: Anytime on Thursday, as a nation king or general, place a non-white banner in the wilderness near a town:
     - This is the **Siege Banner**.
     - This action will start a new siege at the town.
     - Each nation can have a maximum of 3 offensive sieges at any one time.
@@ -97,7 +97,7 @@
 
 ## :gift: Plunder & Invade
 * :moneybag: Plunder Town: 
-   - As king/general whose nation has won a siege, place a chest in the wilderness close to the town.
+   - As king/general whose nation has won a siege, place a chest in the wilderness near the town.
    - This action will rob the town of $40/plot, and deposit it in the nation bank.
    - A plundered town cannot fall due to the money loss (*it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment*).
 * :triangular_flag_on_post: Capture Town: 
