@@ -19,7 +19,7 @@
   * **Guard**: Can gain battle points.
 
 ## :fire: Start Siege
-  - :golf: Anytime on Thursday, as a nation king or general, place a non-white banner in the wilderness near a town:
+  - :golf: On Thursday, as a nation king or general, place a non-white banner in the wilderness near a town:
     - This is the **Siege Banner**.
     - This action will start a new siege at the town.
     - Each nation can have a maximum of 3 offensive sieges at any one time.
@@ -27,8 +27,11 @@
     - This money will be automatically recovered later, by the eventual winner of the siege.
   - :person_fencing: PVP is force-enabled in a 300 block radius around the Siege Banner (the **Siege Zone**). 
 
-## :crossed_swords: Fight Siege
-* :timer_clock: Wait for a **Battle Session** to begin:
+## :bricks: Prepare for Battle
+* :circus_tent: On Friday, prepare your army and your allies (if you have any) for battle!
+
+## :crossed_swords: Fight !
+* :eyes: On Saturday, wait for a **Battle Session** to begin:
   - Each siege has a maximum duration of 7 Battle Sessions.
   - A Battle Session must be active for players to gain **Battle Points**.
   - There are 7 battle sessions spread over the course of each weekend.
@@ -51,9 +54,9 @@
      - Both teams get their battle points applied to the **Siege Balance**.
    - The Siege Balance is capped on either end, at -20,000 and +20,000.
 * :white_flag: Abandon attack: 
-  - As a siege attacker, you can place an all-white banner in the wilderness close to the town to abandon the attack.
+  - As a siege attacker, place an all-white banner in the wilderness near the town to abandon the attack.
 * :white_flag: Surrender defence: 
-  - As a siege defender, you can place an all-white banner in the wilderness close the the town to surrender the defence.
+  - As a siege defender, place an all-white banner in the wilderness near the town to surrender the defence.
 ## :trophy: Win Siege
 * :memo: **Siege Outcome** 
   - After 7 battle sessions have occurred, the Siege Outcome is determined:
