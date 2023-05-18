@@ -25,7 +25,6 @@
     - Each nation can have a maximum of 3 offensive sieges at any one time.
   - :moneybag: The nation deposits $20/plot into a **War Chest**:   
     - This money will be automatically recovered later, by the eventual winner of the siege.
-  - :person_fencing: PVP is force-enabled in a 300 block radius around the Siege Banner (the **Siege Zone**). 
 
 ## :bricks: Prepare for Battle
 * :circus_tent: On Friday, prepare your army and your allies (if you have any) for battle!
@@ -33,12 +32,12 @@
 ## :crossed_swords: Fight !
 * :eyes: On Saturday, wait for a **Battle Session** to begin:
   - Each siege has a maximum duration of 7 Battle Sessions.
-  - A Battle Session must be active for players to gain **Battle Points**.
   - There are 7 battle sessions spread over the course of each weekend.
   - Each battle session lasts 1 hour.
-* :green_apple: Be aware of temporary chat restrictions to reduce toxicity:
+* :green_apple: During each battle sessions, temporary chat restrictions are activated to reduce toxicity:
   - General Chat, /lc, and /tell are disabled during the Battle Session (and for 10 minutes after).
   - /tc, /nc, /ac are not affected, so that players can continue to chat with their battlefield team-mates.
+* :person_fencing: During each battle session, PVP protections are disabled in a 300 block radius around the Siege Banner (the **Siege Zone**). 
 * :100: Capture Banner: 
     - As a **Official Siege Participant** (*a military-ranked player on one of the teams*), move close to the Siege Banner.
     - A **Banner Capture Session** will start. 
