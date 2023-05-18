@@ -30,7 +30,7 @@
 * :circus_tent: On Friday, prepare your army and your allies (if you have any) for battle!
 
 ## :crossed_swords: Fight !
-* :eyes: On Saturday, wait for a **Battle Session** to begin:
+* :watch: On Saturday, wait for a **Battle Session** to begin:
   - Each siege has a maximum duration of 7 Battle Sessions.
   - There are 7 battle sessions spread over the course of each weekend.
   - Each battle session lasts 1 hour.
