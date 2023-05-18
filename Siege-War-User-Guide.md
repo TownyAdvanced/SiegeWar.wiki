@@ -139,8 +139,9 @@
   - `/n set occupationtax max` - As a king, set your nation's occupation tax to track the server configured maximum.
 * :peace_symbol: Make Town Peaceful:
   - `/swa town togglepeacefulness` - As a mayor, declare your town to be peaceful. The peaceful state will be confirmed in 7 days (2 if the town is new).
-    - *Advantage:*
+    - *Advantages:*
       - Town becomes immune to siege attack.
+      - Town gets a public `/t` spawn.
     - *Disadvantages:*
       - Town cannot move homeblock.
       - Residents cannot receive nation-military ranks. 
