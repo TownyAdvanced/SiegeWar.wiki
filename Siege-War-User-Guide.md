@@ -8,7 +8,7 @@
   * **Defenders**: A defending town + its nation + its allies.
 * :earth_africa: Geopolitical Results:
   * If the attackers win, they can **Plunder** the town.
-  * If the attackers win, they can **Capture** and hold the town.
+  * If the attackers win, they can **Capture** the town and add it to their nation.
 
 ## :shield: Assign Military Ranks
 * :point_right: Before players can participate in sieges, kings/mayors must assign military ranks.
