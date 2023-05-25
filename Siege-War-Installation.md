@@ -8,14 +8,22 @@
    - In worlds where you want sieging disabled, run `/two toggle warallowed off`.
 6. Make ***optional*** configuration changes
    - :point_right: **IMPORTANT TIP**: 
-     - Configure SiegeWar to be "Low Stakes" to avoid increasing stress and toxicity on your server:
-       - Configure plunder to about 15% of the expected town bank, or defenders will becomes more stressed and toxic as they desperately try not to lose. <br>
+     - Configure SiegeWar to be "Low Stakes / Few Consequences":
+       - Keep plunder to about 15% of the expected town bank, or defenders will becomes more stressed and toxic as they desperately try not to lose. <br>
          _SiegeWar will automatically warn you if your configured amount is higher._
-       - Configure warchest to about 7.5% of the expected town bank, or attackers will become more stressed and toxic as they desperately try not to lose. <br>
+       - Keep warchest to about 7.5% of the expected town bank, or attackers will become more stressed and toxic as they desperately try not to lose. <br>
          _SiegeWar will automatically warn you if your configured amount is higher._
-       - Configure occupation-tax to about 0.375% of the expected town bank, or peaceful and less-successful players will become more stressed and toxic as they grind just to keep their towns. <br>
+       - Keep occupation-tax to about 0.375% of the expected town bank, or peaceful and less-successful players will become more stressed and toxic as they grind just to keep their towns. <br>
          _SiegeWar will automatically warn you if your configured amount is higher._
-       - Keep keep-inventory-with-degrade enabled, or less successful players and nations will become more stressed as toxic badly as they see their equipment being stolen-on-death by snowballing super-nations.
+       - Keep nation-refund to its default, about 80% 
+       - Keep keep-inventory-with-degrade enabled, or less successful players and nations will become more stressed as toxic badly as they see their equipment being stolen-on-death by snowballing super-nations.        
+     - This type of configuration will protect the primary needs of all your players:
+       - Average players will not have their towns, nations, and life on the server, destroyed by rampaging barbarians.
+       - Conquest-minded players will be able to conquer and hold territory as always.
+       - PVP-minded players will be able to fight as always, and will have more opponents too, as more regular players will fight them.
+     - If fighters complain that the expenses of conquest (potions,sets etc.), outweigh the rewards:
+       - Make sure that you haven't scheduled too many hours of fighting per siege.
+       - Look into deploying *TownyCombat*, which has various features for reducing battle expenses.
 7. Make ***optional*** permission changes:
    - Using permissions plugin, add this for server staff:
    ```
@@ -36,4 +44,4 @@
      - Generates resources from each town
      - When a town is owned by a nation, whether voluntarily or by capture, that nation gets a cut of the resources.
    - [*TownyCombat*](https://github.com/TownyAdvanced/TownyCombat)
-     - Adds some nice combat features, especially anti-block-glitching and horse-combat-improvements.
+     - Adds some nice combat features, especially Battlefield Roles (_Heavy Infantry, Medium Cavalry, Light Cavalry etc_).
