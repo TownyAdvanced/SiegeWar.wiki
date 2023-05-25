@@ -8,7 +8,7 @@
    - In worlds where you want sieging disabled, run `/two toggle warallowed off`.
 6. Make ***optional*** configuration changes
    - ### :point_right: IMPORTANT TIP: 
-     - Configure SiegeWar to be "Low Stakes / Few Consequences", like nearly all leading battlefield games e.g. Battlefield, Call-of-Duty, Counterstrike etc., to allow players to jump into combat and have fun without unnecessary stress or toxicity, 
+     - _**Configure SiegeWar to be "Low Cost / Few Consequences"**_, like 99% of leading battlefield games _(e.g. Battlefield, Call-of-Duty, Counterstrike, Fortnite, Dota2 etc.)_, to allow players to jump into combat and have fun without unnecessary stress or toxicity:
        - Keep plunder to about 15% of the expected town bank, or defenders will becomes more stressed and toxic as they desperately try not to lose. <br>
          _SiegeWar will automatically warn you if your configured amount is higher._
        - Keep warchest to about 7.5% of the expected town bank, or attackers will become more stressed and toxic as they desperately try not to lose. <br>
@@ -17,7 +17,7 @@
          _SiegeWar will automatically warn you if your configured amount is higher._
        - Keep nation-refund to its default, about 80% 
        - Keep keep-inventory-on-death enabled, or less successful players and nations will become more stressed as toxic as they see their equipment being stolen-on-death by snowballing super-nations.        
-     - This type of configuration will protect the primary needs of all your players:
+     - This type of configuration should protect the primary needs of all your players:
        - Peaceful and Low-Combat-Skill players will not have their towns, nations, and life on the server, destroyed by rampaging barbarians.
        - Conquest-minded players will be able to conquer and hold territory as always.
        - PVP-minded players will be able to fight as always, and will have more opponents too, as more regular players will fight them.
