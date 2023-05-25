@@ -6,14 +6,24 @@
    - This command will setup *Towny* with the required/recommended configs & perms. 
 5. Visit each world you want Sieges to be allowed in, and use the `/tw toggle warallowed on` command. 
    - In worlds where you want sieging disabled, run `/two toggle warallowed off`.
-6. Run `/ta reload all`.
-7. Run `/swa reload`.
-8. Make ***optional*** permission changes:
+6. Make ***optional*** configuration changes
+   - :point_right: **IMPORTANT TIP**: 
+     - Configure SiegeWar to be "Low Stakes" to avoid increasing stress and toxicity on your server:
+       - Configure plunder to about 15% of the expected town bank, or defenders will becomes more stressed and toxic as they desperately try not to lose. <br>
+         _SiegeWar will automatically warn you if your configured amount is higher._
+       - Configure warchest to about 7.5% of the expected town bank, or attackers will become more stressed and toxic as they desperately try not to lose. <br>
+         _SiegeWar will automatically warn you if your configured amount is higher._
+       - Configure occupation-tax to about 0.375% of the expected town bank, or peaceful and less-successful players will become more stressed and toxic as they grind just to keep their towns. <br>
+         _SiegeWar will automatically warn you if your configured amount is higher._
+       - Keep keep-inventory-with-degrade enabled, or less successful players and nations will become more stressed as toxic badly as they see their equipment being stolen-on-death by snowballing super-nations.
+7. Make ***optional*** permission changes:
    - Using permissions plugin, add this for server staff:
    ```
    - siegewar.immune.to.war.nausea
    ```
-9. Install ***optional*** supporting plugins
+8. Run `/ta reload all`.
+9. Run `/swa reload`.
+10. Install ***optional*** supporting plugins
    - [*Dynmap*](https://www.spigotmc.org/resources/dynmap.274/)
      - Proves a map of the gameworld.
      - Little :fire: icons appear on the map, at the position of each Siege Banner. 
