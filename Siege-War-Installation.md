@@ -8,7 +8,7 @@
    - In worlds where you want sieging disabled, run `/two toggle warallowed off`.
 6. Make ***optional*** configuration changes
    - ### :point_right: IMPORTANT TIP: 
-     - Configure SiegeWar to be "Low Stakes / Few Consequences":
+     - Configure SiegeWar to be "Low Stakes / Few Consequences", like nearly all leading battlefield games e.g. Battlefield, Call-of-Duty, Counterstrike etc., to allow players to jump into combat and have fun without unnecessary stress or toxicity, 
        - Keep plunder to about 15% of the expected town bank, or defenders will becomes more stressed and toxic as they desperately try not to lose. <br>
          _SiegeWar will automatically warn you if your configured amount is higher._
        - Keep warchest to about 7.5% of the expected town bank, or attackers will become more stressed and toxic as they desperately try not to lose. <br>
