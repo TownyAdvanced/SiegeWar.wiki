@@ -16,7 +16,7 @@
        - Keep occupation-tax to about 0.375% of the expected town bank, or peaceful and less-successful players will become more stressed and toxic as they grind just to keep their towns. <br>
          _SiegeWar will automatically warn you if your configured amount is higher._
        - Keep nation-refund to its default, about 80% 
-       - Keep keep-inventory-with-degrade enabled, or less successful players and nations will become more stressed as toxic as they see their equipment being stolen-on-death by snowballing super-nations.        
+       - Keep keep-inventory-on-death enabled, or less successful players and nations will become more stressed as toxic as they see their equipment being stolen-on-death by snowballing super-nations.        
      - This type of configuration will protect the primary needs of all your players:
        - Peaceful and Low-Combat-Skill players will not have their towns, nations, and life on the server, destroyed by rampaging barbarians.
        - Conquest-minded players will be able to conquer and hold territory as always.
