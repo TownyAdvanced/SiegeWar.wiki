@@ -28,8 +28,6 @@
 
 ## :bricks: Prepare for Battle
 * :circus_tent: On Friday, prepare your army and your allies (if you have any) for battle!
-
-## :crossed_swords: Fight !
 * :watch: On Saturday, wait for a **Battle Session** to begin:
   - Each siege has a maximum duration of 7 Battle Sessions.
   - There are 7 battle sessions spread over the course of each weekend.
@@ -37,7 +35,13 @@
 * :green_apple: During each battle sessions, temporary chat restrictions are activated to reduce toxicity:
   - General Chat, /lc, and /tell are disabled during the Battle Session (and for 10 minutes after).
   - /tc, /nc, /ac are not affected, so that players can continue to chat with their battlefield team-mates.
-* :person_fencing: During each battle session, PVP protections are disabled in a 300 block radius around the Siege Banner (the **Siege Zone**). 
+* :radioactive: During each Battle Session, PVP protections are disabled in a 300 block radius around the Siege Banner (the **Siege Zone**). 
+
+## :crossed_swords: Fight !
+* :fast_forward: Spawn to the Siege:
+  - When a battle session starts, 2 **Battle Commanders** are automatically designated for each Siege, 1 for the attackers, 1 for the defenders.
+  - To be designated a Battle Commander, a player must be a King or General, an official siege participant, in the Siege-Zone, and online.
+  - During the battle Session, if your team's battle commander is alive and in the Siege-Zone, run `/sw spawn <town>`, to teleport to them.
 * :100: Capture Banner: 
     - As a **Official Siege Participant** (*a military-ranked player on one of the teams*), move close to the Siege Banner.
     - A **Banner Capture Session** will start. 
@@ -111,24 +115,22 @@
    - The captured town will be in an **Occupied** state, and cannot leave the nation using `/n leave`
      - Rather, to leave the nation, it must revolt (see next section).
 ## :statue_of_liberty: Escape Occupation
-   - :point_right: As the mayor of a town which has been captured, you can free your town via a **Revolt Siege**:
-   - :farmer: Start a **Revolt Siege**:
+   - :farmer: As the mayor of a town which has been captured, you can free your town via a **Revolt Siege**:
        - Place a non-white banner outside the town. 
        - This action will immediately remove the occupation, and will start a Revolt Siege.
        - If the town wins the Revolt Siege, it remains free from occupation.
        - If the town loses the Revolt Siege, the occupier can re-invade, and plunder.
 
 ## :keyboard: Player Commands
+* :shield:  Assign Military Ranks:
+  - Town - `/t rank add [player name] [rank]` - As a mayor, assign Guard ranks. 
+  - Nation - `/n rank add [player name] [rank]` - As a king, assign any nation military rank e.g. `private`, `sergeant`, `lieutenant`, `captain`, * :fast_forward: Spawn to Siege
+  - `/sw spawn <besieged town>` - Spawn to a siege.
 * :information_source: View Information:
   - Siege - `/sw hud [town name]` - Toggle a HUD on/off, to monitor the progress of a particular siege.
   - Town - `/t` or `/t here` or `/t [town name]` - View detailed information about the siege on the town (if any).
   - Nation - `/n [nation name]` - View the list of sieges the nation is involved in (if any).
-* :information_source: Configure Personal Preferences: 
-  - `/sw preference bossbar on|off` - Toggle the bossbars on and off.
-  - `/sw preference beacon on|off` - Toggle the beacon beam on and off.
-* :shield:  Assign Military Ranks:
-  - Town - `/t rank add [player name] [rank]` - As a mayor, assign Guard ranks. 
-  - Nation - `/n rank add [player name] [rank]` - As a king, assign any nation military rank e.g. `private`, `sergeant`, `lieutenant`, `captain`, `major`, `colonel`, or `general`. As a general, assign any of these except `general`. 
+`major`, `colonel`, or `general`. As a general, assign any of these except `general`. 
 * :money_with_wings: Pay Soldiers: 
   - `/sw nation paysoldiers <amount>` - As a king, make a military salary payment to your soldiers. Each soldier receives a share of the money, based on their military rank.
 * :dollar: Collect Money: 
@@ -150,6 +152,9 @@
       - Whichever nation owns that Guardian Town, can instantly subvert and capture your peaceful town, by placing a non-white banner on your town border.
 * :peace_symbol: Make Town Non-Peaceful:
   - `/t toggle neutral` - As a mayor, declare your town to be Non-Peaceful. The Non-Peaceful state will be confirmed in 7 days (2 if the town is new).
+* :wrench: Configure Personal Preferences: 
+  - `/sw preference bossbar on|off` - Toggle the bossbars on and off.
+  - `/sw preference beacon on|off` - Toggle the beacon beam on and off.
 
 ## :keyboard: Admin Commands
 * Reload the SiegeWar config & language files - `/swa reload`.
