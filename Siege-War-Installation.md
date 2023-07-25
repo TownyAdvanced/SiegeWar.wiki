@@ -8,7 +8,7 @@
    - In worlds where you want sieging disabled, run `/two toggle warallowed off`.
 6. Make optional configuration changes
    - You can setup a **Discord Web-Hook** by following the instructions in the "Discord Webhook" section of the config file.
-   - Don't worry about money values for now; *SiegeWar* will warn you if your money values are configured too high or low.
+   - Don't worry about money values for now; *SW* will warn you if your money values are configured too high or low.
 7. Make optional permission changes:
    - Using permissions plugin, add this for server staff:
    ```
