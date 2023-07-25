@@ -7,7 +7,7 @@
 5. Visit each world you want Sieges to be allowed in, and use the `/tw toggle warallowed on` command. 
    - In worlds where you want sieging disabled, run `/two toggle warallowed off`.
 6. Make optional configuration changes
-   - You can setup a **Discord Web-Hook**. To do this, follow the instructions shown in the "Discord Webhook" section of the config file.
+   - You can setup a **Discord Web-Hook**, by following the instructions in the "Discord Webhook" section of the config file.
    - Don't worry about the money values for now; *SiegeWar* will warn you if your money values are configured too high or low.
 7. Make optional permission changes:
    - Using permissions plugin, add this for server staff:
