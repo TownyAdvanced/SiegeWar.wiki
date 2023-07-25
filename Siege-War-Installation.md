@@ -38,7 +38,7 @@
      - Little :fire: icons appear on the map, at the position of each Siege Banner. 
      - Whenever a battle is active, the respective fire icon gets replaced with a little :crossed_swords: icon.
    - [*Dynmap-Towny*](https://github.com/TownyAdvanced/Dynmap-Towny/releases)
-     - Shows towns on the dynmap
+     - Shows towns on the Dynmap, with colors indicating which nation owns which town.
    - [*TownyCombat*](https://github.com/TownyAdvanced/TownyCombat)
      - Adds some nice combat features, especially Battlefield Roles (_Heavy Infantry, Medium Cavalry, Light Cavalry etc_).
    - [*TownyCultures*](https://github.com/TownyAdvanced/TownyCultures/releases)
