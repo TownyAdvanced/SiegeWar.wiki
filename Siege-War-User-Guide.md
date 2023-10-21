@@ -23,7 +23,7 @@
     - This is the **Siege Banner**.
     - This action will start a new siege at the town.
     - If your SiegeWar config.yml has `assemblies_enabled: true` then this will being a Siege Assembly before the Siege can start.
-      - Players must score a number of points in order to "win" the Siege Assembly. Siege Assemblies were added in order to prevent friendly nations from creating mock Sieges in order to maintain Siege Immunity.
+      - Players must score a number of points within an amount of time in order to "win" the Siege Assembly. Siege Assemblies were added in order to prevent friendly nations from creating mock Sieges in order to maintain Siege Immunity.
     - Each nation can have a maximum of 3 offensive sieges at any one time.
   - :moneybag: The nation deposits $20/plot into a **War Chest**:   
     - This money will be automatically recovered later, by the eventual winner of the siege.
