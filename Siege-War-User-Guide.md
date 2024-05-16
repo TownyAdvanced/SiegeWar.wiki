@@ -141,7 +141,7 @@
   - `/n set occupationtax <rate>` - As a king, set your nation's occupation tax-rate. Generally you don't need to run this command, as your nation will automatically use the highest rate. Once you run this command, your nation's rate will no longer track the server configured maximum.
   - `/n set occupationtax max` - As a king, set your nation's occupation tax to track the server configured maximum.
 * :peace_symbol: Make Town Peaceful:
-  - `/swa town togglepeacefulness` - As a mayor, declare your town to be peaceful. The peaceful state will be confirmed in 7 days (2 if the town is new).
+  - `/sw town togglepeaceful` - As a mayor, declare your town to be peaceful. The peaceful state will be confirmed in 7 days (2 if the town is new).
     - *Advantages:*
       - Town becomes immune to siege attack.
       - Town gets a public `/t` spawn.
@@ -153,7 +153,7 @@
       - The largest (*by num-townblocks*), non-sieged, non-peaceful, town within 1,200 blocks of your peaceful town is your **Guardian Town**
       - Whichever nation owns that Guardian Town, can instantly subvert and capture your peaceful town, by placing a non-white banner on your town border.
 * :peace_symbol: Make Town Non-Peaceful:
-  - `/t toggle neutral` - As a mayor, declare your town to be Non-Peaceful. The Non-Peaceful state will be confirmed in 7 days (2 if the town is new).
+  - `/sw town togglepeaceful` - As a mayor, declare your town to be Non-Peaceful. The Non-Peaceful state will be confirmed in 7 days (2 if the town is new).
 * :wrench: Configure Personal Preferences: 
   - `/sw preference bossbar on|off` - Toggle the bossbars on and off.
   - `/sw preference beacon on|off` - Toggle the beacon beam on and off.
