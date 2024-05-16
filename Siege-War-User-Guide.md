@@ -166,8 +166,8 @@
 * Remove a siege (Siege is removed with no winner) - `/swa siege [town_name] remove`
 * Set Siege Balance - `/swa siege [town name] setbalance [balance]`.
 * Set the siege plundered flag - `/swa siege[town name] setplundered [true/false]`.
-* Set the siege captured flag - `/swa town [town name] setcaptured [true/false]`.
-* Set town occupation - `/swa town [town name] setoccupued [true/false]`.
+* Set the siege invaded flag - `/swa siege [town name] setinvaded [true/false]`.
+* Set town occupation - `/swa town [town name] setoccupied [true/false]`.
 * Set town peacefulness - `/swa town [town name] setpeacefulness [true/false]`.
 
 ## :point_down: Admin Guide
