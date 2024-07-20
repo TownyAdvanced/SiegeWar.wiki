@@ -5,6 +5,8 @@
 - `siegewar.nation.siege.abandon` - Allows players to abandon a siege.
 - `siegewar.nation.siege.invade` - Allows players to invade a town after a successful siege.
 - `siegewar.nation.siege.plunder` - Allows players to plunder money from a town after a successful siege. 
+- `siegewar.nation.siege.startconquestsiege` - Allows a player to being a conquest siege.
+
 ## Town related nodes
 - `siegewar.town.siege.battle.points`
 - `siegewar.town.siege.surrender`  - Allows mayor to surrender a siege.
