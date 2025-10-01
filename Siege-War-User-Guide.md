@@ -111,13 +111,11 @@
 * :triangular_flag_on_post: Capture Town: 
    - As king/general whose nation has won a siege, place a non-white banner in the wilderness near the town: 
      - This action will capture the town, adding it to the victories nation.
-   - If the capture town was the last town in nation, that nation will be disbanded!
-     - That the former king will receive a **Nation Refund** of 80% of the new-nation price.
-     - This money can collected using `/sw collect`
+     - Nation Capitals are immune to capture.
    - The captured town will be in an **Occupied** state, and cannot leave the nation using `/n leave`
      - Rather, to leave the nation, it must revolt (see next section).
-## :statue_of_liberty: Escape Occupation
-   - :farmer: As the mayor of a town which has been captured, you can free your town via a **Revolt Siege**:
+## :statue_of_liberty: Revolt
+   - :farmer: As the mayor of a town which has been captured, you can escape occupation via a **Revolt Siege**:
        - Place a non-white banner outside the town. 
        - This action will immediately remove the occupation, and will start a Revolt Siege.
        - If the town wins the Revolt Siege, it remains free from occupation.
