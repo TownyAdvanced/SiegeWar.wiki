@@ -1,7 +1,7 @@
 ## :information_source: Overview
 * :fire: *SiegeWar* adds a war system to *Towny*.
 * :crossed_swords: In *SiegeWar*, wars are decided by **Sieges**:
-  * Each siege is a "King Of The Hill" battle, which takes place on the border of a town.
+  * Each siege is a "Capture The Flag" battle, which takes place on the border of a town.
   * Each siege has a maximum 7 hours of fight time, spread over the course of a weekend.
 * :wrestling: Each siege has 2 opposing teams:
   * **Attackers**: An attacking nation + its allies.
@@ -120,7 +120,7 @@
   - `/n set occupationtax <rate>` - As a king, set your nation's occupation tax-rate. Generally you don't need to run this command, as your nation will automatically use the highest rate. Once you run this command, your nation's rate will no longer track the server configured maximum.
   - `/n set occupationtax max` - As a king, set your nation's occupation tax to track the server configured maximum.
 * :peace_symbol: Make Town Peaceful:
-  - `/sw town togglepeaceful` - As a mayor, declare your town to be peaceful. The peaceful state will be confirmed in 7 days (2 if the town is new).
+  - `/sw town togglepeaceful` - As a mayor, declare your (non-capital) town to be peaceful. The peaceful state will be confirmed in 7 days (2 if the town is new).
     - *Advantages:*
       - Town becomes immune to siege attack.
       - Town gets a public `/t` spawn.
