@@ -90,7 +90,7 @@
 * :moneybag: Plunder Town: 
    - As king/general whose nation has won a siege, place a chest in the wilderness near the town.
    - This action will rob the town of $40/plot, and deposit it in the nation bank.
-   - A plundered town cannot fall due to the money loss (*it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment*).
+   - It is recommended that Towny be configured with Town-Bankruptcy enabled, so that plundered towns have a better survival chance after plunder.
 * :triangular_flag_on_post: Capture Town: 
    - As king/general whose nation has won a siege, place a non-white banner in the wilderness near the town. This action will capture the town (unless it is a nation capital), add it to the victorious nation, and place it in an **Occupied** state.
    - The occupied town remains in the `/nation` and `/alliance` chat channels of its home nation.
