@@ -67,40 +67,23 @@
   - After 7 battle sessions have occurred, the Siege Outcome is determined:
     - Conquest Siege:
       - Siege Balance more than +4999 (*or Town Surrender*): **Decisive Attacker Victory**
-        - Warchest: Attacker
-        - Plunder: Full
-        - Invade: Yes
+        - Warchest: Attacker, Plunder: Full, Invade: Yes
       - Siege Balance 0 to +4999: **Close Attacker Victory**
-        - Warchest: 50/50 split attacker/defender
-        - Plunder: 1/2
-        - Invade: Yes
+        - Warchest: 50/50 split attacker/defender, Plunder: 1/2, Invade: Yes
       - Siege Balance 0 to -4999: **Close Defender Victory**
-        - Warchest: 50/50 split attacker/defender
-        - Plunder: No
-        - Invade: No
+        - Warchest: 50/50 split attacker/defender, Plunder: No, Invade: No
       - Siege Balance less than -4999 (*or Attacker Abandon*):  **Decisive Defender Victory**
-        - Warchest: Defender
-        - Plunder: No
-        - Invade: No
+        - Warchest: Defender. Plunder: No, Invade: No
     - Revolt Siege:
       - Siege Balance more than +4999 (*or Town Surrender*): **Decisive Attacker Victory**
-        - Plunder: Full
-        - Invade: Yes
-        - Demoralization: No
+        - Plunder: Full, Invade: Yes, Demoralization: No
       - Siege Balance 0 to +4999: **Close Attacker Victory**
-        - Plunder: 1/2
-        - Invade: Yes
-        - Demoralization: No
+        - Plunder: 1/2, Invade: Yes, Demoralization: No
       - Siege Balance 0 to -4999: **Close Defender Victory**
-        - Plunder: No
-        - Invade: No
-        - Demoralization: No
+        - Plunder: No, Invade: No, Demoralization: No
       - Siege Balance less than -4999 (*or Attacker Abandon*): **Decisive Defender Victory**
-        - Plunder: No
-        - Invade: No
-        - Demoralization: Yes ... attacker gets -1500 Siege Balance to all sieges they start, for 7 days.
-
- - :fire: :x: **Siege Immunity** After the siege, the town receives Siege Immunity for 7 days. During this time the town cannot be re-attacked.
+        - Plunder: No, Invade: No, Demoralization: Yes ... attacker gets -1500 Siege Balance to all sieges they start, for 7 days.
+ - :fire: :x: **Siege Immunity** After the siege, the town receives Siege Immunity for 7 days (14 days for nation capitals). During this time the town cannot be re-attacked.
  - :farmer: :x: **Revolt Immunity** After the siege, the town received **Revolt Immunity** for 3 days. During this time the town cannot revolt.
 
 ## :gift: Plunder & Invade
@@ -109,17 +92,15 @@
    - This action will rob the town of $40/plot, and deposit it in the nation bank.
    - A plundered town cannot fall due to the money loss (*it can only go 'bankrupt', preserving the town completely but blocking building/claiming/recruitment*).
 * :triangular_flag_on_post: Capture Town: 
-   - As king/general whose nation has won a siege, place a non-white banner in the wilderness near the town: 
-     - This action will capture the town, adding it to the victories nation.
-     - Nation Capitals are immune to capture.
-   - The captured town will be in an **Occupied** state, and cannot leave the nation using `/n leave`
-     - Rather, to leave the nation, it must revolt (see next section).
+   - As king/general whose nation has won a siege, place a non-white banner in the wilderness near the town. This action will capture the town (unless it is a nation capital), add it to the victorious nation, and place it in an **Occupied** state.
+   - The occupied town remains in the `/nation` and `/alliance` chat channels of its home nation.
+   - The occupied town cannot remove the occupation via `/n leave`, but can break free via a Revolt (see next section).
 ## :statue_of_liberty: Revolt
    - :farmer: As the mayor of a town which has been captured, you can escape occupation via a **Revolt Siege**:
        - Place a non-white banner outside the town. 
        - This action will immediately remove the occupation, and will start a Revolt Siege.
        - If the town wins the Revolt Siege, it remains free from occupation.
-       - If the town loses the Revolt Siege, the occupier can re-invade, and plunder.
+       - If the town loses the Revolt Siege, the occupier can re-invade and/or plunder.
 
 ## :keyboard: Player Commands
 * :shield:  Assign Military Ranks:
