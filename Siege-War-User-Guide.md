@@ -65,16 +65,16 @@
 ## :trophy: Win Siege
 * :memo: **Siege Outcome** 
   - After 7 battle sessions have occurred, the Siege Outcome is determined:
-    - **Decisive Attacker Victory** (Siege Balance more than +4999, or Town Surrender):
+    - **Decisive Attacker Victory** (Siege Balance +5000 or more, or Town Surrender):
       - Conquest Siege: Warchest: 100% to Attacker, Max Plunder: 100%, Can Invade: Yes
       - Revolt Siege: Max Plunder: 100%, Can Invade: Yes, Occupier Demoralization: No
-    - **Close Attacker Victory** (Siege Balance 0 to +4999):
+    - **Close Attacker Victory** (Siege Balance 1 to +4999):
       - Conquest Siege: Warchest: 95/5% split attacker/defender, Max Plunder: 50%, Can Invade: Yes
       - Revolt Siege: Max Plunder: 50%, Can Invade: Yes, Occupier Demoralization: No
     - **Close Defender Victory** (Siege Balance 0 to -4999): 
       - Conquest Siege: Warchest: 5/95% split attacker/defender, Max Plunder: 0%, Can Invade: No
       - Revolt Siege: Max Plunder: 0%, Can Invade: No, Occupier Demoralization: No
-    - **Decisive Defender Victory** (Siege Balance less than -4999 ):  
+    - **Decisive Defender Victory** (Siege Balance -5000 or less ):  
       - Conquest Siege: Warchest: 100% to defender, Max Plunder: 0%, Can Invade: No
       - Revolt Siege: Max Plunder: 0%, Can Invade: No, Occupier Demoralization: Yes ... attacker gets -1500 Siege Balance to all sieges they start, for 7 days.
  - :fire: :x: **Siege Immunity** After the siege, the town receives Siege Immunity for 7 days (14 days for nation capitals). During this time the town cannot be re-attacked.
