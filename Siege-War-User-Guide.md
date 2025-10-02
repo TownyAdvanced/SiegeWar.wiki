@@ -63,10 +63,10 @@
 * :memo: **Siege Outcome** 
   - After 7 battle sessions have occurred, the Siege Outcome is determined:    
     - Conquest Siege:
-      - **Attacker Victory** (Siege Balance above 0): Attacker gets **War Chest**, Attacker can **Plunder**, Attacker can **Invade**. 
+      - **Attacker Victory** (Siege Balance above 0): Attacker gets **War Chest**, Attacker can **Plunder** and/or **Invade**. 
       - **Defender Victory** (Siege Balance below 1): Defender gets **War Chest**. 
     - Revolt Siege:
-      - **Attacker Victory** (Siege Balance above 0): Attacker can **Plunder**, Attacker can (Re)**Invade**. 
+      - **Attacker Victory** (Siege Balance above 0): Attacker can **Plunder** and/or (Re)**Invade**. 
       - **Defender Victory** (Siege Balance below 1): Occupation not re-instated.
  - :fire: :x: **Siege Immunity** After the siege, the town receives **Siege Immunity** for 7 days (14 days for nation capitals). During this time the town cannot be re-attacked.
  - :farmer: :x: **Revolt Immunity** After the siege, the town received **Revolt Immunity** for 3 days. During this time the town cannot revolt.
