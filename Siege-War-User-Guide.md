@@ -26,7 +26,7 @@
       - Players must score a number of points within an amount of time in order to "win" the Siege Assembly. Siege Assemblies were added in order to prevent friendly nations from creating mock Sieges in order to maintain Siege Immunity.
     - Each nation can have a maximum of 3 offensive sieges at any one time.
   - :moneybag: The nation deposits $20/plot into a **War Chest**:   
-    - This money will be automatically recovered later, with 95-100% going to the eventual winner of the siege.
+    - This money will be automatically recovered later, by the eventual winner of the siege.
 
 ## :bricks: Prepare for Battle
 * :circus_tent: On Friday, prepare your army and your allies (if you have any) for battle!
