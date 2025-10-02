@@ -29,8 +29,7 @@
 ## :bricks: Prepare for Battle
 * :circus_tent: On Friday, prepare your army and your allies (if you have any) for battle!
 * :watch: On Saturday, wait for a **Battle Session** to begin:
-  - Each siege has a maximum duration of 7 Battle Sessions.
-  - There are 7 battle sessions spread over the course of each weekend.
+  - Each siege comprises 7 Battle Sessions, spread over the course of the weekend.
   - Each battle session lasts 1 hour.
 * :green_apple: During each battle sessions, temporary chat restrictions are activated to reduce toxicity:
   - General Chat, /lc, and /tell are disabled during the Battle Session (and for 10 minutes after).
