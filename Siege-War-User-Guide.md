@@ -26,7 +26,7 @@
       - Players must score a number of points within an amount of time in order to "win" the Siege Assembly. Siege Assemblies were added in order to prevent friendly nations from creating mock Sieges in order to maintain Siege Immunity.
     - Each nation can have a maximum of 3 offensive sieges at any one time.
   - :moneybag: The nation deposits $20/plot into a **War Chest**:   
-    - This money will be automatically recovered later, by the eventual winner of the siege.
+    - This money will be automatically recovered later, with 95-100% going to the eventual winner of the siege.
 
 ## :bricks: Prepare for Battle
 * :circus_tent: On Friday, prepare your army and your allies (if you have any) for battle!
@@ -65,24 +65,18 @@
 ## :trophy: Win Siege
 * :memo: **Siege Outcome** 
   - After 7 battle sessions have occurred, the Siege Outcome is determined:
-    - Conquest Siege:
-      - Siege Balance more than +4999 (*or Town Surrender*): **Decisive Attacker Victory**
-        - Warchest: Attacker, Plunder: Full, Invade: Yes
-      - Siege Balance 0 to +4999: **Close Attacker Victory**
-        - Warchest: 50/50 split attacker/defender, Plunder: 1/2, Invade: Yes
-      - Siege Balance 0 to -4999: **Close Defender Victory**
-        - Warchest: 50/50 split attacker/defender, Plunder: No, Invade: No
-      - Siege Balance less than -4999 (*or Attacker Abandon*):  **Decisive Defender Victory**
-        - Warchest: Defender. Plunder: No, Invade: No
-    - Revolt Siege:
-      - Siege Balance more than +4999 (*or Town Surrender*): **Decisive Attacker Victory**
-        - Plunder: Full, Invade: Yes, Demoralization: No
-      - Siege Balance 0 to +4999: **Close Attacker Victory**
-        - Plunder: 1/2, Invade: Yes, Demoralization: No
-      - Siege Balance 0 to -4999: **Close Defender Victory**
-        - Plunder: No, Invade: No, Demoralization: No
-      - Siege Balance less than -4999 (*or Attacker Abandon*): **Decisive Defender Victory**
-        - Plunder: No, Invade: No, Demoralization: Yes ... attacker gets -1500 Siege Balance to all sieges they start, for 7 days.
+    - **Decisive Attacker Victory** (Siege Balance more than +4999, or Town Surrender):
+      - Conquest Siege: Warchest: 100% to Attacker, Max Plunder: 100%, Can Invade: Yes
+      - Revolt Siege: Max Plunder: 100%, Can Invade: Yes, Occupier Demoralization: No
+    - **Close Attacker Victory** (Siege Balance 0 to +4999):
+      - Conquest Siege: Warchest: 95/5% split attacker/defender, Max Plunder: 50%, Can Invade: Yes
+      - Revolt Siege: Max Plunder: 50%, Can Invade: Yes, Occupier Demoralization: No
+    - **Close Defender Victory** (Siege Balance 0 to -4999): 
+      - Conquest Siege: Warchest: 5/95% split attacker/defender, Max Plunder: 0%, Can Invade: No
+      - Revolt Siege: Max Plunder: 0%, Can Invade: No, Occupier Demoralization: No
+    - **Decisive Defender Victory** (Siege Balance less than -4999 ):  
+      - Conquest Siege: Warchest: 100% to defender, Max Plunder: 0%, Can Invade: No
+      - Revolt Siege: Max Plunder: 0%, Can Invade: No, Occupier Demoralization: Yes ... attacker gets -1500 Siege Balance to all sieges they start, for 7 days.
  - :fire: :x: **Siege Immunity** After the siege, the town receives Siege Immunity for 7 days (14 days for nation capitals). During this time the town cannot be re-attacked.
  - :farmer: :x: **Revolt Immunity** After the siege, the town received **Revolt Immunity** for 3 days. During this time the town cannot revolt.
 
