@@ -1,5 +1,5 @@
 # SiegeWar
-*SiegeWar* adds a war system to Towny.
+***SiegeWar*** adds a war system to ***Towny***.
 ### Features
 * ⚔️ **Sieges:** Wars are conducted by means of sieges. A siege occurs when a nation attacks a town.
 * 🤖 **Automatic:** Sieges are started by players and automatically managed by the plugin. Daily staff management of sieges is not required.
