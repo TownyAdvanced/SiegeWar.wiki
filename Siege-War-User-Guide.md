@@ -154,4 +154,4 @@
 - If you have a question about SiegeWar, ask in the Towny discord server, on the "Support" channel, [here](https://discord.gg/2zsJRwaEUp).
 
 ## :information_source: NOTE ON SPECIFIC VALUES IN THIS GUIDE
-- Any specific values on this page (e.g. 30%, 2, 70)  are just defaults - Almost all values can be modified in the SiegeWar config.yml file, to suit individual servers.
+- Any specific values on this page (e.g. 30%, 2, 70)  are just defaults - Most values can be modified in the SiegeWar config.yml file, to suit individual servers.
