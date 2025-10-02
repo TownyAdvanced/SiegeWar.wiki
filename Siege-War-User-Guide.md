@@ -1,6 +1,6 @@
 ## :information_source: Overview
-* :fire: *SiegeWar* adds a war system to *Towny*.
-* :crossed_swords: In *SiegeWar*, wars are decided by **Sieges**:
+* :fire: ***SiegeWar*** adds a war system to ***Towny***.
+* :crossed_swords: In ***SiegeWar***, wars are decided by **Sieges**:
   * Each siege is a "Capture The Flag" battle, which takes place on the border of a town.
   * Each siege has a maximum 7 hours of fight time, spread over the course of a weekend.
 * :wrestling: Each siege has 2 opposing teams:
