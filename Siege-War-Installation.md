@@ -1,5 +1,5 @@
 ## Installation Steps
-1. Ensure your server has *Towny 0.99.3.0* or newer.
+1. Ensure your server has *Towny 0.101.2.5* or newer.
 2. Download the *SiegeWar* plugin jar file from [here](https://github.com/TownyAdvanced/SiegeWar/releases), and drop it into your server plugins folder.
 3. Restart your server.
 4. Run `/swa install`. 
