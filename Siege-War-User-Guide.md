@@ -133,6 +133,18 @@
 * Set town occupation - `/swa town [town name] setoccupied [true/false]`.
 * Set town peacefulness - `/swa town [town name] setpeacefulness [true/false]`.
 
+## :information_source: PlaceholderAPI Placeholders
+The following placeholders are available in SiegeWar 3.3.0 and onwards:
+
+- `%siegewar_siege_battlesession_time_remaining%` - How much time is left in the current battle session.
+- `%siegewar_player_is_sieged%` - Returns true or false based on whether a player has a siege.
+- `%siegewar_player_immunity_timer%` - Returns information about immunity time for the player's town.
+- `%siegewar_player_siege_attackers%` - Returns the information about the attackers of a siege, if the player has one.
+- `%siegewar_player_siege_defenders%` - Returns the information about the defenders of a siege, if the player has one.
+- `%siegewar_player_siege_progress%` - Returns the information about the status of a player's siege, if they player has one.
+- `%siegewar_player_siege_battle_sessions_remaining%` - Returns the information about the number of remaining battle sessions if a player has a siege.
+
+
 ## :point_down: Admin Guide
 1. Follow the Installation Guide
    - Follow the [Installation Guide](https://github.com/TownyAdvanced/SiegeWar/wiki/Siege-War-Installation) carefully.
